@@ -46,13 +46,13 @@
 
 | Điểm | Đối tượng | Điều kiện |
 |---|---|---|
-| a | **Người làm chứng** | Không có mặt theo giấy triệu tập mà không vì lý do bất khả kháng hoặc không do trở ngại khách quan |
-| b | **Bị hại** | Từ chối việc giám định theo quyết định trưng cầu của cơ quan có thẩm quyền tiến hành tố tụng mà không vì lý do bất khả kháng hoặc không do trở ngại khách quan |
-| c | **Người bị tố giác, người bị kiến nghị khởi tố** | Qua kiểm tra, xác minh có đủ căn cứ xác định người đó liên quan đến hành vi phạm tội được khởi tố vụ án, đã được triệu tập mà vẫn vắng mặt không vì lý do bất khả kháng hoặc không do trở ngại khách quan |
+| a | Người làm chứng | Không có mặt theo giấy triệu tập mà không vì lý do bất khả kháng hoặc không do trở ngại khách quan |
+| b | Bị hại | Từ chối việc giám định theo quyết định trưng cầu của cơ quan có thẩm quyền tiến hành tố tụng mà không vì lý do bất khả kháng hoặc không do trở ngại khách quan |
+| c | Người bị tố giác, người bị kiến nghị khởi tố | Qua kiểm tra, xác minh có đủ căn cứ xác định người đó liên quan đến hành vi phạm tội được khởi tố vụ án, đã được triệu tập mà vẫn vắng mặt không vì lý do bất khả kháng hoặc không do trở ngại khách quan |
 
 ### 3. Thẩm quyền
 
-> **Điều tra viên** có quyền ra quyết định áp giải, dẫn giải. Đây là một trong số ít quyết định tố tụng mà Điều tra viên tự mình ban hành.
+> Điều tra viên có quyền ra quyết định áp giải, dẫn giải. Đây là một trong số ít quyết định tố tụng mà Điều tra viên tự mình ban hành.
 
 Ngoài Điều tra viên, những người sau cũng có quyền: cấp trưởng của cơ quan, đơn vị được giao nhiệm vụ tiến hành một số hoạt động điều tra, Kiểm sát viên, Thẩm phán chủ tọa phiên tòa, Hội đồng xét xử.
 
@@ -61,31 +61,31 @@ Ngoài Điều tra viên, những người sau cũng có quyền: cấp trưởn
 Quyết định áp giải, quyết định dẫn giải phải ghi rõ:
 
 - Họ tên, ngày, tháng, năm sinh, nơi cư trú của người bị áp giải, dẫn giải.
-- **Thời gian, địa điểm** người bị áp giải, dẫn giải phải có mặt.
+- Thời gian, địa điểm người bị áp giải, dẫn giải phải có mặt.
 - Các nội dung quy định tại khoản 2 Điều 132 BLTTHS.
 
 ### 5. Thủ tục thi hành
 
-1. Người thi hành quyết định phải **đọc, giải thích quyết định**.
-2. **Lập biên bản** về việc áp giải, dẫn giải theo quy định tại Điều 133 BLTTHS.
+1. Người thi hành quyết định phải đọc, giải thích quyết định.
+2. Lập biên bản về việc áp giải, dẫn giải theo quy định tại Điều 133 BLTTHS.
 3. Cơ quan Công an nhân dân, Quân đội nhân dân có thẩm quyền có trách nhiệm tổ chức thi hành quyết định.
 
-### 6. Hai điều cấm tuyệt đối
+### 6. Hai nội dung bị nghiêm cấm
 
-> **[BẮT BUỘC]**
-> - **Không được bắt đầu việc áp giải, dẫn giải người vào ban đêm** (từ 22 giờ đến 06 giờ sáng ngày hôm sau).
-> - **Không được áp giải, dẫn giải người già yếu, người bị bệnh nặng có xác nhận của cơ quan y tế.**
+> [BẮT BUỘC]
+> - Không được bắt đầu việc áp giải, dẫn giải người vào ban đêm (từ 22 giờ đến 06 giờ sáng ngày hôm sau).
+> - Không được áp giải, dẫn giải người già yếu, người bị bệnh nặng có xác nhận của cơ quan y tế.
 
 ### 7. Điều kiện bắt buộc trước khi dẫn giải
 
 Hồ sơ phải chứng minh được:
 
-- Đã **triệu tập hợp lệ** (giấy triệu tập đã được giao, có biên nhận hoặc có xác nhận của chính quyền địa phương).
-- Người được triệu tập **đã vắng mặt**.
-- Việc vắng mặt **không vì lý do bất khả kháng** và **không do trở ngại khách quan** (đã xác minh, không phải suy đoán).
-- Đối với người làm chứng: việc vắng mặt **gây trở ngại cho việc giải quyết vụ án**.
+- Đã triệu tập hợp lệ (giấy triệu tập đã được giao, có biên nhận hoặc có xác nhận của chính quyền địa phương).
+- Người được triệu tập đã vắng mặt.
+- Việc vắng mặt không vì lý do bất khả kháng và không do trở ngại khách quan (đã xác minh, không phải suy đoán).
+- Đối với người làm chứng: việc vắng mặt gây trở ngại cho việc giải quyết vụ án.
 
-> **[CẢNH BÁO]** Dẫn giải khi chưa triệu tập hợp lệ lần nào, hoặc triệu tập qua điện thoại mà không có giấy triệu tập, là vi phạm. Thực tiễn khuyến nghị triệu tập **ít nhất hai lần** bằng giấy triệu tập trước khi ra quyết định dẫn giải, trừ trường hợp cấp bách.
+> [CẢNH BÁO] Dẫn giải khi chưa triệu tập hợp lệ lần nào, hoặc triệu tập qua điện thoại mà không có giấy triệu tập, là vi phạm. Thực tiễn khuyến nghị triệu tập ít nhất hai lần bằng giấy triệu tập trước khi ra quyết định dẫn giải, trừ trường hợp cấp bách.
 
 ---
 
@@ -93,39 +93,39 @@ Hồ sơ phải chứng minh được:
 
 ### 1. Điều kiện áp dụng
 
-> Kê biên tài sản **chỉ áp dụng đối với bị can, bị cáo** về tội mà Bộ luật Hình sự quy định:
-> - **hình phạt tiền**, hoặc
-> - **có thể bị tịch thu tài sản**, hoặc
-> - **để bảo đảm bồi thường thiệt hại**.
+> Kê biên tài sản chỉ áp dụng đối với bị can, bị cáo về tội mà Bộ luật Hình sự quy định:
+> - hình phạt tiền, hoặc
+> - có thể bị tịch thu tài sản, hoặc
+> - để bảo đảm bồi thường thiệt hại.
 
 Hai điều kiện then chốt:
 
-- **Chủ thể**: phải đã là **bị can** hoặc bị cáo. Không được kê biên tài sản của người bị tố giác, người bị kiến nghị khởi tố chưa bị khởi tố bị can.
-- **Tài sản**: phải là tài sản **của bị can, bị cáo**.
+- Chủ thể: phải đã là bị can hoặc bị cáo. Không được kê biên tài sản của người bị tố giác, người bị kiến nghị khởi tố chưa bị khởi tố bị can.
+- Tài sản: phải là tài sản của bị can, bị cáo.
 
-> **[CẢNH BÁO]** Đây là hạn chế quan trọng nhất trong thực tiễn án kinh tế. Tài sản đã bị tẩu tán sang người thứ ba **không thể kê biên theo Điều 128 BLTTHS** nếu không chứng minh được đó vẫn là tài sản của bị can. Hướng xử lý: chứng minh đó là tài sản của bị can được đứng tên hộ (giao dịch giả tạo), hoặc chứng minh đó là vật, tiền trực tiếp liên quan đến tội phạm để xử lý theo chế định vật chứng và tịch thu theo Điều 47 BLHS. Xem thêm Phần 18.
+> [CẢNH BÁO] Đây là hạn chế có ảnh hưởng lớn nhất đến kết quả thu hồi tài sản trong án kinh tế. Tài sản đã bị tẩu tán sang người thứ ba không thể kê biên theo Điều 128 BLTTHS nếu không chứng minh được đó vẫn là tài sản của bị can. Hướng xử lý: chứng minh đó là tài sản của bị can được đứng tên hộ (giao dịch giả tạo), hoặc chứng minh đó là vật, tiền trực tiếp liên quan đến tội phạm để xử lý theo chế định vật chứng và tịch thu theo Điều 47 BLHS. Xem thêm Phần 18.
 
 ### 2. Thẩm quyền ra lệnh kê biên tài sản
 
 - Những người có thẩm quyền quy định tại khoản 1 Điều 113 BLTTHS: Thủ trưởng, Phó Thủ trưởng Cơ quan điều tra các cấp; Viện trưởng, Phó Viện trưởng Viện kiểm sát; Chánh án, Phó Chánh án Tòa án; Hội đồng xét xử.
 - Thẩm phán chủ tọa phiên tòa.
 
-> **[VKS]** Lệnh kê biên của Thủ trưởng, Phó Thủ trưởng Cơ quan điều tra **phải được thông báo ngay cho Viện kiểm sát cùng cấp trước khi thi hành**.
+> [VKS] Lệnh kê biên của Thủ trưởng, Phó Thủ trưởng Cơ quan điều tra phải được thông báo ngay cho Viện kiểm sát cùng cấp trước khi thi hành.
 
-Lưu ý: đây là **thông báo trước khi thi hành**, không phải phê chuẩn. Tuy nhiên nếu không thông báo thì là vi phạm thủ tục.
+Lưu ý: đây là thông báo trước khi thi hành, không phải phê chuẩn. Tuy nhiên nếu không thông báo thì là vi phạm thủ tục.
 
 ### 3. Nguyên tắc tương ứng
 
-> **[BẮT BUỘC]** **Chỉ kê biên phần tài sản tương ứng** với mức có thể bị phạt tiền, bị tịch thu hoặc phải bồi thường thiệt hại.
+> [BẮT BUỘC] Chỉ kê biên phần tài sản tương ứng với mức có thể bị phạt tiền, bị tịch thu hoặc phải bồi thường thiệt hại.
 
 Hệ quả thực tiễn:
 
-- Phải **định lượng trước** số tiền cần bảo đảm: mức phạt tiền tối đa theo khung hình phạt, giá trị tài sản có thể bị tịch thu, mức thiệt hại cần bồi thường.
-- Phải **ước tính giá trị tài sản dự kiến kê biên** và so sánh với số tiền cần bảo đảm.
+- Phải định lượng trước số tiền cần bảo đảm: mức phạt tiền tối đa theo khung hình phạt, giá trị tài sản có thể bị tịch thu, mức thiệt hại cần bồi thường.
+- Phải ước tính giá trị tài sản dự kiến kê biên và so sánh với số tiền cần bảo đảm.
 - Kê biên vượt mức là xâm phạm quyền tài sản, là căn cứ khiếu nại và phát sinh trách nhiệm bồi thường.
 - Kê biên thiếu dẫn tới bản án không thi hành được, là thiếu sót nghiêm trọng trong án kinh tế.
 
-**Bảng tính toán trước khi kê biên:**
+Bảng tính toán trước khi kê biên:
 
 | Khoản cần bảo đảm | Căn cứ xác định | Số tiền dự kiến |
 |---|---|---|
@@ -133,27 +133,27 @@ Hệ quả thực tiễn:
 | Tài sản có thể bị tịch thu | Điều 47 BLHS, giá trị vật, tiền liên quan đến tội phạm | |
 | Bồi thường thiệt hại | Kết luận định giá, giám định, tài liệu kế toán | |
 | Án phí, chi phí tố tụng | Quy định về án phí | |
-| **Tổng cần bảo đảm** | | |
+| Tổng cần bảo đảm | | |
 | Giá trị tài sản đã kê biên, phong tỏa | | |
-| **Còn thiếu** | | |
+| Còn thiếu | | |
 
 ### 4. Thành phần bắt buộc khi kê biên (Điều 128 khoản 4)
 
-> **[BẮT BUỘC]** Khi tiến hành kê biên tài sản phải có mặt **đủ ba thành phần**:
-> 1. **Bị can, bị cáo** hoặc người đủ 18 tuổi trở lên trong gia đình hoặc người đại diện của bị can, bị cáo.
-> 2. **Đại diện chính quyền xã, phường, thị trấn** nơi có tài sản bị kê biên.
-> 3. **Người chứng kiến.**
+> [BẮT BUỘC] Khi tiến hành kê biên tài sản phải có mặt đủ ba thành phần:
+> 1. Bị can, bị cáo hoặc người đủ 18 tuổi trở lên trong gia đình hoặc người đại diện của bị can, bị cáo.
+> 2. Đại diện chính quyền xã, phường, thị trấn nơi có tài sản bị kê biên.
+> 3. Người chứng kiến.
 
 ### 5. Biên bản kê biên
 
 Biên bản kê biên phải:
 
-- Ghi rõ **tên và tình trạng từng tài sản** bị kê biên. Mô tả càng cụ thể càng tốt: nhãn hiệu, số khung, số máy, số serial, diện tích, số giấy chứng nhận, tình trạng hư hỏng, hình ảnh kèm theo.
+- Ghi rõ tên và tình trạng từng tài sản bị kê biên. Mô tả càng cụ thể càng tốt: nhãn hiệu, số khung, số máy, số serial, diện tích, số giấy chứng nhận, tình trạng hư hỏng, hình ảnh kèm theo.
 - Được lập theo quy định tại Điều 178 BLTTHS.
-- Được **đọc cho những người có mặt nghe** và cùng ký tên.
-- Ghi vào biên bản **ý kiến, khiếu nại** của bị can, bị cáo, người đại diện liên quan đến việc kê biên, có chữ ký xác nhận của họ và của người tiến hành kê biên.
+- Được đọc cho những người có mặt nghe và cùng ký tên.
+- Ghi vào biên bản ý kiến, khiếu nại của bị can, bị cáo, người đại diện liên quan đến việc kê biên, có chữ ký xác nhận của họ và của người tiến hành kê biên.
 
-**Biên bản kê biên được lập thành bốn bản:**
+Biên bản kê biên được lập thành bốn bản:
 
 | Bản | Nơi nhận | Thời điểm giao |
 |---|---|---|
@@ -166,13 +166,13 @@ Biên bản kê biên phải:
 
 Tài sản bị kê biên được giao cho:
 
-- **Chủ tài sản**, hoặc
-- **Người quản lý hợp pháp**, hoặc
-- **Người thân thích** của họ
+- Chủ tài sản, hoặc
+- Người quản lý hợp pháp, hoặc
+- Người thân thích của họ
 
 bảo quản.
 
-> **[BẮT BUỘC]** Phải giải thích và ghi vào biên bản: người được giao bảo quản mà có hành vi **tiêu dùng, chuyển nhượng, đánh tráo, cất giấu, hủy hoại** tài sản bị kê biên thì **phải chịu trách nhiệm hình sự** theo quy định của Bộ luật Hình sự.
+> [BẮT BUỘC] Phải giải thích và ghi vào biên bản: người được giao bảo quản mà có hành vi tiêu dùng, chuyển nhượng, đánh tráo, cất giấu, hủy hoại tài sản bị kê biên thì phải chịu trách nhiệm hình sự theo quy định của Bộ luật Hình sự.
 
 ### 7. Biện pháp bổ trợ để ngăn chặn chuyển dịch tài sản
 
@@ -187,7 +187,7 @@ Kê biên tài sản theo Điều 128 BLTTHS thường không đủ trên thực
 | Quyền sở hữu trí tuệ | Thông báo cho cơ quan quản lý sở hữu trí tuệ |
 | Tài sản số, tài sản mã hóa | Xem Phần 15 mục VI |
 
-> **[BẮT BUỘC]** Văn bản gửi các cơ quan nêu trên phải viện dẫn rõ Điều 128 BLTTHS và Điều 168 BLTTHS về trách nhiệm của cơ quan, tổ chức, cá nhân trong việc thực hiện yêu cầu, quyết định của Cơ quan điều tra.
+> [BẮT BUỘC] Văn bản gửi các cơ quan nêu trên phải viện dẫn rõ Điều 128 BLTTHS và Điều 168 BLTTHS về trách nhiệm của cơ quan, tổ chức, cá nhân trong việc thực hiện yêu cầu, quyết định của Cơ quan điều tra.
 
 ---
 
@@ -195,45 +195,45 @@ Kê biên tài sản theo Điều 128 BLTTHS thường không đủ trên thực
 
 ### 1. Điều kiện áp dụng
 
-Phong tỏa tài khoản chỉ áp dụng đối với **người bị buộc tội** về tội mà Bộ luật Hình sự quy định hình phạt tiền, bị tịch thu tài sản hoặc để bảo đảm bồi thường thiệt hại, **khi có căn cứ xác định người đó có tài khoản tại tổ chức tín dụng hoặc Kho bạc Nhà nước**.
+Phong tỏa tài khoản chỉ áp dụng đối với người bị buộc tội về tội mà Bộ luật Hình sự quy định hình phạt tiền, bị tịch thu tài sản hoặc để bảo đảm bồi thường thiệt hại, khi có căn cứ xác định người đó có tài khoản tại tổ chức tín dụng hoặc Kho bạc Nhà nước.
 
-> **Điểm khác biệt quan trọng so với kê biên:** Phong tỏa tài khoản **cũng được áp dụng đối với tài khoản của người khác** nếu có căn cứ cho rằng số tiền trong tài khoản đó **liên quan đến hành vi phạm tội** của người bị buộc tội.
+> Điểm khác biệt quan trọng so với kê biên: Phong tỏa tài khoản cũng được áp dụng đối với tài khoản của người khác nếu có căn cứ cho rằng số tiền trong tài khoản đó liên quan đến hành vi phạm tội của người bị buộc tội.
 
-Đây là công cụ quan trọng nhất để ngăn chặn tẩu tán tiền trong án kinh tế, vì cho phép vươn tới tài khoản của người thứ ba.
+Đây là biện pháp chủ yếu để ngăn chặn việc tẩu tán tiền trong án kinh tế, do phạm vi áp dụng bao gồm cả tài khoản của người thứ ba.
 
-Lưu ý: "người bị buộc tội" theo Điều 4 BLTTHS gồm **người bị bắt, người bị tạm giữ, bị can, bị cáo**. Phạm vi này rộng hơn so với kê biên tài sản (chỉ bị can, bị cáo).
+Lưu ý: "người bị buộc tội" theo Điều 4 BLTTHS gồm người bị bắt, người bị tạm giữ, bị can, bị cáo. Phạm vi này rộng hơn so với kê biên tài sản (chỉ bị can, bị cáo).
 
 ### 2. Thẩm quyền
 
 Giống kê biên tài sản: những người có thẩm quyền quy định tại khoản 1 Điều 113 BLTTHS và Thẩm phán chủ tọa phiên tòa.
 
-> **[VKS]** Lệnh phong tỏa tài khoản của Thủ trưởng, Phó Thủ trưởng Cơ quan điều tra **phải được thông báo ngay cho Viện kiểm sát cùng cấp trước khi thi hành**.
+> [VKS] Lệnh phong tỏa tài khoản của Thủ trưởng, Phó Thủ trưởng Cơ quan điều tra phải được thông báo ngay cho Viện kiểm sát cùng cấp trước khi thi hành.
 
 ### 3. Nguyên tắc tương ứng
 
-> **[BẮT BUỘC]** Chỉ phong tỏa **số tiền trong tài khoản tương ứng** với mức có thể bị phạt tiền, bị tịch thu tài sản hoặc bồi thường thiệt hại.
+> [BẮT BUỘC] Chỉ phong tỏa số tiền trong tài khoản tương ứng với mức có thể bị phạt tiền, bị tịch thu tài sản hoặc bồi thường thiệt hại.
 
-Hệ quả: lệnh phong tỏa phải ghi rõ **số tiền bị phong tỏa**, không được ghi "phong tỏa toàn bộ tài khoản" nếu số dư vượt quá mức cần bảo đảm.
+Hệ quả: lệnh phong tỏa phải ghi rõ số tiền bị phong tỏa, không được ghi "phong tỏa toàn bộ tài khoản" nếu số dư vượt quá mức cần bảo đảm.
 
-Người được giao thực hiện lệnh phong tỏa, quản lý tài khoản bị phong tỏa mà **giải tỏa việc phong tỏa** tài khoản thì phải chịu trách nhiệm hình sự.
+Người được giao thực hiện lệnh phong tỏa, quản lý tài khoản bị phong tỏa mà giải tỏa việc phong tỏa tài khoản thì phải chịu trách nhiệm hình sự.
 
 ### 4. Thủ tục giao lệnh phong tỏa
 
-> **[BẮT BUỘC]** Phải giao quyết định phong tỏa tài khoản cho **đủ ba nhóm**:
-> 1. **Người bị buộc tội.**
-> 2. **Người khác có liên quan** (nếu phong tỏa tài khoản của người thứ ba).
-> 3. **Tổ chức tín dụng hoặc Kho bạc Nhà nước** đang quản lý tài khoản.
+> [BẮT BUỘC] Phải giao quyết định phong tỏa tài khoản cho đủ ba nhóm:
+> 1. Người bị buộc tội.
+> 2. Người khác có liên quan (nếu phong tỏa tài khoản của người thứ ba).
+> 3. Tổ chức tín dụng hoặc Kho bạc Nhà nước đang quản lý tài khoản.
 
-Việc giao, nhận lệnh phong tỏa tài khoản phải được **lập biên bản** theo quy định tại Điều 178 BLTTHS.
+Việc giao, nhận lệnh phong tỏa tài khoản phải được lập biên bản theo quy định tại Điều 178 BLTTHS.
 
 ### 5. Trách nhiệm của tổ chức tín dụng, Kho bạc Nhà nước
 
-**Ngay sau khi nhận được lệnh phong tỏa tài khoản**, tổ chức tín dụng hoặc Kho bạc Nhà nước phải:
+Ngay sau khi nhận được lệnh phong tỏa tài khoản, tổ chức tín dụng hoặc Kho bạc Nhà nước phải:
 
-- **Thực hiện ngay việc phong tỏa tài khoản.**
-- **Lập biên bản** về việc phong tỏa tài khoản.
+- Thực hiện ngay việc phong tỏa tài khoản.
+- Lập biên bản về việc phong tỏa tài khoản.
 
-**Biên bản về việc phong tỏa tài khoản được lập thành năm bản:**
+Biên bản về việc phong tỏa tài khoản được lập thành năm bản:
 
 | Bản | Nơi nhận |
 |---|---|
@@ -258,7 +258,7 @@ Lệnh phong tỏa phải cụ thể đến mức tổ chức tín dụng thực
 | Yêu cầu báo cáo | Yêu cầu tổ chức tín dụng thông báo kết quả thực hiện, số dư thực tế, và báo cáo ngay nếu có giao dịch bất thường |
 | Yêu cầu bảo mật | Yêu cầu không tiết lộ nội dung lệnh cho chủ tài khoản trước khi hoàn tất việc phong tỏa |
 
-> **[CẢNH BÁO]** Trong án kinh tế, thời gian là yếu tố quyết định. Từ lúc đối tượng biết mình bị điều tra đến lúc tiền được chuyển ra khỏi hệ thống có thể chỉ tính bằng giờ. Phải chuẩn bị trước lệnh phong tỏa và thực hiện đồng thời với các hoạt động khác (khám xét, bắt giữ), không thực hiện tuần tự.
+> [CẢNH BÁO] Trong án kinh tế, thời gian là yếu tố quyết định. Từ lúc đối tượng biết mình bị điều tra đến lúc tiền được chuyển ra khỏi hệ thống có thể chỉ tính bằng giờ. Phải chuẩn bị trước lệnh phong tỏa và thực hiện đồng thời với các hoạt động khác (khám xét, bắt giữ), không thực hiện tuần tự.
 
 ### 7. Phối hợp với hệ thống phòng, chống rửa tiền
 
@@ -276,22 +276,22 @@ Chi tiết xem Phần 14 mục VII và Phần 18.
 
 ### 1. Các trường hợp phải hủy bỏ
 
-Biện pháp kê biên tài sản, phong tỏa tài khoản đang áp dụng **phải được hủy bỏ** khi thuộc một trong các trường hợp:
+Biện pháp kê biên tài sản, phong tỏa tài khoản đang áp dụng phải được hủy bỏ khi thuộc một trong các trường hợp:
 
-1. **Đình chỉ điều tra, đình chỉ vụ án.**
-2. **Đình chỉ điều tra đối với bị can, đình chỉ vụ án đối với bị can.**
-3. **Bị cáo được Tòa án tuyên không có tội.**
-4. **Bị cáo không bị áp dụng hình phạt tiền, tịch thu tài sản và bồi thường thiệt hại.**
+1. Đình chỉ điều tra, đình chỉ vụ án.
+2. Đình chỉ điều tra đối với bị can, đình chỉ vụ án đối với bị can.
+3. Bị cáo được Tòa án tuyên không có tội.
+4. Bị cáo không bị áp dụng hình phạt tiền, tịch thu tài sản và bồi thường thiệt hại.
 
 ### 2. Hủy bỏ khi không còn cần thiết
 
-Cơ quan điều tra, Viện kiểm sát, Tòa án hủy bỏ biện pháp kê biên tài sản, phong tỏa tài khoản khi thấy **không còn cần thiết**.
+Cơ quan điều tra, Viện kiểm sát, Tòa án hủy bỏ biện pháp kê biên tài sản, phong tỏa tài khoản khi thấy không còn cần thiết.
 
-Đối với biện pháp kê biên tài sản, phong tỏa tài khoản trong giai đoạn điều tra, truy tố thì việc hủy bỏ hoặc thay thế **phải thông báo cho Viện kiểm sát** trước khi quyết định.
+Đối với biện pháp kê biên tài sản, phong tỏa tài khoản trong giai đoạn điều tra, truy tố thì việc hủy bỏ hoặc thay thế phải thông báo cho Viện kiểm sát trước khi quyết định.
 
 ### 3. Nghĩa vụ chủ động rà soát
 
-> **[BẮT BUỘC]** Khi bị can đã tự nguyện nộp đủ số tiền tương ứng với nghĩa vụ phải bảo đảm, phải chủ động xem xét giảm phạm vi kê biên, phong tỏa tương ứng. Duy trì kê biên, phong tỏa vượt mức cần thiết là xâm phạm quyền tài sản.
+> [BẮT BUỘC] Khi bị can đã tự nguyện nộp đủ số tiền tương ứng với nghĩa vụ phải bảo đảm, phải chủ động xem xét giảm phạm vi kê biên, phong tỏa tương ứng. Duy trì kê biên, phong tỏa vượt mức cần thiết là xâm phạm quyền tài sản.
 
 Trường hợp tài sản kê biên bị hư hỏng, giảm giá trị nhanh (hàng hóa dễ hỏng, phương tiện đang khai thác) phải báo cáo đề xuất hướng xử lý kịp thời theo quy định về xử lý vật chứng.
 
@@ -303,10 +303,10 @@ Trường hợp tài sản kê biên bị hư hỏng, giảm giá trị nhanh (h
 
 Trong án kinh tế, tham nhũng, việc thu hồi tài sản khó hơn việc chứng minh tội phạm. Kinh nghiệm thực tiễn:
 
-- **Xác minh tài sản ngay từ giai đoạn giải quyết nguồn tin**, trước khi đối tượng biết mình bị điều tra.
-- **Áp dụng tạm hoãn xuất cảnh trước**, vì có thể áp dụng với người bị tố giác, người bị kiến nghị khởi tố.
-- **Khởi tố bị can sớm** để mở khóa thẩm quyền kê biên tài sản.
-- **Phong tỏa tài khoản đồng thời** với bắt giữ, khám xét, không tuần tự.
+- Xác minh tài sản ngay từ giai đoạn giải quyết nguồn tin, trước khi đối tượng biết mình bị điều tra.
+- Áp dụng tạm hoãn xuất cảnh trước, vì có thể áp dụng với người bị tố giác, người bị kiến nghị khởi tố.
+- Khởi tố bị can sớm để mở khóa thẩm quyền kê biên tài sản.
+- Phong tỏa tài khoản đồng thời với bắt giữ, khám xét, không tuần tự.
 
 ### 2. Danh mục xác minh tài sản
 
@@ -328,18 +328,18 @@ Trong án kinh tế, tham nhũng, việc thu hồi tài sản khó hơn việc c
 
 Khi tài sản đã được chuyển sang người thứ ba, hướng chứng minh:
 
-- **Dòng tiền**: tiền mua tài sản xuất phát từ tài khoản hoặc nguồn của bị can.
-- **Thu nhập của người đứng tên**: người đứng tên không có thu nhập hợp pháp tương ứng giá trị tài sản.
-- **Quyền chi phối thực tế**: bị can là người sử dụng, quản lý, thu lợi từ tài sản; chi phí duy trì tài sản do bị can thanh toán.
-- **Thời điểm chuyển dịch**: giao dịch thực hiện ngay trước hoặc sau khi có dấu hiệu bị điều tra.
-- **Giá giao dịch**: giá chuyển nhượng thấp bất thường so với giá thị trường, hoặc không có chứng từ thanh toán.
-- **Quan hệ giữa các bên**: quan hệ thân thích, quan hệ phụ thuộc về công việc.
+- Dòng tiền: tiền mua tài sản xuất phát từ tài khoản hoặc nguồn của bị can.
+- Thu nhập của người đứng tên: người đứng tên không có thu nhập hợp pháp tương ứng giá trị tài sản.
+- Quyền chi phối thực tế: bị can là người sử dụng, quản lý, thu lợi từ tài sản; chi phí duy trì tài sản do bị can thanh toán.
+- Thời điểm chuyển dịch: giao dịch thực hiện ngay trước hoặc sau khi có dấu hiệu bị điều tra.
+- Giá giao dịch: giá chuyển nhượng thấp bất thường so với giá thị trường, hoặc không có chứng từ thanh toán.
+- Quan hệ giữa các bên: quan hệ thân thích, quan hệ phụ thuộc về công việc.
 
 Khi chứng minh được, hướng xử lý về mặt pháp lý:
 
-- Xác định giao dịch là **giả tạo** nhằm che giấu tài sản, tài sản vẫn thuộc bị can, kê biên theo Điều 128 BLTTHS.
-- Hoặc xác định tài sản là **vật, tiền trực tiếp liên quan đến tội phạm**, xử lý theo chế định vật chứng và tịch thu theo Điều 47 BLHS.
-- Hoặc xem xét dấu hiệu **tội rửa tiền** (Điều 324 BLHS) đối với người nhận chuyển dịch tài sản nếu họ biết rõ nguồn gốc.
+- Xác định giao dịch là giả tạo nhằm che giấu tài sản, tài sản vẫn thuộc bị can, kê biên theo Điều 128 BLTTHS.
+- Hoặc xác định tài sản là vật, tiền trực tiếp liên quan đến tội phạm, xử lý theo chế định vật chứng và tịch thu theo Điều 47 BLHS.
+- Hoặc xem xét dấu hiệu tội rửa tiền (Điều 324 BLHS) đối với người nhận chuyển dịch tài sản nếu họ biết rõ nguồn gốc.
 
 ### 4. Bảng theo dõi thu hồi tài sản của vụ án
 
@@ -355,7 +355,7 @@ Khi chứng minh được, hướng xử lý về mặt pháp lý:
 | Tài sản đã xác minh nhưng chưa áp dụng biện pháp, lý do | |
 | Tài sản nghi vấn chưa xác minh được | |
 
-> **[BẮT BUỘC]** Bảng này phải được cập nhật và báo cáo tại từng mốc: khi khởi tố bị can, khi gia hạn điều tra, khi kết thúc điều tra. Tỷ lệ thu hồi tài sản là chỉ tiêu đánh giá quan trọng trong án kinh tế, tham nhũng.
+> [BẮT BUỘC] Bảng này phải được cập nhật và báo cáo tại từng mốc: khi khởi tố bị can, khi gia hạn điều tra, khi kết thúc điều tra. Tỷ lệ thu hồi tài sản là chỉ tiêu đánh giá quan trọng trong án kinh tế, tham nhũng.
 
 ---
 

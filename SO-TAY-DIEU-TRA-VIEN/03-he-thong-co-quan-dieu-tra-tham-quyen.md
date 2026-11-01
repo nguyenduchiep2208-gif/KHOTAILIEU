@@ -24,7 +24,7 @@
 Kể từ ngày 01/3/2025, Bộ Công an không tổ chức Công an cấp huyện. Hệ quả trực tiếp về tố tụng hình sự là:
 
 - Cơ quan Cảnh sát điều tra Công an cấp huyện không còn tồn tại.
-- Mô hình Cơ quan điều tra trong Công an nhân dân chuyển từ ba cấp (Bộ, tỉnh, huyện) sang **hai cấp (Bộ và tỉnh)**.
+- Mô hình Cơ quan điều tra trong Công an nhân dân chuyển từ ba cấp (Bộ, tỉnh, huyện) sang hai cấp (Bộ và tỉnh).
 - Toàn bộ thẩm quyền điều tra trước đây thuộc cấp huyện được chuyển về Cơ quan Cảnh sát điều tra Công an cấp tỉnh.
 - Công an cấp xã được tăng cường vai trò trong tiếp nhận, phân loại, kiểm tra, xác minh sơ bộ nguồn tin về tội phạm, và từ ngày 01/7/2025 được giao thẩm quyền tố tụng hạn chế thông qua chế định Điều tra viên là Trưởng, Phó Trưởng Công an cấp xã.
 
@@ -35,7 +35,7 @@ Kể từ ngày 01/3/2025, Bộ Công an không tổ chức Công an cấp huy�
 | Từ 01/3/2025 đến 30/6/2025 | Thông tư số 11/2025/TT-BCA, Thông tư liên tịch số 02/2025/TTLT | Giải pháp chuyển tiếp khi chưa sửa luật; Công an cấp xã chưa có thẩm quyền tố tụng độc lập |
 | Từ 01/7/2025 đến nay | Luật số 99/2025/QH15, Thông tư liên tịch số 04/2025/TTLT | Luật hóa mô hình hai cấp; bổ sung khoản 1a Điều 37 BLTTHS về Điều tra viên là Trưởng, Phó Trưởng Công an cấp xã |
 
-> **[CẢNH BÁO]** Khi xử lý vụ án, vụ việc phát sinh trước ngày 01/3/2025 hoặc trước ngày 01/7/2025 mà nay mới giải quyết, phải xác định đúng quy định áp dụng theo nguyên tắc về hiệu lực của văn bản quy phạm pháp luật và các quy định chuyển tiếp.
+> [CẢNH BÁO] Khi xử lý vụ án, vụ việc phát sinh trước ngày 01/3/2025 hoặc trước ngày 01/7/2025 mà nay mới giải quyết, phải xác định đúng quy định áp dụng theo nguyên tắc về hiệu lực của văn bản quy phạm pháp luật và các quy định chuyển tiếp.
 
 ### 3. Định hướng sửa đổi đang được Quốc hội xem xét [CẦN ĐỐI CHIẾU]
 
@@ -46,7 +46,7 @@ Dự án Luật Tổ chức cơ quan điều tra hình sự (sửa đổi) đã 
 - Quy định cơ chế phân công Điều tra viên trung cấp, cao cấp là Trưởng hoặc Phó Trưởng Công an cấp xã giải quyết nguồn tin về tội phạm, khởi tố, điều tra.
 - Cân nhắc thu hẹp thẩm quyền điều tra của một số cơ quan được giao nhiệm vụ tiến hành một số hoạt động điều tra.
 
-Tại thời điểm biên soạn Sổ tay, dự thảo **chưa được thông qua**. Điều tra viên phải theo dõi để cập nhật ngay khi luật có hiệu lực.
+Tại thời điểm biên soạn Sổ tay, dự thảo chưa được thông qua. Điều tra viên phải theo dõi để cập nhật ngay khi luật có hiệu lực.
 
 ---
 
@@ -90,7 +90,7 @@ Gồm Văn phòng Cơ quan Cảnh sát điều tra và các cục nghiệp vụ 
 | Cục Cảnh sát điều tra tội phạm về tham nhũng, kinh tế, buôn lậu, môi trường | Tội phạm về trật tự quản lý kinh tế, chức vụ, tham nhũng, môi trường |
 | Cục Cảnh sát điều tra tội phạm về ma túy | Tội phạm về ma túy |
 
-> **[CẦN ĐỐI CHIẾU]** Tên gọi và phạm vi phụ trách của các cục có thể thay đổi theo từng thời kỳ sắp xếp tổ chức. Tra cứu Thông tư số 11/2025/TT-BCA và quyết định của Bộ trưởng Bộ Công an đang có hiệu lực.
+> [CẦN ĐỐI CHIẾU] Tên gọi và phạm vi phụ trách của các cục có thể thay đổi theo từng thời kỳ sắp xếp tổ chức. Tra cứu Thông tư số 11/2025/TT-BCA và quyết định của Bộ trưởng Bộ Công an đang có hiệu lực.
 
 ### 3. Cơ cấu Cơ quan Cảnh sát điều tra Công an cấp tỉnh
 
@@ -105,9 +105,9 @@ Sau khi tiếp nhận toàn bộ thẩm quyền của cấp huyện, Cơ quan C�
 
 ### 4. Vai trò của Công an cấp xã [MỚI 2025]
 
-Công an cấp xã **không phải là một cấp Cơ quan điều tra**. Đây là điểm cần hiểu chính xác để tránh sai lầm về thẩm quyền.
+Công an cấp xã không phải là một cấp Cơ quan điều tra. Đây là điểm cần hiểu chính xác để tránh sai lầm về thẩm quyền.
 
-**Trách nhiệm chung của Công an cấp xã:**
+Trách nhiệm chung của Công an cấp xã:
 
 - Tiếp nhận tố giác, tin báo về tội phạm.
 - Phân loại, kiểm tra, xác minh sơ bộ.
@@ -115,20 +115,20 @@ Công an cấp xã **không phải là một cấp Cơ quan điều tra**. Đây
 - Bảo vệ hiện trường, bảo quản dấu vết, vật chứng.
 - Báo cáo ngay Cơ quan Cảnh sát điều tra Công an cấp tỉnh.
 
-**Thẩm quyền tố tụng của Điều tra viên là Trưởng, Phó Trưởng Công an cấp xã (khoản 1a Điều 37 BLTTHS):**
+Thẩm quyền tố tụng của Điều tra viên là Trưởng, Phó Trưởng Công an cấp xã (khoản 1a Điều 37 BLTTHS):
 
-- Chủ thể: phải là **Điều tra viên trung cấp hoặc Điều tra viên cao cấp**, đồng thời giữ chức vụ Trưởng hoặc Phó Trưởng Công an cấp xã.
-- Điều kiện: phải được Thủ trưởng Cơ quan điều tra cấp tỉnh **phân công hoặc ủy quyền** bằng văn bản.
-- Phạm vi: trực tiếp tổ chức, chỉ đạo việc thụ lý, giải quyết nguồn tin về tội phạm; khởi tố, điều tra vụ án hình sự về **tội phạm ít nghiêm trọng, tội phạm nghiêm trọng** xảy ra trên địa bàn cấp xã.
+- Chủ thể: phải là Điều tra viên trung cấp hoặc Điều tra viên cao cấp, đồng thời giữ chức vụ Trưởng hoặc Phó Trưởng Công an cấp xã.
+- Điều kiện: phải được Thủ trưởng Cơ quan điều tra cấp tỉnh phân công hoặc ủy quyền bằng văn bản.
+- Phạm vi: trực tiếp tổ chức, chỉ đạo việc thụ lý, giải quyết nguồn tin về tội phạm; khởi tố, điều tra vụ án hình sự về tội phạm ít nghiêm trọng, tội phạm nghiêm trọng xảy ra trên địa bàn cấp xã.
 - Loại trừ: không có thẩm quyền quyết định áp dụng, thay đổi, hủy bỏ biện pháp điều tra tố tụng đặc biệt.
 - Về biện pháp ngăn chặn: được bổ sung vào nhóm người có thẩm quyền ra lệnh giữ người trong trường hợp khẩn cấp theo khoản 2 Điều 110 BLTTHS; lệnh bắt bị can để tạm giam phải được Viện kiểm sát có thẩm quyền phê chuẩn trước khi thi hành.
 - Sau khi xử lý, phải báo cáo lãnh đạo Cơ quan Cảnh sát điều tra Công an cấp tỉnh để tiếp tục phân công giải quyết hoặc xử lý theo quy định.
 
-> **[CẦN ĐỐI CHIẾU]** Danh mục chi tiết các quyền được và không được thực hiện phải tra tại toàn văn khoản 1a Điều 37 BLTTHS và Điều 6 Thông tư liên tịch số 04/2025/TTLT-BCA-VKSNDTC-TANDTC.
+> [CẦN ĐỐI CHIẾU] Danh mục chi tiết các quyền được và không được thực hiện phải tra tại toàn văn khoản 1a Điều 37 BLTTHS và Điều 6 Thông tư liên tịch số 04/2025/TTLT-BCA-VKSNDTC-TANDTC.
 
 ### 5. Cơ quan được giao nhiệm vụ tiến hành một số hoạt động điều tra (Điều 35 BLTTHS)
 
-Đây **không phải là Cơ quan điều tra**, chỉ được tiến hành một số hoạt động điều tra trong phạm vi luật định:
+Đây không phải là Cơ quan điều tra, chỉ được tiến hành một số hoạt động điều tra trong phạm vi luật định:
 
 | Nhóm | Cơ quan |
 |---|---|
@@ -140,12 +140,12 @@ Công an cấp xã **không phải là một cấp Cơ quan điều tra**. Đây
 | Trong Công an nhân dân | Các cơ quan khác được giao nhiệm vụ tiến hành một số hoạt động điều tra |
 | Trong Quân đội nhân dân | Các cơ quan khác được giao nhiệm vụ tiến hành một số hoạt động điều tra |
 
-**Hai mức thẩm quyền:**
+Hai mức thẩm quyền:
 
-- **Mức đầy đủ**: đối với tội phạm ít nghiêm trọng trong trường hợp phạm tội quả tang, chứng cứ và lý lịch người phạm tội rõ ràng, được khởi tố vụ án, khám nghiệm hiện trường, khám xét, lấy lời khai, thu giữ, tạm giữ và bảo quản vật chứng, tài liệu, trưng cầu giám định, khởi tố bị can, tiến hành các biện pháp điều tra khác theo quy định và **kết thúc điều tra, chuyển hồ sơ cho Viện kiểm sát trong thời hạn 01 tháng** kể từ ngày ra quyết định khởi tố vụ án.
-- **Mức hạn chế**: đối với tội phạm nghiêm trọng, rất nghiêm trọng, đặc biệt nghiêm trọng hoặc tội phạm ít nghiêm trọng nhưng phức tạp, chỉ được khởi tố vụ án, tiến hành hoạt động điều tra ban đầu và **chuyển hồ sơ cho Cơ quan điều tra có thẩm quyền trong thời hạn 07 ngày** kể từ ngày ra quyết định khởi tố vụ án.
+- Mức đầy đủ: đối với tội phạm ít nghiêm trọng trong trường hợp phạm tội quả tang, chứng cứ và lý lịch người phạm tội rõ ràng, được khởi tố vụ án, khám nghiệm hiện trường, khám xét, lấy lời khai, thu giữ, tạm giữ và bảo quản vật chứng, tài liệu, trưng cầu giám định, khởi tố bị can, tiến hành các biện pháp điều tra khác theo quy định và kết thúc điều tra, chuyển hồ sơ cho Viện kiểm sát trong thời hạn 01 tháng kể từ ngày ra quyết định khởi tố vụ án.
+- Mức hạn chế: đối với tội phạm nghiêm trọng, rất nghiêm trọng, đặc biệt nghiêm trọng hoặc tội phạm ít nghiêm trọng nhưng phức tạp, chỉ được khởi tố vụ án, tiến hành hoạt động điều tra ban đầu và chuyển hồ sơ cho Cơ quan điều tra có thẩm quyền trong thời hạn 07 ngày kể từ ngày ra quyết định khởi tố vụ án.
 
-> **[MỚI 2025]** Luật số 99/2025/QH15 đã điều chỉnh phạm vi thẩm quyền điều tra của một số lực lượng nêu trên. Khi tiếp nhận hồ sơ do các cơ quan này chuyển đến, phải kiểm tra xem hoạt động điều tra đã thực hiện có nằm trong thẩm quyền của họ hay không, vì hoạt động vượt thẩm quyền sẽ không có giá trị pháp lý.
+> [MỚI 2025] Luật số 99/2025/QH15 đã điều chỉnh phạm vi thẩm quyền điều tra của một số lực lượng nêu trên. Khi tiếp nhận hồ sơ do các cơ quan này chuyển đến, phải kiểm tra xem hoạt động điều tra đã thực hiện có nằm trong thẩm quyền của họ hay không, vì hoạt động vượt thẩm quyền sẽ không có giá trị pháp lý.
 
 ---
 
@@ -155,14 +155,14 @@ Thẩm quyền điều tra được xác định theo ba tiêu chí, phải ki�
 
 ### 1. Theo sự việc (loại tội phạm)
 
-- Cơ quan **An ninh điều tra** điều tra các tội phạm:
+- Cơ quan An ninh điều tra điều tra các tội phạm:
   + Các tội xâm phạm an ninh quốc gia (Chương XIII BLHS).
   + Các tội phá hoại hòa bình, chống loài người và tội phạm chiến tranh (Chương XXVI BLHS).
   + Một số tội phạm khác theo quy định của pháp luật.
-- Cơ quan **Cảnh sát điều tra** điều tra tất cả các tội phạm, trừ:
+- Cơ quan Cảnh sát điều tra điều tra tất cả các tội phạm, trừ:
   + Những tội phạm thuộc thẩm quyền của Cơ quan An ninh điều tra.
   + Những tội phạm thuộc thẩm quyền của Cơ quan điều tra Viện kiểm sát nhân dân tối cao.
-- Cơ quan điều tra **Viện kiểm sát nhân dân tối cao** điều tra tội phạm xâm phạm hoạt động tư pháp, tội phạm về tham nhũng, chức vụ xảy ra trong hoạt động tư pháp mà người phạm tội là cán bộ, công chức thuộc Cơ quan điều tra, Tòa án, Viện kiểm sát, cơ quan thi hành án, người có thẩm quyền tiến hành hoạt động tư pháp.
+- Cơ quan điều tra Viện kiểm sát nhân dân tối cao điều tra tội phạm xâm phạm hoạt động tư pháp, tội phạm về tham nhũng, chức vụ xảy ra trong hoạt động tư pháp mà người phạm tội là cán bộ, công chức thuộc Cơ quan điều tra, Tòa án, Viện kiểm sát, cơ quan thi hành án, người có thẩm quyền tiến hành hoạt động tư pháp.
 
 ### 2. Theo đối tượng
 
@@ -172,9 +172,9 @@ Thẩm quyền điều tra được xác định theo ba tiêu chí, phải ki�
 
 ### 3. Theo lãnh thổ và theo cấp
 
-**Nguyên tắc:** Cơ quan điều tra có thẩm quyền điều tra những vụ án hình sự mà tội phạm xảy ra trên địa phận của mình. Trường hợp tội phạm được thực hiện tại nhiều nơi khác nhau hoặc không xác định được địa điểm xảy ra tội phạm thì việc điều tra thuộc thẩm quyền của Cơ quan điều tra nơi phát hiện tội phạm, nơi bị can cư trú hoặc bị bắt.
+Nguyên tắc: Cơ quan điều tra có thẩm quyền điều tra những vụ án hình sự mà tội phạm xảy ra trên địa phận của mình. Trường hợp tội phạm được thực hiện tại nhiều nơi khác nhau hoặc không xác định được địa điểm xảy ra tội phạm thì việc điều tra thuộc thẩm quyền của Cơ quan điều tra nơi phát hiện tội phạm, nơi bị can cư trú hoặc bị bắt.
 
-**Phân cấp:** Thẩm quyền điều tra theo cấp được xác định tương ứng với thẩm quyền xét xử của Tòa án. Sau năm 2025:
+Phân cấp: Thẩm quyền điều tra theo cấp được xác định tương ứng với thẩm quyền xét xử của Tòa án. Sau năm 2025:
 
 | Cấp | Thẩm quyền |
 |---|---|
@@ -187,17 +187,17 @@ Theo Điều 268 BLTTHS được sửa đổi bởi Luật số 99/2025/QH15, Th
 
 | Tòa án | Thẩm quyền xét xử sơ thẩm |
 |---|---|
-| Tòa án nhân dân khu vực | Vụ án về tội phạm ít nghiêm trọng, nghiêm trọng, rất nghiêm trọng và **tội phạm đặc biệt nghiêm trọng mà mức cao nhất của khung hình phạt do BLHS quy định đến 20 năm tù** |
-| Tòa án nhân dân cấp tỉnh | Vụ án về tội phạm đặc biệt nghiêm trọng mà mức cao nhất của khung hình phạt là **tù chung thân hoặc tử hình**; vụ án thuộc thẩm quyền của Tòa án nhân dân khu vực nhưng được lấy lên để xét xử |
+| Tòa án nhân dân khu vực | Vụ án về tội phạm ít nghiêm trọng, nghiêm trọng, rất nghiêm trọng và tội phạm đặc biệt nghiêm trọng mà mức cao nhất của khung hình phạt do BLHS quy định đến 20 năm tù |
+| Tòa án nhân dân cấp tỉnh | Vụ án về tội phạm đặc biệt nghiêm trọng mà mức cao nhất của khung hình phạt là tù chung thân hoặc tử hình; vụ án thuộc thẩm quyền của Tòa án nhân dân khu vực nhưng được lấy lên để xét xử |
 
-**Các trường hợp Tòa án nhân dân cấp tỉnh lấy lên xét xử:**
+Các trường hợp Tòa án nhân dân cấp tỉnh lấy lên xét xử:
 
 - Vụ án có nhiều tình tiết phức tạp khó đánh giá, thống nhất về tính chất vụ án.
 - Vụ án liên quan đến nhiều cấp, nhiều ngành.
 - Vụ án mà bị cáo là cán bộ lãnh đạo chủ chốt từ cấp tỉnh trở lên, người có chức sắc trong tôn giáo hoặc có uy tín cao trong dân tộc thiểu số.
 - Vụ án có ảnh hưởng đến chính trị, đối ngoại; dư luận xã hội đặc biệt quan tâm.
 
-> **[CẢNH BÁO]** Mốc 20 năm tù là thay đổi quan trọng so với mốc 15 năm tù trước đây. Khi xác định khung hình phạt, phải lấy **mức cao nhất của khung hình phạt mà điều luật quy định**, không phải mức hình phạt dự kiến áp dụng cho bị can.
+> [CẢNH BÁO] Mốc 20 năm tù là thay đổi quan trọng so với mốc 15 năm tù trước đây. Khi xác định khung hình phạt, phải lấy mức cao nhất của khung hình phạt mà điều luật quy định, không phải mức hình phạt dự kiến áp dụng cho bị can.
 
 ---
 
@@ -237,7 +237,7 @@ Nơi tội phạm xảy ra. Nếu nhiều nơi hoặc không xác định đư�
 
 ### Bước 7. Kiểm tra trường hợp đặc biệt
 
-- Có người dưới 18 tuổi: áp dụng thêm quy định của Luật Tư pháp người chưa thành niên, phải **tách vụ án** theo quy định. Xem Phần 17.
+- Có người dưới 18 tuổi: áp dụng thêm quy định của Luật Tư pháp người chưa thành niên, phải tách vụ án theo quy định. Xem Phần 17.
 - Có pháp nhân thương mại: áp dụng thủ tục tại Chương XXIX BLTTHS. Xem Phần 16.
 - Có yếu tố nước ngoài: xem Phần 18.
 - Có quân nhân: xem xét thẩm quyền của Cơ quan điều tra trong Quân đội nhân dân.
@@ -248,7 +248,7 @@ Nơi tội phạm xảy ra. Nếu nhiều nơi hoặc không xác định đư�
 
 ### 1. Căn cứ chuyển
 
-Viện kiểm sát cùng cấp **quyết định việc chuyển vụ án** để điều tra khi thuộc một trong các trường hợp:
+Viện kiểm sát cùng cấp quyết định việc chuyển vụ án để điều tra khi thuộc một trong các trường hợp:
 
 - Cơ quan điều tra cùng cấp xét thấy vụ án không thuộc thẩm quyền điều tra của mình và đề nghị chuyển vụ án.
 - Cơ quan điều tra cấp trên rút vụ án để điều tra.
@@ -265,9 +265,9 @@ Viện kiểm sát cùng cấp **quyết định việc chuyển vụ án** đ�
 
 ### 3. Lưu ý quan trọng về thời hạn
 
-**Thời hạn điều tra được tính tiếp**, không bắt đầu lại từ đầu khi chuyển vụ án. Đây là lỗi tính toán phổ biến. Thời hạn tạm giam cũng được tính liên tục.
+Thời hạn điều tra được tính tiếp, không bắt đầu lại từ đầu khi chuyển vụ án. Đây là lỗi tính toán phổ biến. Thời hạn tạm giam cũng được tính liên tục.
 
-> **[CẢNH BÁO]** Trường hợp vụ án do Cơ quan điều tra không có thẩm quyền khởi tố thì các hoạt động điều tra đã tiến hành vẫn có giá trị nếu được thực hiện đúng trình tự, thủ tục. Tuy nhiên quyết định khởi tố vụ án, khởi tố bị can do cơ quan không có thẩm quyền ban hành phải được xem xét hủy bỏ và ban hành lại bởi cơ quan có thẩm quyền.
+> [CẢNH BÁO] Trường hợp vụ án do Cơ quan điều tra không có thẩm quyền khởi tố thì các hoạt động điều tra đã tiến hành vẫn có giá trị nếu được thực hiện đúng trình tự, thủ tục. Tuy nhiên quyết định khởi tố vụ án, khởi tố bị can do cơ quan không có thẩm quyền ban hành phải được xem xét hủy bỏ và ban hành lại bởi cơ quan có thẩm quyền.
 
 ---
 
@@ -283,7 +283,7 @@ Cơ quan điều tra có thể nhập để tiến hành điều tra theo thẩm
 
 ### 2. Tách vụ án
 
-Cơ quan điều tra chỉ được tách vụ án trong trường hợp **cần thiết khi không thể hoàn thành sớm việc điều tra đối với tất cả các tội phạm** và nếu việc tách đó **không ảnh hưởng đến việc xác định sự thật khách quan, toàn diện của vụ án**.
+Cơ quan điều tra chỉ được tách vụ án trong trường hợp cần thiết khi không thể hoàn thành sớm việc điều tra đối với tất cả các tội phạm và nếu việc tách đó không ảnh hưởng đến việc xác định sự thật khách quan, toàn diện của vụ án.
 
 ### 3. Thủ tục
 
@@ -291,9 +291,9 @@ Quyết định nhập hoặc tách vụ án phải gửi cho Viện kiểm sát
 
 ### 4. Trường hợp bắt buộc tách vụ án [MỚI 2026]
 
-Theo Luật Tư pháp người chưa thành niên năm 2024 có hiệu lực từ ngày 01/01/2026, trong vụ án có cả bị can là người chưa thành niên và bị can là người đã thành niên, Cơ quan điều tra **phải tách vụ án** để giải quyết độc lập đối với bị can là người chưa thành niên. Tài liệu, chứng cứ thu thập được vẫn được sử dụng chung cho các vụ án đã tách. Xem Phần 17.
+Theo Luật Tư pháp người chưa thành niên năm 2024 có hiệu lực từ ngày 01/01/2026, trong vụ án có cả bị can là người chưa thành niên và bị can là người đã thành niên, Cơ quan điều tra phải tách vụ án để giải quyết độc lập đối với bị can là người chưa thành niên. Tài liệu, chứng cứ thu thập được vẫn được sử dụng chung cho các vụ án đã tách. Xem Phần 17.
 
-> **[CẢNH BÁO]** Tách vụ án tùy tiện để "giảm áp lực thời hạn" là vi phạm. Viện kiểm sát thường phát hiện qua việc so sánh nội dung hai vụ án tách ra. Hậu quả là trả hồ sơ yêu cầu nhập lại, làm mất thời gian và uy tín.
+> [CẢNH BÁO] Tách vụ án tùy tiện để "giảm áp lực thời hạn" là vi phạm. Viện kiểm sát thường phát hiện qua việc so sánh nội dung hai vụ án tách ra. Hậu quả là trả hồ sơ yêu cầu nhập lại, làm mất thời gian và uy tín.
 
 ---
 
@@ -305,7 +305,7 @@ Khi cần thiết, Cơ quan điều tra ủy thác cho Cơ quan điều tra khá
 
 ### 2. Trách nhiệm của cơ quan được ủy thác
 
-Cơ quan điều tra được ủy thác **phải thực hiện đầy đủ những việc được ủy thác** trong thời hạn mà Cơ quan điều tra ủy thác yêu cầu và chịu trách nhiệm trước pháp luật về kết quả thực hiện ủy thác điều tra. Trường hợp không thực hiện được việc ủy thác thì phải có ngay văn bản nêu rõ lý do gửi Cơ quan điều tra đã ủy thác.
+Cơ quan điều tra được ủy thác phải thực hiện đầy đủ những việc được ủy thác trong thời hạn mà Cơ quan điều tra ủy thác yêu cầu và chịu trách nhiệm trước pháp luật về kết quả thực hiện ủy thác điều tra. Trường hợp không thực hiện được việc ủy thác thì phải có ngay văn bản nêu rõ lý do gửi Cơ quan điều tra đã ủy thác.
 
 ### 3. Kỹ năng soạn quyết định ủy thác điều tra
 
@@ -313,7 +313,7 @@ Quyết định ủy thác chung chung là nguyên nhân khiến kết quả ủ
 
 - Tóm tắt nội dung vụ án đủ để cơ quan được ủy thác hiểu bối cảnh.
 - Danh mục từng việc cụ thể cần thực hiện, đánh số thứ tự.
-- Đối với lấy lời khai: họ tên, địa chỉ người cần lấy lời khai; **danh mục câu hỏi cần làm rõ**.
+- Đối với lấy lời khai: họ tên, địa chỉ người cần lấy lời khai; danh mục câu hỏi cần làm rõ.
 - Đối với xác minh: nội dung cần xác minh, cơ quan cần làm việc, tài liệu cần thu thập.
 - Thời hạn yêu cầu hoàn thành.
 - Địa chỉ, số điện thoại, họ tên Điều tra viên đầu mối để liên hệ.
@@ -341,7 +341,7 @@ Viện kiểm sát có thẩm quyền giải quyết tranh chấp về thẩm qu
 
 ### 2. Nguyên tắc xử lý khi chưa rõ thẩm quyền
 
-> **[BẮT BUỘC]** Trong khi chưa xác định được thẩm quyền, cơ quan tiếp nhận ban đầu **vẫn phải thực hiện các biện pháp cấp bách**: bảo vệ hiện trường, cấp cứu người bị nạn, ngăn chặn hành vi phạm tội đang tiếp diễn, truy bắt người phạm tội quả tang, thu thập, bảo quản dấu vết, vật chứng dễ bị mất mát hoặc thay đổi.
+> [BẮT BUỘC] Trong khi chưa xác định được thẩm quyền, cơ quan tiếp nhận ban đầu vẫn phải thực hiện các biện pháp cấp bách: bảo vệ hiện trường, cấp cứu người bị nạn, ngăn chặn hành vi phạm tội đang tiếp diễn, truy bắt người phạm tội quả tang, thu thập, bảo quản dấu vết, vật chứng dễ bị mất mát hoặc thay đổi.
 
 Không được viện lý do "không thuộc thẩm quyền" để từ chối tiếp nhận hoặc chậm trễ xử lý ban đầu. Đây là vi phạm nghiêm trọng và thường là nguyên nhân làm mất chứng cứ không khôi phục được.
 

@@ -18,32 +18,32 @@
 
 | Quy tắc | Nội dung |
 |---|---|
-| **Thời hạn tính theo ngày** | Thời hạn hết vào **lúc 24 giờ ngày cuối cùng** của thời hạn |
-| **Thời hạn tính theo tháng** | Thời hạn hết vào **ngày trùng của tháng sau**. Nếu tháng đó không có ngày trùng thì thời hạn hết vào **ngày cuối cùng của tháng** đó. Nếu thời hạn hết vào **ngày nghỉ** thì **ngày làm việc đầu tiên tiếp theo** được tính là ngày cuối cùng của thời hạn |
-| **Thời hạn tạm giữ, tạm giam** | Thời hạn hết vào **ngày kết thúc thời hạn được ghi trong lệnh, quyết định**. Nếu thời hạn được tính bằng tháng thì **01 tháng được tính là 30 ngày** |
-| **Ban đêm** | Được tính **từ 22 giờ đến 06 giờ sáng ngày hôm sau** |
+| Thời hạn tính theo ngày | Thời hạn hết vào lúc 24 giờ ngày cuối cùng của thời hạn |
+| Thời hạn tính theo tháng | Thời hạn hết vào ngày trùng của tháng sau. Nếu tháng đó không có ngày trùng thì thời hạn hết vào ngày cuối cùng của tháng đó. Nếu thời hạn hết vào ngày nghỉ thì ngày làm việc đầu tiên tiếp theo được tính là ngày cuối cùng của thời hạn |
+| Thời hạn tạm giữ, tạm giam | Thời hạn hết vào ngày kết thúc thời hạn được ghi trong lệnh, quyết định. Nếu thời hạn được tính bằng tháng thì 01 tháng được tính là 30 ngày |
+| Ban đêm | Được tính từ 22 giờ đến 06 giờ sáng ngày hôm sau |
 
-> **[BẮT BUỘC]** Quy tắc **"01 tháng tạm giữ, tạm giam được tính là 30 ngày"** là quy tắc đặc thù, khác với cách tính thời hạn theo tháng thông thường. Đây là nguồn sai sót tính toán nghiêm trọng nhất. Ví dụ: lệnh tạm giam 04 tháng từ ngày 15/01 thì thời hạn là 120 ngày, không phải đến ngày 15/05.
+> [BẮT BUỘC] Quy tắc "01 tháng tạm giữ, tạm giam được tính là 30 ngày" là quy tắc đặc thù, khác với cách tính thời hạn theo tháng thông thường. Đây là nguồn sai sót tính toán nghiêm trọng nhất. Ví dụ: lệnh tạm giam 04 tháng từ ngày 15/01 thì thời hạn là 120 ngày, không phải đến ngày 15/05.
 
 ### 2. Thời hạn đối với đơn, giấy tờ gửi qua trung gian
 
 | Phương thức | Cách tính |
 |---|---|
-| Gửi qua **dịch vụ bưu chính** | Thời hạn được tính theo **dấu bưu chính nơi gửi** |
-| Gửi qua **cơ sở giam giữ** | Thời hạn được tính **từ ngày Trưởng Nhà tạm giữ, Trưởng Buồng tạm giữ thuộc Đồn biên phòng, Giám thị Trại tạm giam, Giám thị Trại giam nhận đơn hoặc giấy tờ đó** |
+| Gửi qua dịch vụ bưu chính | Thời hạn được tính theo dấu bưu chính nơi gửi |
+| Gửi qua cơ sở giam giữ | Thời hạn được tính từ ngày Trưởng Nhà tạm giữ, Trưởng Buồng tạm giữ thuộc Đồn biên phòng, Giám thị Trại tạm giam, Giám thị Trại giam nhận đơn hoặc giấy tờ đó |
 
-> **[CẢNH BÁO]** Khi nhận đơn khiếu nại, kháng cáo, đơn yêu cầu từ bị can đang bị tạm giam, phải xác định ngày Giám thị nhận đơn, không phải ngày Cơ quan điều tra nhận được. Tính sai có thể dẫn đến từ chối giải quyết đơn còn trong thời hạn.
+> [CẢNH BÁO] Khi nhận đơn khiếu nại, kháng cáo, đơn yêu cầu từ bị can đang bị tạm giam, phải xác định ngày Giám thị nhận đơn, không phải ngày Cơ quan điều tra nhận được. Tính sai có thể dẫn đến từ chối giải quyết đơn còn trong thời hạn.
 
 ### 3. Phân loại tội phạm làm cơ sở xác định thời hạn (Điều 9 BLHS)
 
 | Loại tội phạm | Mức cao nhất của khung hình phạt |
 |---|---|
-| **Ít nghiêm trọng** | Phạt tiền, phạt cải tạo không giam giữ hoặc **phạt tù đến 03 năm** |
-| **Nghiêm trọng** | Phạt tù **trên 03 năm đến 07 năm** |
-| **Rất nghiêm trọng** | Phạt tù **trên 07 năm đến 15 năm** |
-| **Đặc biệt nghiêm trọng** | Phạt tù **trên 15 năm đến 20 năm**, tù chung thân hoặc tử hình |
+| Ít nghiêm trọng | Phạt tiền, phạt cải tạo không giam giữ hoặc phạt tù đến 03 năm |
+| Nghiêm trọng | Phạt tù trên 03 năm đến 07 năm |
+| Rất nghiêm trọng | Phạt tù trên 07 năm đến 15 năm |
+| Đặc biệt nghiêm trọng | Phạt tù trên 15 năm đến 20 năm, tù chung thân hoặc tử hình |
 
-> **[BẮT BUỘC]** Căn cứ xác định loại tội phạm là **mức cao nhất của khung hình phạt mà điều luật quy định** cho khoản được áp dụng, **không phải** mức hình phạt dự kiến áp dụng cho bị can.
+> [BẮT BUỘC] Căn cứ xác định loại tội phạm là mức cao nhất của khung hình phạt mà điều luật quy định cho khoản được áp dụng, không phải mức hình phạt dự kiến áp dụng cho bị can.
 
 ---
 
@@ -51,15 +51,15 @@
 
 | Nội dung | Thời hạn | Điều kiện | Căn cứ |
 |---|---|---|---|
-| Thông báo việc tiếp nhận nguồn tin cho Viện kiểm sát | **03 ngày** kể từ ngày tiếp nhận | Bắt buộc | Điều 146 |
-| Thời hạn giải quyết cơ bản | **20 ngày** kể từ ngày nhận được tố giác, tin báo, kiến nghị khởi tố | | Điều 147 |
-| Thời hạn kéo dài | **không quá 02 tháng** | Vụ việc có nhiều tình tiết phức tạp hoặc phải kiểm tra, xác minh tại nhiều địa điểm | Điều 147 |
-| Gia hạn | **một lần, không quá 02 tháng** | Viện trưởng Viện kiểm sát quyết định | Điều 147 |
-| **Tổng tối đa** | **04 tháng** | | |
-| Thời điểm đề nghị gia hạn | **Chậm nhất 05 ngày trước khi hết thời hạn** | Bắt buộc | Điều 147 |
-| Gửi quyết định tạm đình chỉ giải quyết nguồn tin | **24 giờ** kể từ khi ra quyết định | Bắt buộc | Điều 148 |
-| Thời hạn giải quyết tiếp sau phục hồi | **không quá 01 tháng** kể từ ngày ra quyết định phục hồi | | Điều 149 |
-| Gửi quyết định phục hồi giải quyết nguồn tin | **03 ngày** kể từ ngày ra quyết định | Bắt buộc | Điều 149 |
+| Thông báo việc tiếp nhận nguồn tin cho Viện kiểm sát | 03 ngày kể từ ngày tiếp nhận | Bắt buộc | Điều 146 |
+| Thời hạn giải quyết cơ bản | 20 ngày kể từ ngày nhận được tố giác, tin báo, kiến nghị khởi tố | | Điều 147 |
+| Thời hạn kéo dài | không quá 02 tháng | Vụ việc có nhiều tình tiết phức tạp hoặc phải kiểm tra, xác minh tại nhiều địa điểm | Điều 147 |
+| Gia hạn | một lần, không quá 02 tháng | Viện trưởng Viện kiểm sát quyết định | Điều 147 |
+| Tổng tối đa | 04 tháng | | |
+| Thời điểm đề nghị gia hạn | Chậm nhất 05 ngày trước khi hết thời hạn | Bắt buộc | Điều 147 |
+| Gửi quyết định tạm đình chỉ giải quyết nguồn tin | 24 giờ kể từ khi ra quyết định | Bắt buộc | Điều 148 |
+| Thời hạn giải quyết tiếp sau phục hồi | không quá 01 tháng kể từ ngày ra quyết định phục hồi | | Điều 149 |
+| Gửi quyết định phục hồi giải quyết nguồn tin | 03 ngày kể từ ngày ra quyết định | Bắt buộc | Điều 149 |
 
 ---
 
@@ -67,36 +67,36 @@
 
 ### 1. Thời hạn điều tra và gia hạn
 
-| Loại tội phạm | Thời hạn ban đầu | Gia hạn | **Tổng tối đa** |
+| Loại tội phạm | Thời hạn ban đầu | Gia hạn | Tổng tối đa |
 |---|---|---|---|
-| **Ít nghiêm trọng** | 02 tháng | **01 lần**, không quá 02 tháng | **04 tháng** |
-| **Nghiêm trọng** | 03 tháng | **02 lần**: lần 1 không quá 03 tháng, lần 2 không quá 02 tháng | **08 tháng** |
-| **Rất nghiêm trọng** | 04 tháng | **02 lần**, mỗi lần không quá 04 tháng | **12 tháng** |
-| **Đặc biệt nghiêm trọng** | 04 tháng | **03 lần**, mỗi lần không quá 04 tháng | **16 tháng** |
+| Ít nghiêm trọng | 02 tháng | 01 lần, không quá 02 tháng | 04 tháng |
+| Nghiêm trọng | 03 tháng | 02 lần: lần 1 không quá 03 tháng, lần 2 không quá 02 tháng | 08 tháng |
+| Rất nghiêm trọng | 04 tháng | 02 lần, mỗi lần không quá 04 tháng | 12 tháng |
+| Đặc biệt nghiêm trọng | 04 tháng | 03 lần, mỗi lần không quá 04 tháng | 16 tháng |
 
 ### 2. Gia hạn đặc biệt
 
 | Trường hợp | Thẩm quyền | Thời hạn thêm |
 |---|---|---|
-| Tội phạm **đặc biệt nghiêm trọng** mà thời hạn gia hạn đã hết nhưng do tính chất **rất phức tạp** của vụ án mà chưa thể kết thúc điều tra | **Viện trưởng Viện kiểm sát nhân dân tối cao** | **một lần, không quá 04 tháng** (tổng tối đa 20 tháng) |
-| Tội **xâm phạm an ninh quốc gia** | **Viện trưởng Viện kiểm sát nhân dân tối cao** | **một lần, không quá 04 tháng** |
+| Tội phạm đặc biệt nghiêm trọng mà thời hạn gia hạn đã hết nhưng do tính chất rất phức tạp của vụ án mà chưa thể kết thúc điều tra | Viện trưởng Viện kiểm sát nhân dân tối cao | một lần, không quá 04 tháng (tổng tối đa 20 tháng) |
+| Tội xâm phạm an ninh quốc gia | Viện trưởng Viện kiểm sát nhân dân tối cao | một lần, không quá 04 tháng |
 
 ### 3. Hai quy tắc quan trọng
 
-> **[BẮT BUỘC]** **Quy tắc 1:** Trường hợp **thay đổi hoặc bổ sung quyết định khởi tố vụ án hình sự, nhập vụ án** thì **tổng thời hạn điều tra không vượt quá** thời hạn quy định theo loại tội phạm. Thay đổi, bổ sung quyết định khởi tố **không làm thời hạn điều tra bắt đầu lại từ đầu**.
+> [BẮT BUỘC] Quy tắc 1: Trường hợp thay đổi hoặc bổ sung quyết định khởi tố vụ án hình sự, nhập vụ án thì tổng thời hạn điều tra không vượt quá thời hạn quy định theo loại tội phạm. Thay đổi, bổ sung quyết định khởi tố không làm thời hạn điều tra bắt đầu lại từ đầu.
 
-> **[BẮT BUỘC]** **Quy tắc 2:** Khi đã **hết thời hạn gia hạn điều tra** mà **không chứng minh được bị can đã thực hiện tội phạm** thì Cơ quan điều tra **phải ra quyết định đình chỉ điều tra**.
+> [BẮT BUỘC] Quy tắc 2: Khi đã hết thời hạn gia hạn điều tra mà không chứng minh được bị can đã thực hiện tội phạm thì Cơ quan điều tra phải ra quyết định đình chỉ điều tra.
 
 ### 4. Thời điểm bắt đầu và kết thúc
 
-- **Bắt đầu:** từ khi **khởi tố vụ án** (ngày ra quyết định khởi tố vụ án hình sự).
-- **Kết thúc:** đến khi **kết thúc điều tra** (ngày ra bản kết luận điều tra).
+- Bắt đầu: từ khi khởi tố vụ án (ngày ra quyết định khởi tố vụ án hình sự).
+- Kết thúc: đến khi kết thúc điều tra (ngày ra bản kết luận điều tra).
 
-> **[CẢNH BÁO]** Thời hạn điều tra tính **từ khi khởi tố vụ án**, không phải từ khi khởi tố bị can. Trong án kinh tế, khoảng cách giữa hai mốc này có thể là nhiều tháng, nghĩa là khi khởi tố bị can thì thời hạn điều tra đã trôi đi đáng kể. Phải tính toán trước để không bị động.
+> [CẢNH BÁO] Thời hạn điều tra tính từ khi khởi tố vụ án, không phải từ khi khởi tố bị can. Trong án kinh tế, khoảng cách giữa hai mốc này có thể là nhiều tháng, nghĩa là khi khởi tố bị can thì thời hạn điều tra đã trôi đi đáng kể. Phải tính toán trước để không bị động.
 
 ### 5. Thời điểm đề nghị gia hạn
 
-> **[BẮT BUỘC]** **Chậm nhất là 10 ngày trước khi hết thời hạn điều tra**, Cơ quan điều tra phải có **văn bản đề nghị Viện kiểm sát gia hạn điều tra**.
+> [BẮT BUỘC] Chậm nhất là 10 ngày trước khi hết thời hạn điều tra, Cơ quan điều tra phải có văn bản đề nghị Viện kiểm sát gia hạn điều tra.
 
 ---
 
@@ -106,32 +106,32 @@
 
 | Mốc | Thời hạn | Yêu cầu |
 |---|---|---|
-| Thời hạn cơ bản | **không quá 03 ngày** | Kể từ khi Cơ quan điều tra nhận người bị giữ, người bị bắt hoặc áp giải người bị giữ, người bị bắt về trụ sở của mình, hoặc kể từ khi ra quyết định tạm giữ người phạm tội tự thú, đầu thú |
-| Gia hạn lần 1 | **không quá 03 ngày** | Trường hợp cần thiết; **phải được Viện kiểm sát phê chuẩn** |
-| Gia hạn lần 2 | **không quá 03 ngày** | Trường hợp đặc biệt; **phải được Viện kiểm sát phê chuẩn** |
-| **Tổng tối đa** | **09 ngày** | |
-| Thời hạn Viện kiểm sát xét phê chuẩn gia hạn | **12 giờ** kể từ khi nhận hồ sơ đề nghị | |
+| Thời hạn cơ bản | không quá 03 ngày | Kể từ khi Cơ quan điều tra nhận người bị giữ, người bị bắt hoặc áp giải người bị giữ, người bị bắt về trụ sở của mình, hoặc kể từ khi ra quyết định tạm giữ người phạm tội tự thú, đầu thú |
+| Gia hạn lần 1 | không quá 03 ngày | Trường hợp cần thiết; phải được Viện kiểm sát phê chuẩn |
+| Gia hạn lần 2 | không quá 03 ngày | Trường hợp đặc biệt; phải được Viện kiểm sát phê chuẩn |
+| Tổng tối đa | 09 ngày | |
+| Thời hạn Viện kiểm sát xét phê chuẩn gia hạn | 12 giờ kể từ khi nhận hồ sơ đề nghị | |
 
-> **[BẮT BUỘC]** **Thời gian tạm giữ được trừ vào thời hạn tạm giam. Một ngày tạm giữ được tính bằng một ngày tạm giam.**
+> [BẮT BUỘC] Thời gian tạm giữ được trừ vào thời hạn tạm giam. Một ngày tạm giữ được tính bằng một ngày tạm giam.
 
 ### 2. Thời hạn tạm giam để điều tra (Điều 173 BLTTHS)
 
-| Loại tội phạm | Thời hạn ban đầu | Gia hạn | **Tổng tối đa** |
+| Loại tội phạm | Thời hạn ban đầu | Gia hạn | Tổng tối đa |
 |---|---|---|---|
-| **Ít nghiêm trọng** | 02 tháng | 01 lần, không quá 01 tháng | **03 tháng** |
-| **Nghiêm trọng** | 03 tháng | 01 lần, không quá 02 tháng | **05 tháng** |
-| **Rất nghiêm trọng** | 04 tháng | 01 lần, không quá 03 tháng | **07 tháng** |
-| **Đặc biệt nghiêm trọng** | 04 tháng | 02 lần, mỗi lần không quá 04 tháng | **12 tháng** |
+| Ít nghiêm trọng | 02 tháng | 01 lần, không quá 01 tháng | 03 tháng |
+| Nghiêm trọng | 03 tháng | 01 lần, không quá 02 tháng | 05 tháng |
+| Rất nghiêm trọng | 04 tháng | 01 lần, không quá 03 tháng | 07 tháng |
+| Đặc biệt nghiêm trọng | 04 tháng | 02 lần, mỗi lần không quá 04 tháng | 12 tháng |
 
 ### 3. Gia hạn tạm giam đặc biệt (Điều 173 khoản 5, khoản 6)
 
 | Trường hợp | Thẩm quyền | Thời hạn thêm |
 |---|---|---|
-| Tội **xâm phạm an ninh quốc gia** | Viện trưởng Viện kiểm sát nhân dân tối cao | **một lần, không quá 04 tháng** |
-| Thời hạn gia hạn tạm giam đã hết mà chưa thể kết thúc điều tra và **không có căn cứ thay đổi hoặc hủy bỏ** tạm giam, tội phạm **nghiêm trọng** | Viện trưởng Viện kiểm sát nhân dân tối cao | **một lần, không quá 01 tháng** |
-| Tương tự, tội phạm **rất nghiêm trọng** | Viện trưởng Viện kiểm sát nhân dân tối cao | **một lần, không quá 02 tháng** |
-| Tương tự, tội phạm **đặc biệt nghiêm trọng** | Viện trưởng Viện kiểm sát nhân dân tối cao | **một lần, không quá 04 tháng** |
-| Trường hợp **đặc biệt** đối với tội phạm **đặc biệt nghiêm trọng xâm phạm an ninh quốc gia** mà không có căn cứ hủy bỏ tạm giam | Viện trưởng Viện kiểm sát nhân dân tối cao | Quyết định việc tạm giam **cho đến khi kết thúc việc điều tra** |
+| Tội xâm phạm an ninh quốc gia | Viện trưởng Viện kiểm sát nhân dân tối cao | một lần, không quá 04 tháng |
+| Thời hạn gia hạn tạm giam đã hết mà chưa thể kết thúc điều tra và không có căn cứ thay đổi hoặc hủy bỏ tạm giam, tội phạm nghiêm trọng | Viện trưởng Viện kiểm sát nhân dân tối cao | một lần, không quá 01 tháng |
+| Tương tự, tội phạm rất nghiêm trọng | Viện trưởng Viện kiểm sát nhân dân tối cao | một lần, không quá 02 tháng |
+| Tương tự, tội phạm đặc biệt nghiêm trọng | Viện trưởng Viện kiểm sát nhân dân tối cao | một lần, không quá 04 tháng |
+| Trường hợp đặc biệt đối với tội phạm đặc biệt nghiêm trọng xâm phạm an ninh quốc gia mà không có căn cứ hủy bỏ tạm giam | Viện trưởng Viện kiểm sát nhân dân tối cao | Quyết định việc tạm giam cho đến khi kết thúc việc điều tra |
 
 ### 4. So sánh thời hạn điều tra và thời hạn tạm giam
 
@@ -142,11 +142,11 @@
 | Rất nghiêm trọng | 12 tháng | 07 tháng | 05 tháng |
 | Đặc biệt nghiêm trọng | 16 tháng | 12 tháng | 04 tháng |
 
-> **[BẮT BUỘC]** **Thời hạn tạm giam luôn ngắn hơn thời hạn điều tra.** Hệ quả: đến một thời điểm, thời hạn tạm giam hết trong khi thời hạn điều tra còn. Khi đó **phải trả tự do hoặc thay thế bằng biện pháp ngăn chặn khác**, không được tiếp tục giam. Phải lập kế hoạch điều tra sao cho các hoạt động cần bị can bị tạm giam được hoàn thành trong thời hạn tạm giam.
+> [BẮT BUỘC] Thời hạn tạm giam luôn ngắn hơn thời hạn điều tra. Hệ quả: đến một thời điểm, thời hạn tạm giam hết trong khi thời hạn điều tra còn. Khi đó phải trả tự do hoặc thay thế bằng biện pháp ngăn chặn khác, không được tiếp tục giam. Phải lập kế hoạch điều tra sao cho các hoạt động cần bị can bị tạm giam được hoàn thành trong thời hạn tạm giam.
 
 ### 5. Thời điểm đề nghị gia hạn tạm giam
 
-> **[BẮT BUỘC]** **Chậm nhất là 10 ngày trước khi hết thời hạn tạm giam**, Cơ quan điều tra phải có **văn bản đề nghị Viện kiểm sát gia hạn tạm giam**.
+> [BẮT BUỘC] Chậm nhất là 10 ngày trước khi hết thời hạn tạm giam, Cơ quan điều tra phải có văn bản đề nghị Viện kiểm sát gia hạn tạm giam.
 
 ---
 
@@ -154,28 +154,28 @@
 
 ### 1. Phục hồi điều tra
 
-| Loại tội phạm | Thời hạn điều tra tiếp | Gia hạn | **Tổng** |
+| Loại tội phạm | Thời hạn điều tra tiếp | Gia hạn | Tổng |
 |---|---|---|---|
-| Ít nghiêm trọng | 02 tháng | 01 lần, không quá 01 tháng | **03 tháng** |
-| Nghiêm trọng | 02 tháng | 01 lần, không quá 02 tháng | **04 tháng** |
-| Rất nghiêm trọng | 03 tháng | 01 lần, không quá 02 tháng | **05 tháng** |
-| Đặc biệt nghiêm trọng | 03 tháng | 01 lần, không quá 03 tháng | **06 tháng** |
+| Ít nghiêm trọng | 02 tháng | 01 lần, không quá 01 tháng | 03 tháng |
+| Nghiêm trọng | 02 tháng | 01 lần, không quá 02 tháng | 04 tháng |
+| Rất nghiêm trọng | 03 tháng | 01 lần, không quá 02 tháng | 05 tháng |
+| Đặc biệt nghiêm trọng | 03 tháng | 01 lần, không quá 03 tháng | 06 tháng |
 
-Thời hạn tính **từ khi có quyết định phục hồi điều tra** cho đến khi kết thúc điều tra. Việc đề nghị gia hạn phải thực hiện **chậm nhất 10 ngày trước khi hết thời hạn**.
+Thời hạn tính từ khi có quyết định phục hồi điều tra cho đến khi kết thúc điều tra. Việc đề nghị gia hạn phải thực hiện chậm nhất 10 ngày trước khi hết thời hạn.
 
 ### 2. Điều tra bổ sung
 
 | Cơ quan trả hồ sơ | Thời hạn điều tra bổ sung | Số lần được trả |
 |---|---|---|
-| **Viện kiểm sát** | **không quá 02 tháng** | **hai lần** |
-| **Thẩm phán chủ tọa phiên tòa** | **không quá 01 tháng** | **một lần** |
-| **Hội đồng xét xử** | **không quá 01 tháng** | **một lần** |
+| Viện kiểm sát | không quá 02 tháng | hai lần |
+| Thẩm phán chủ tọa phiên tòa | không quá 01 tháng | một lần |
+| Hội đồng xét xử | không quá 01 tháng | một lần |
 
-Thời hạn điều tra bổ sung tính **từ ngày Cơ quan điều tra nhận lại hồ sơ vụ án và yêu cầu điều tra bổ sung**.
+Thời hạn điều tra bổ sung tính từ ngày Cơ quan điều tra nhận lại hồ sơ vụ án và yêu cầu điều tra bổ sung.
 
 ### 3. Điều tra lại
 
-Thời hạn điều tra và gia hạn điều tra thực hiện **theo quy định tại Điều 172 BLTTHS** (như điều tra ban đầu). Thời hạn tính **từ khi Cơ quan điều tra nhận hồ sơ và yêu cầu điều tra lại**.
+Thời hạn điều tra và gia hạn điều tra thực hiện theo quy định tại Điều 172 BLTTHS (như điều tra ban đầu). Thời hạn tính từ khi Cơ quan điều tra nhận hồ sơ và yêu cầu điều tra lại.
 
 ---
 
@@ -183,23 +183,23 @@ Thời hạn điều tra và gia hạn điều tra thực hiện **theo quy đ�
 
 | Nội dung giám định | Thời hạn |
 |---|---|
-| Tình trạng tâm thần (khoản 1 Điều 206) | **không quá 03 tháng** |
-| Nguyên nhân chết người (khoản 3 Điều 206) | **không quá 01 tháng** |
-| Mức độ ô nhiễm môi trường (khoản 6 Điều 206) | **không quá 01 tháng** |
-| Tuổi (khoản 2); tính chất thương tích, mức độ tổn hại sức khỏe, khả năng lao động (khoản 4); chất ma túy, vũ khí quân dụng, vật liệu nổ, chất cháy, chất độc, chất phóng xạ, tiền giả, vàng, bạc, kim khí quý, đá quý, đồ cổ (khoản 5) | **không quá 09 ngày** |
-| Các trường hợp giám định khác | **Theo quyết định trưng cầu giám định** |
+| Tình trạng tâm thần (khoản 1 Điều 206) | không quá 03 tháng |
+| Nguyên nhân chết người (khoản 3 Điều 206) | không quá 01 tháng |
+| Mức độ ô nhiễm môi trường (khoản 6 Điều 206) | không quá 01 tháng |
+| Tuổi (khoản 2); tính chất thương tích, mức độ tổn hại sức khỏe, khả năng lao động (khoản 4); chất ma túy, vũ khí quân dụng, vật liệu nổ, chất cháy, chất độc, chất phóng xạ, tiền giả, vàng, bạc, kim khí quý, đá quý, đồ cổ (khoản 5) | không quá 09 ngày |
+| Các trường hợp giám định khác | Theo quyết định trưng cầu giám định |
 | Giám định bổ sung, giám định lại | Áp dụng cùng thời hạn như trên |
 
 | Nội dung khác | Thời hạn |
 |---|---|
-| Giao, gửi quyết định trưng cầu giám định cho tổ chức giám định và cho Viện kiểm sát | **24 giờ** kể từ khi ra quyết định |
-| Tổ chức giám định gửi kết luận cho cơ quan trưng cầu | **24 giờ** kể từ khi ra kết luận |
-| Cơ quan trưng cầu gửi kết luận giám định cho Viện kiểm sát | **24 giờ** kể từ khi nhận kết luận |
-| Xem xét đề nghị trưng cầu giám định của bị can, bị cáo, bị hại, người tham gia tố tụng khác | **07 ngày** kể từ ngày nhận được đề nghị |
-| Xem xét đề nghị định giá tài sản | **07 ngày** kể từ ngày nhận được đề nghị |
-| Giao, gửi văn bản yêu cầu định giá cho Hội đồng định giá và Viện kiểm sát | **24 giờ** kể từ khi ra văn bản |
-| Hội đồng định giá gửi kết luận cho cơ quan yêu cầu | **24 giờ** kể từ khi ra kết luận |
-| Cơ quan yêu cầu gửi kết luận định giá cho Viện kiểm sát | **24 giờ** kể từ khi nhận kết luận |
+| Giao, gửi quyết định trưng cầu giám định cho tổ chức giám định và cho Viện kiểm sát | 24 giờ kể từ khi ra quyết định |
+| Tổ chức giám định gửi kết luận cho cơ quan trưng cầu | 24 giờ kể từ khi ra kết luận |
+| Cơ quan trưng cầu gửi kết luận giám định cho Viện kiểm sát | 24 giờ kể từ khi nhận kết luận |
+| Xem xét đề nghị trưng cầu giám định của bị can, bị cáo, bị hại, người tham gia tố tụng khác | 07 ngày kể từ ngày nhận được đề nghị |
+| Xem xét đề nghị định giá tài sản | 07 ngày kể từ ngày nhận được đề nghị |
+| Giao, gửi văn bản yêu cầu định giá cho Hội đồng định giá và Viện kiểm sát | 24 giờ kể từ khi ra văn bản |
+| Hội đồng định giá gửi kết luận cho cơ quan yêu cầu | 24 giờ kể từ khi ra kết luận |
+| Cơ quan yêu cầu gửi kết luận định giá cho Viện kiểm sát | 24 giờ kể từ khi nhận kết luận |
 
 ---
 
@@ -209,29 +209,29 @@ Thời hạn điều tra và gia hạn điều tra thực hiện **theo quy đ�
 
 | Loại tội phạm | Thời hạn | Gia hạn |
 |---|---|---|
-| Ít nghiêm trọng, nghiêm trọng | **20 ngày** | **không quá 10 ngày** |
-| Rất nghiêm trọng | **30 ngày** | **không quá 15 ngày** |
-| Đặc biệt nghiêm trọng | **30 ngày** | **không quá 30 ngày** |
+| Ít nghiêm trọng, nghiêm trọng | 20 ngày | không quá 10 ngày |
+| Rất nghiêm trọng | 30 ngày | không quá 15 ngày |
+| Đặc biệt nghiêm trọng | 30 ngày | không quá 30 ngày |
 
-Thời hạn tính **từ ngày nhận hồ sơ vụ án và bản kết luận điều tra**. Trong thời hạn này, Viện kiểm sát phải ra một trong các quyết định: truy tố bị can trước Tòa án; trả hồ sơ để yêu cầu điều tra bổ sung; đình chỉ hoặc tạm đình chỉ vụ án, đình chỉ hoặc tạm đình chỉ vụ án đối với bị can.
+Thời hạn tính từ ngày nhận hồ sơ vụ án và bản kết luận điều tra. Trong thời hạn này, Viện kiểm sát phải ra một trong các quyết định: truy tố bị can trước Tòa án; trả hồ sơ để yêu cầu điều tra bổ sung; đình chỉ hoặc tạm đình chỉ vụ án, đình chỉ hoặc tạm đình chỉ vụ án đối với bị can.
 
-**Thời hạn tạm giam để truy tố (Điều 241 BLTTHS):** không được quá thời hạn quyết định việc truy tố.
+Thời hạn tạm giam để truy tố (Điều 241 BLTTHS): không được quá thời hạn quyết định việc truy tố.
 
 ### 2. Thời hạn chuẩn bị xét xử (Điều 277 BLTTHS)
 
 | Loại tội phạm | Thời hạn | Gia hạn |
 |---|---|---|
-| Ít nghiêm trọng | **30 ngày** | **không quá 15 ngày** |
-| Nghiêm trọng | **45 ngày** | **không quá 15 ngày** |
-| Rất nghiêm trọng | **02 tháng** | **không quá 30 ngày** |
-| Đặc biệt nghiêm trọng | **03 tháng** | **không quá 30 ngày** |
+| Ít nghiêm trọng | 30 ngày | không quá 15 ngày |
+| Nghiêm trọng | 45 ngày | không quá 15 ngày |
+| Rất nghiêm trọng | 02 tháng | không quá 30 ngày |
+| Đặc biệt nghiêm trọng | 03 tháng | không quá 30 ngày |
 
-Thời hạn tính **từ ngày thụ lý vụ án**.
+Thời hạn tính từ ngày thụ lý vụ án.
 
 | Nội dung | Thời hạn |
 |---|---|
 | Thời hạn tạm giam để chuẩn bị xét xử | Không được quá thời hạn chuẩn bị xét xử |
-| Mở phiên tòa kể từ ngày có quyết định đưa vụ án ra xét xử | **15 ngày**; trường hợp bất khả kháng hoặc do trở ngại khách quan thì **30 ngày** |
+| Mở phiên tòa kể từ ngày có quyết định đưa vụ án ra xét xử | 15 ngày; trường hợp bất khả kháng hoặc do trở ngại khách quan thì 30 ngày |
 
 ---
 
@@ -241,25 +241,25 @@ Thời hạn tính **từ ngày thụ lý vụ án**.
 
 | Loại tội phạm | Thời hiệu |
 |---|---|
-| Ít nghiêm trọng | **05 năm** |
-| Nghiêm trọng | **10 năm** |
-| Rất nghiêm trọng | **15 năm** |
-| Đặc biệt nghiêm trọng | **20 năm** |
+| Ít nghiêm trọng | 05 năm |
+| Nghiêm trọng | 10 năm |
+| Rất nghiêm trọng | 15 năm |
+| Đặc biệt nghiêm trọng | 20 năm |
 
 ### 2. Cách tính thời hiệu
 
-- Thời hiệu truy cứu trách nhiệm hình sự được tính **từ ngày tội phạm được thực hiện**.
-- Nếu trong thời hạn thời hiệu, người phạm tội **lại thực hiện hành vi phạm tội mới** mà Bộ luật Hình sự quy định mức cao nhất của khung hình phạt đối với tội ấy **trên 01 năm tù** thì thời hiệu đối với tội cũ được **tính lại kể từ ngày thực hiện hành vi phạm tội mới**.
-- Nếu trong thời hạn thời hiệu, người phạm tội **cố tình trốn tránh và đã có quyết định truy nã** thì thời hiệu **tính lại kể từ khi người đó ra đầu thú hoặc bị bắt giữ**.
+- Thời hiệu truy cứu trách nhiệm hình sự được tính từ ngày tội phạm được thực hiện.
+- Nếu trong thời hạn thời hiệu, người phạm tội lại thực hiện hành vi phạm tội mới mà Bộ luật Hình sự quy định mức cao nhất của khung hình phạt đối với tội ấy trên 01 năm tù thì thời hiệu đối với tội cũ được tính lại kể từ ngày thực hiện hành vi phạm tội mới.
+- Nếu trong thời hạn thời hiệu, người phạm tội cố tình trốn tránh và đã có quyết định truy nã thì thời hiệu tính lại kể từ khi người đó ra đầu thú hoặc bị bắt giữ.
 
 ### 3. Các trường hợp không áp dụng thời hiệu (Điều 28 BLHS)
 
 - Các tội xâm phạm an ninh quốc gia (Chương XIII BLHS).
 - Các tội phá hoại hòa bình, chống loài người và tội phạm chiến tranh (Chương XXVI BLHS).
-- **Tội tham ô tài sản** thuộc trường hợp quy định tại **khoản 3 và khoản 4 Điều 353** BLHS.
-- **Tội nhận hối lộ** thuộc trường hợp quy định tại **khoản 3 và khoản 4 Điều 354** BLHS.
+- Tội tham ô tài sản thuộc trường hợp quy định tại khoản 3 và khoản 4 Điều 353 BLHS.
+- Tội nhận hối lộ thuộc trường hợp quy định tại khoản 3 và khoản 4 Điều 354 BLHS.
 
-> **[BẮT BUỘC]** Trong án kinh tế, tham nhũng, hành vi thường bị phát hiện nhiều năm sau khi thực hiện. **Phải kiểm tra thời hiệu ngay ở bước đầu tiên** khi tiếp nhận nguồn tin, trước khi tổ chức xác minh. Khởi tố vụ án đã hết thời hiệu là vi phạm, phải đình chỉ và có thể phát sinh trách nhiệm bồi thường.
+> [BẮT BUỘC] Trong án kinh tế, tham nhũng, hành vi thường bị phát hiện nhiều năm sau khi thực hiện. Phải kiểm tra thời hiệu ngay ở bước đầu tiên khi tiếp nhận nguồn tin, trước khi tổ chức xác minh. Khởi tố vụ án đã hết thời hiệu là vi phạm, phải đình chỉ và có thể phát sinh trách nhiệm bồi thường.
 
 ---
 
@@ -298,17 +298,17 @@ Thời hạn tính **từ ngày thụ lý vụ án**.
 | Quyết định tạm đình chỉ việc giải quyết nguồn tin | 24 giờ kể từ khi ra quyết định | Gửi kèm tài liệu | Điều 148 |
 | Quyết định phục hồi giải quyết nguồn tin | 03 ngày kể từ khi ra quyết định | Gửi | Điều 149 |
 
-> **[CẦN ĐỐI CHIẾU]** Bảng trên là bảng tra nhanh. Thời hạn cụ thể của từng loại văn bản phải đối chiếu với điều luật tương ứng trong bản hợp nhất hiện hành của Bộ luật Tố tụng hình sự.
+> [CẦN ĐỐI CHIẾU] Bảng trên là bảng tra nhanh. Thời hạn cụ thể của từng loại văn bản phải đối chiếu với điều luật tương ứng trong bản hợp nhất hiện hành của Bộ luật Tố tụng hình sự.
 
 ---
 
 ## XI. BẢNG THEO DÕI THỜI HẠN CỦA VỤ ÁN
 
-> **[BẮT BUỘC]** Mỗi vụ án phải có một bảng theo dõi thời hạn, **dán ở bìa trong hồ sơ**, cập nhật ngay khi phát sinh sự kiện pháp lý.
+> [BẮT BUỘC] Mỗi vụ án phải có một bảng theo dõi thời hạn, dán ở bìa trong hồ sơ, cập nhật ngay khi phát sinh sự kiện pháp lý.
 
 ### Mẫu bảng theo dõi
 
-**A. Thông tin cơ bản**
+A. Thông tin cơ bản
 
 | Nội dung | Thông tin |
 |---|---|
@@ -320,7 +320,7 @@ Thời hạn tính **từ ngày thụ lý vụ án**.
 | Điều tra viên thụ lý | |
 | Kiểm sát viên thụ lý | |
 
-**B. Thời hạn giải quyết nguồn tin**
+B. Thời hạn giải quyết nguồn tin
 
 | Mốc | Ngày | Ghi chú |
 |---|---|---|
@@ -331,7 +331,7 @@ Thời hạn tính **từ ngày thụ lý vụ án**.
 | Hạn gửi đề nghị gia hạn (05 ngày trước) | | |
 | Hết thời hạn gia hạn | | |
 
-**C. Thời hạn điều tra**
+C. Thời hạn điều tra
 
 | Lần | Từ ngày | Đến ngày | Hạn gửi đề nghị gia hạn (10 ngày trước) | Ngày Viện kiểm sát gia hạn |
 |---|---|---|---|---|
@@ -340,19 +340,19 @@ Thời hạn tính **từ ngày thụ lý vụ án**.
 | Gia hạn 2 | | | | |
 | Gia hạn 3 | | | | |
 
-**D. Thời hạn tạm giữ, tạm giam theo từng bị can**
+D. Thời hạn tạm giữ, tạm giam theo từng bị can
 
 | Bị can | Số ngày tạm giữ | Tạm giam từ ngày | Đến ngày (ghi trong lệnh) | Số ngày tạm giữ được trừ | Ngày hết hạn thực tế | Hạn gửi đề nghị gia hạn (10 ngày trước) |
 |---|---|---|---|---|---|---|
 | | | | | | | |
 
-**E. Thời hạn giám định, định giá**
+E. Thời hạn giám định, định giá
 
 | Nội dung | Ngày trưng cầu, yêu cầu | Ngày gửi | Thời hạn yêu cầu | Ngày đôn đốc | Ngày nhận kết luận |
 |---|---|---|---|---|---|
 | | | | | | |
 
-**F. Thời hiệu truy cứu trách nhiệm hình sự**
+F. Thời hiệu truy cứu trách nhiệm hình sự
 
 | Hành vi | Ngày thực hiện | Loại tội phạm | Thời hiệu | Ngày hết thời hiệu | Có thuộc trường hợp không áp dụng thời hiệu |
 |---|---|---|---|---|---|

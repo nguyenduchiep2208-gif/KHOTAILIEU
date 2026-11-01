@@ -7,8 +7,8 @@
 ## I. CĂN CỨ PHÁP LÝ
 
 - Bộ luật Tố tụng hình sự năm 2015: Điều 131 về hồ sơ vụ án; Điều 132 về văn bản tố tụng; Điều 133 về biên bản; Điều 178 về biên bản điều tra; Điều 238 về giao, nhận hồ sơ vụ án và bản kết luận điều tra.
-- **Thông tư số 119/2021/TT-BCA ngày 08/12/2021** của Bộ trưởng Bộ Công an quy định về biểu mẫu, giấy tờ, sổ sách về điều tra hình sự, hiệu lực từ ngày 22/01/2022, thay thế Thông tư số 61/2017/TT-BCA; ban hành **299 biểu mẫu, giấy tờ, sổ sách**.
-- **Thông tư số 128/2025/TT-BCA ngày 19/12/2025** sửa đổi, bổ sung Thông tư số 119/2021/TT-BCA, nâng danh mục lên **315 biểu mẫu**, bổ sung biểu mẫu về biện pháp xử lý chuyển hướng đối với người chưa thành niên và hệ thống biểu mẫu phục vụ truy cứu trách nhiệm hình sự đối với pháp nhân. [MỚI 2025] **[CẦN ĐỐI CHIẾU]**
+- Thông tư số 119/2021/TT-BCA ngày 08/12/2021 của Bộ trưởng Bộ Công an quy định về biểu mẫu, giấy tờ, sổ sách về điều tra hình sự, hiệu lực từ ngày 22/01/2022, thay thế Thông tư số 61/2017/TT-BCA; ban hành 299 biểu mẫu, giấy tờ, sổ sách.
+- Thông tư số 128/2025/TT-BCA ngày 19/12/2025 sửa đổi, bổ sung Thông tư số 119/2021/TT-BCA, nâng danh mục lên 315 biểu mẫu, bổ sung biểu mẫu về biện pháp xử lý chuyển hướng đối với người chưa thành niên và hệ thống biểu mẫu phục vụ truy cứu trách nhiệm hình sự đối với pháp nhân. [MỚI 2025] [CẦN ĐỐI CHIẾU]
 - Nghị định số 30/2020/NĐ-CP ngày 05/3/2020 của Chính phủ về công tác văn thư (áp dụng đối với văn bản hành chính; văn bản tố tụng theo biểu mẫu chuyên ngành).
 - Luật Lưu trữ và các văn bản hướng dẫn về bảo quản, lưu trữ hồ sơ.
 
@@ -24,10 +24,10 @@ Văn bản tố tụng ghi rõ:
 
 | STT | Nội dung |
 |---|---|
-| 1 | **Số, ngày, tháng, năm, địa điểm ban hành** văn bản tố tụng |
-| 2 | **Căn cứ ban hành** văn bản tố tụng |
-| 3 | **Nội dung** của văn bản tố tụng |
-| 4 | **Họ tên, chức vụ, chữ ký** của người ban hành văn bản tố tụng và **đóng dấu** |
+| 1 | Số, ngày, tháng, năm, địa điểm ban hành văn bản tố tụng |
+| 2 | Căn cứ ban hành văn bản tố tụng |
+| 3 | Nội dung của văn bản tố tụng |
+| 4 | Họ tên, chức vụ, chữ ký của người ban hành văn bản tố tụng và đóng dấu |
 
 ### 2. Năm lỗi hình thức làm vô hiệu văn bản tố tụng
 
@@ -64,18 +64,18 @@ Văn bản tố tụng ghi rõ:
 
 | Nguyên tắc | Nội dung |
 |---|---|
-| **Chính xác tuyệt đối về số liệu và tên riêng** | Họ tên, ngày sinh, địa chỉ, số tiền, số hiệu tài liệu phải đúng từng ký tự; đối chiếu lại với tài liệu gốc |
-| **Khách quan** | Không dùng ngôn ngữ kết tội trước khi có bản án; không mạt sát; không bình luận về nhân cách |
-| **Cụ thể** | Tránh các cụm từ chung chung: "qua điều tra xác định", "có cơ sở cho rằng", "nhiều lần", "số lượng lớn" khi có thể nêu con số |
-| **Thống nhất** | Một người, một tài sản, một sự việc phải được gọi bằng một tên duy nhất trong toàn bộ hồ sơ |
-| **Dẫn chiếu được** | Mỗi luận điểm trong kết luận điều tra phải dẫn bút lục |
-| **Đơn nghĩa** | Mỗi câu chỉ có một cách hiểu; tránh câu quá dài, nhiều mệnh đề lồng nhau |
+| Chính xác về số liệu và tên riêng | Họ tên, ngày sinh, địa chỉ, số tiền, số hiệu tài liệu phải đúng từng ký tự; đối chiếu lại với tài liệu gốc |
+| Khách quan | Không dùng ngôn ngữ kết tội trước khi có bản án; không mạt sát; không bình luận về nhân cách |
+| Cụ thể | Tránh các cụm từ chung chung: "qua điều tra xác định", "có cơ sở cho rằng", "nhiều lần", "số lượng lớn" khi có thể nêu con số |
+| Thống nhất | Một người, một tài sản, một sự việc phải được gọi bằng một tên duy nhất trong toàn bộ hồ sơ |
+| Dẫn chiếu được | Mỗi luận điểm trong kết luận điều tra phải dẫn bút lục |
+| Đơn nghĩa | Mỗi câu chỉ có một cách hiểu; tránh câu quá dài, nhiều mệnh đề lồng nhau |
 
 ### 2. Quy ước trình bày khuyến nghị
 
 - Phân cấp nội dung bằng chữ số La Mã cho phần, chữ số Ả Rập cho mục, chữ cái cho tiểu mục.
-- Trong một mục, phân cấp liệt kê bằng dấu **"-"** cho cấp một và dấu **"+"** cho cấp hai.
-- **Không dùng dấu gạch ngang để phân ý giữa câu.** Dùng dấu phẩy, dấu chấm phẩy, dấu hai chấm hoặc tách thành câu riêng.
+- Trong một mục, phân cấp liệt kê bằng dấu "-" cho cấp một và dấu "+" cho cấp hai.
+- Không dùng dấu gạch ngang để phân ý giữa câu. Dùng dấu phẩy, dấu chấm phẩy, dấu hai chấm hoặc tách thành câu riêng.
 - Số tiền viết bằng số, kèm chữ trong ngoặc đơn đối với các số liệu then chốt.
 - Ngày tháng viết theo định dạng ngày/tháng/năm đầy đủ bốn chữ số của năm.
 - Tên văn bản quy phạm pháp luật viết đầy đủ ở lần đầu, sau đó dùng tên viết tắt đã được giải thích.
@@ -96,7 +96,7 @@ Văn bản tố tụng ghi rõ:
 | Cỡ chữ phần nội dung | 13 đến 14 |
 | Cách dòng | Tối thiểu 1,15 dòng |
 
-> Đối với **văn bản tố tụng theo biểu mẫu** quy định tại Thông tư số 119/2021/TT-BCA và văn bản sửa đổi, bổ sung, phải sử dụng đúng biểu mẫu, không được tự ý thay đổi kết cấu, tiêu đề, thứ tự các mục của biểu mẫu.
+> Đối với văn bản tố tụng theo biểu mẫu quy định tại Thông tư số 119/2021/TT-BCA và văn bản sửa đổi, bổ sung, phải sử dụng đúng biểu mẫu, không được tự ý thay đổi kết cấu, tiêu đề, thứ tự các mục của biểu mẫu.
 
 ### 4. Bảng diễn đạt cần tránh và cách viết đúng
 
@@ -118,14 +118,14 @@ Văn bản tố tụng ghi rõ:
 
 | Nguyên tắc | Nội dung |
 |---|---|
-| **Đầy đủ** | Mọi tài liệu phát sinh trong quá trình giải quyết vụ việc, vụ án đều phải đưa vào hồ sơ, kể cả tài liệu không có lợi cho hướng buộc tội |
-| **Theo trình tự thời gian** | Tài liệu sắp xếp theo thứ tự phát sinh, không sắp xếp theo chủ đề trong hồ sơ gốc |
-| **Bút lục liên tục** | Đánh số bút lục liên tục từ 01, không bỏ số, không trùng số, không dùng số phụ kiểu 25a, 25b |
-| **Có bảng kê** | Bảng kê tài liệu đặt ở đầu hồ sơ, ghi số bút lục, tên tài liệu, ngày, số trang |
-| **Không rút tài liệu** | Không được rút tài liệu đã đánh bút lục ra khỏi hồ sơ; nếu phải chuyển thì lập biên bản và để lại bản sao kèm ghi chú |
-| **Không bổ sung sau** | Không chèn tài liệu vào giữa hồ sơ đã đánh bút lục; tài liệu mới đánh tiếp số cuối |
+| Đầy đủ | Mọi tài liệu phát sinh trong quá trình giải quyết vụ việc, vụ án đều phải đưa vào hồ sơ, kể cả tài liệu không có lợi cho hướng buộc tội |
+| Theo trình tự thời gian | Tài liệu sắp xếp theo thứ tự phát sinh, không sắp xếp theo chủ đề trong hồ sơ gốc |
+| Bút lục liên tục | Đánh số bút lục liên tục từ 01, không bỏ số, không trùng số, không dùng số phụ kiểu 25a, 25b |
+| Có bảng kê | Bảng kê tài liệu đặt ở đầu hồ sơ, ghi số bút lục, tên tài liệu, ngày, số trang |
+| Không rút tài liệu | Không được rút tài liệu đã đánh bút lục ra khỏi hồ sơ; nếu phải chuyển thì lập biên bản và để lại bản sao kèm ghi chú |
+| Không bổ sung sau | Không chèn tài liệu vào giữa hồ sơ đã đánh bút lục; tài liệu mới đánh tiếp số cuối |
 
-> **[BẮT BUỘC]** Hành vi **thêm, bớt, sửa đổi, đánh tráo, hủy, làm hư hỏng tài liệu, vật chứng** của vụ án nhằm làm sai lệch nội dung vụ án cấu thành **tội làm sai lệch hồ sơ vụ án, vụ việc** theo Điều 375 BLHS. Việc rút tài liệu bất lợi ra khỏi hồ sơ, đánh lại bút lục để che giấu, bổ sung chữ ký sau khi đã lập biên bản đều thuộc nhóm hành vi này.
+> [BẮT BUỘC] Hành vi thêm, bớt, sửa đổi, đánh tráo, hủy, làm hư hỏng tài liệu, vật chứng của vụ án nhằm làm sai lệch nội dung vụ án cấu thành tội làm sai lệch hồ sơ vụ án, vụ việc theo Điều 375 BLHS. Việc rút tài liệu bất lợi ra khỏi hồ sơ, đánh lại bút lục để che giấu, bổ sung chữ ký sau khi đã lập biên bản đều thuộc nhóm hành vi này.
 
 ### 2. Cấu trúc hồ sơ vụ án khuyến nghị
 
@@ -201,7 +201,7 @@ HỒ SƠ NGHIỆP VỤ RIÊNG (không thuộc hồ sơ vụ án)
   - Tài liệu nghiệp vụ theo quy định của ngành
 ```
 
-> **[BẮT BUỘC]** Phải phân biệt rõ **hồ sơ vụ án** (chuyển Viện kiểm sát, bị can và người bào chữa được tiếp cận sau khi kết thúc điều tra) và **hồ sơ nghiệp vụ** (quản lý theo quy định của ngành). Đưa tài liệu nghiệp vụ, báo cáo nội bộ, bảng phân tích của Điều tra viên vào hồ sơ vụ án là sai, vì những tài liệu này không thuộc nguồn chứng cứ tại Điều 87 BLTTHS và làm rối hồ sơ.
+> [BẮT BUỘC] Phải phân biệt rõ hồ sơ vụ án (chuyển Viện kiểm sát, bị can và người bào chữa được tiếp cận sau khi kết thúc điều tra) và hồ sơ nghiệp vụ (quản lý theo quy định của ngành). Đưa tài liệu nghiệp vụ, báo cáo nội bộ, bảng phân tích của Điều tra viên vào hồ sơ vụ án là sai, vì những tài liệu này không thuộc nguồn chứng cứ tại Điều 87 BLTTHS và làm rối hồ sơ.
 
 ### 3. Đánh bút lục
 
@@ -225,11 +225,11 @@ Bảng kê là tài liệu đầu tiên của hồ sơ. Khi giao, nhận hồ s�
 
 ### 5. Số hóa hồ sơ [MỚI 2025]
 
-Từ ngày 01/7/2025, pháp luật tố tụng hình sự đã có quy định liên quan đến việc **số hóa hồ sơ vụ án** và việc bị can, người bào chữa được tiếp cận **tài liệu được số hóa**.
+Từ ngày 01/7/2025, pháp luật tố tụng hình sự đã có quy định liên quan đến việc số hóa hồ sơ vụ án và việc bị can, người bào chữa được tiếp cận tài liệu được số hóa.
 
-Theo Điều 60 BLTTHS, bị can có quyền đọc, ghi chép bản sao tài liệu **hoặc tài liệu được số hóa** liên quan đến việc buộc tội, gỡ tội hoặc bản sao tài liệu khác liên quan đến việc bào chữa kể từ khi kết thúc điều tra khi có yêu cầu.
+Theo Điều 60 BLTTHS, bị can có quyền đọc, ghi chép bản sao tài liệu hoặc tài liệu được số hóa liên quan đến việc buộc tội, gỡ tội hoặc bản sao tài liệu khác liên quan đến việc bào chữa kể từ khi kết thúc điều tra khi có yêu cầu.
 
-> **[CẦN ĐỐI CHIẾU]** Quy định chi tiết về số hóa hồ sơ, hình thức cung cấp tài liệu số hóa, trách nhiệm bảo mật phải tra tại Luật số 99/2025/QH15 và văn bản hướng dẫn của ngành. Khi thực hiện số hóa, phải bảo đảm: tính toàn vẹn của tài liệu số hóa; sự trùng khớp giữa bản số hóa và bản gốc; kiểm soát việc sao chép, phát tán.
+> [CẦN ĐỐI CHIẾU] Quy định chi tiết về số hóa hồ sơ, hình thức cung cấp tài liệu số hóa, trách nhiệm bảo mật phải tra tại Luật số 99/2025/QH15 và văn bản hướng dẫn của ngành. Khi thực hiện số hóa, phải bảo đảm: tính toàn vẹn của tài liệu số hóa; sự trùng khớp giữa bản số hóa và bản gốc; kiểm soát việc sao chép, phát tán.
 
 ---
 
@@ -237,8 +237,8 @@ Theo Điều 60 BLTTHS, bị can có quyền đọc, ghi chép bản sao tài li
 
 ### 1. Thủ tục
 
-- Việc giao, nhận hồ sơ vụ án và bản kết luận điều tra được **lập biên bản** theo quy định tại Điều 133 BLTTHS và đưa vào hồ sơ vụ án.
-- Biên bản ghi rõ: thời gian, địa điểm; họ tên, chức vụ người giao và người nhận; **số lượng tập, số lượng bút lục**; danh mục vật chứng kèm theo; tình trạng niêm phong.
+- Việc giao, nhận hồ sơ vụ án và bản kết luận điều tra được lập biên bản theo quy định tại Điều 133 BLTTHS và đưa vào hồ sơ vụ án.
+- Biên bản ghi rõ: thời gian, địa điểm; họ tên, chức vụ người giao và người nhận; số lượng tập, số lượng bút lục; danh mục vật chứng kèm theo; tình trạng niêm phong.
 
 ### 2. Danh mục kiểm tra trước khi giao hồ sơ
 
@@ -267,24 +267,24 @@ Theo Điều 60 BLTTHS, bị can có quyền đọc, ghi chép bản sao tài li
 
 | Quy tắc | Nội dung |
 |---|---|
-| **Không đưa hồ sơ ra khỏi cơ quan** | Trừ khi vì nhiệm vụ được giao hoặc được người có thẩm quyền đồng ý (Điều 54 Luật Tổ chức cơ quan điều tra hình sự) |
-| **Sổ theo dõi mượn, trả hồ sơ** | Mỗi lần mượn, trả đều ghi sổ, có chữ ký |
-| **Bảo quản trong tủ, kho có khóa** | Hồ sơ vụ án thuộc diện bảo mật phải bảo quản theo chế độ tương ứng |
-| **Kiểm soát việc sao chụp** | Chỉ sao chụp theo yêu cầu hợp pháp, có ghi nhận |
-| **Bảo mật nội dung điều tra** | Không tiết lộ cho người không có trách nhiệm; không trao đổi nội dung vụ án ở nơi công cộng, trên mạng xã hội, trong nhóm trao đổi không bảo mật |
+| Không đưa hồ sơ ra khỏi cơ quan | Trừ khi vì nhiệm vụ được giao hoặc được người có thẩm quyền đồng ý (Điều 54 Luật Tổ chức cơ quan điều tra hình sự) |
+| Sổ theo dõi mượn, trả hồ sơ | Mỗi lần mượn, trả đều ghi sổ, có chữ ký |
+| Bảo quản trong tủ, kho có khóa | Hồ sơ vụ án thuộc diện bảo mật phải bảo quản theo chế độ tương ứng |
+| Kiểm soát việc sao chụp | Chỉ sao chụp theo yêu cầu hợp pháp, có ghi nhận |
+| Bảo mật nội dung điều tra | Không tiết lộ cho người không có trách nhiệm; không trao đổi nội dung vụ án ở nơi công cộng, trên mạng xã hội, trong nhóm trao đổi không bảo mật |
 
 ### 2. Giới hạn tiếp cận hồ sơ của bị can và người bào chữa
 
 | Giai đoạn | Quyền tiếp cận |
 |---|---|
-| **Trong quá trình điều tra** | Người bào chữa được xem biên bản về hoạt động tố tụng có sự tham gia của mình và các quyết định tố tụng liên quan đến người mà mình bào chữa |
-| **Từ khi kết thúc điều tra** | Người bào chữa được đọc, ghi chép và sao chụp những tài liệu trong hồ sơ vụ án liên quan đến việc bào chữa; bị can được đọc, ghi chép bản sao tài liệu hoặc tài liệu được số hóa khi có yêu cầu |
+| Trong quá trình điều tra | Người bào chữa được xem biên bản về hoạt động tố tụng có sự tham gia của mình và các quyết định tố tụng liên quan đến người mà mình bào chữa |
+| Từ khi kết thúc điều tra | Người bào chữa được đọc, ghi chép và sao chụp những tài liệu trong hồ sơ vụ án liên quan đến việc bào chữa; bị can được đọc, ghi chép bản sao tài liệu hoặc tài liệu được số hóa khi có yêu cầu |
 
-> **[BẮT BUỘC]** Phải **bố trí để thực hiện quyền này và lập biên bản ghi nhận**. Khi kiểm soát nội dung được tiếp cận, phải căn cứ quy định của luật, không được từ chối chung chung với lý do "bảo mật điều tra" sau khi đã kết thúc điều tra.
+> [BẮT BUỘC] Phải bố trí để thực hiện quyền này và lập biên bản ghi nhận. Khi kiểm soát nội dung được tiếp cận, phải căn cứ quy định của luật, không được từ chối chung chung với lý do "bảo mật điều tra" sau khi đã kết thúc điều tra.
 
 ### 3. Bảo vệ thông tin cá nhân của người tố giác, người làm chứng
 
-> **[BẮT BUỘC]** Khi lập hồ sơ, phải kiểm soát chặt việc đưa thông tin nhận dạng của người tố giác, người làm chứng vào tài liệu mà bị can và người bào chữa được tiếp cận. Đây là yêu cầu của Chương XXXIV BLTTHS về bảo vệ người tố giác tội phạm, người làm chứng, bị hại và người tham gia tố tụng khác. Xem Phần 04 mục VII.
+> [BẮT BUỘC] Khi lập hồ sơ, phải kiểm soát chặt việc đưa thông tin nhận dạng của người tố giác, người làm chứng vào tài liệu mà bị can và người bào chữa được tiếp cận. Đây là yêu cầu của Chương XXXIV BLTTHS về bảo vệ người tố giác tội phạm, người làm chứng, bị hại và người tham gia tố tụng khác. Xem Phần 04 mục VII.
 
 ### 4. Lưu trữ sau khi kết thúc vụ án
 
@@ -296,7 +296,7 @@ Theo Điều 60 BLTTHS, bị can có quyền đọc, ghi chép bản sao tài li
 
 ## VII. SỔ SÁCH NGHIỆP VỤ BẮT BUỘC
 
-Theo Thông tư số 119/2021/TT-BCA và văn bản sửa đổi, bổ sung, Điều tra viên và đơn vị điều tra phải lập và duy trì hệ thống sổ sách, trong đó có các sổ quan trọng nhất:
+Theo Thông tư số 119/2021/TT-BCA và văn bản sửa đổi, bổ sung, Điều tra viên và đơn vị điều tra phải lập và duy trì hệ thống sổ sách, trong đó có các sổ cơ bản sau:
 
 | Sổ | Nội dung theo dõi |
 |---|---|
@@ -312,7 +312,7 @@ Theo Thông tư số 119/2021/TT-BCA và văn bản sửa đổi, bổ sung, Đi
 | Sổ theo dõi khiếu nại, tố cáo | Đơn nhận được, việc chuyển, kết quả giải quyết |
 | Sổ theo dõi mượn, trả hồ sơ | Người mượn, thời gian, tình trạng khi trả |
 
-> **[BẮT BUỘC]** Sổ sách là căn cứ để Viện kiểm sát kiểm sát việc tuân thủ thời hạn. Sổ ghi chậm, ghi thiếu, ghi không khớp hồ sơ là lỗi bị kiến nghị khắc phục thường xuyên nhất. Phải đối chiếu sổ với hồ sơ **hằng tuần**.
+> [BẮT BUỘC] Sổ sách là căn cứ để Viện kiểm sát kiểm sát việc tuân thủ thời hạn. Sổ ghi chậm, ghi thiếu, ghi không khớp hồ sơ là lỗi bị kiến nghị khắc phục thường xuyên nhất. Phải đối chiếu sổ với hồ sơ hằng tuần.
 
 ---
 
@@ -322,15 +322,15 @@ Ngoài sổ sách bắt buộc, Điều tra viên nên duy trì bộ công cụ 
 
 ### 1. Bảng theo dõi thời hạn
 
-Xem mẫu tại **Phần 13 mục XI**. Dán ở bìa trong hồ sơ.
+Xem mẫu tại Phần 13 mục XI. Dán ở bìa trong hồ sơ.
 
 ### 2. Bảng đối chiếu cấu thành tội phạm với chứng cứ
 
-Xem mẫu tại **Phần 10 mục II.4**. Công cụ quan trọng nhất để kiểm soát tiến độ chứng minh.
+Xem mẫu tại Phần 10 mục II.4. Đây là công cụ cơ bản để kiểm soát tiến độ chứng minh.
 
 ### 3. Bảng tổng hợp chứng cứ
 
-Xem mẫu tại **Phần 10 mục VIII.1**.
+Xem mẫu tại Phần 10 mục VIII.1.
 
 ### 4. Bảng mâu thuẫn và việc giải quyết
 
@@ -346,7 +346,7 @@ Xem mẫu tại **Phần 10 mục VIII.1**.
 
 ### 6. Bảng theo dõi thu hồi tài sản
 
-Xem mẫu tại **Phần 18 mục IV.4**.
+Xem mẫu tại Phần 18 mục IV.4.
 
 ### 7. Danh mục việc còn phải làm
 

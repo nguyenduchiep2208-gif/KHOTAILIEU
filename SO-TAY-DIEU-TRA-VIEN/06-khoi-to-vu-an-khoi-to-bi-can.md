@@ -18,7 +18,7 @@
 
 ### 1. Nguyên tắc nền tảng (Điều 143 BLTTHS)
 
-> **[BẮT BUỘC]** Chỉ được khởi tố vụ án **khi đã xác định có dấu hiệu tội phạm**.
+> [BẮT BUỘC] Chỉ được khởi tố vụ án khi đã xác định có dấu hiệu tội phạm.
 
 Việc xác định dấu hiệu tội phạm dựa trên những căn cứ:
 
@@ -26,25 +26,25 @@ Việc xác định dấu hiệu tội phạm dựa trên những căn cứ:
 2. Tin báo của cơ quan, tổ chức, cá nhân.
 3. Tin báo trên phương tiện thông tin đại chúng.
 4. Kiến nghị khởi tố của cơ quan nhà nước.
-5. Cơ quan có thẩm quyền tiến hành tố tụng **trực tiếp phát hiện** dấu hiệu tội phạm.
-6. Người phạm tội **tự thú**.
+5. Cơ quan có thẩm quyền tiến hành tố tụng trực tiếp phát hiện dấu hiệu tội phạm.
+6. Người phạm tội tự thú.
 
 ### 2. Phân biệt "dấu hiệu tội phạm" và "tội phạm"
 
-Đây là điểm quan trọng nhất của giai đoạn khởi tố và cũng là điểm hay bị hiểu sai theo cả hai chiều.
+Đây là nội dung thường bị nhận thức không chính xác theo cả hai hướng trong giai đoạn khởi tố.
 
 | Khái niệm | Yêu cầu chứng minh | Thời điểm |
 |---|---|---|
-| **Dấu hiệu tội phạm** | Có cơ sở cho thấy đã xảy ra hành vi mà Bộ luật Hình sự quy định là tội phạm. Chưa cần xác định được người thực hiện, chưa cần làm rõ hết các yếu tố cấu thành | Khởi tố vụ án |
-| **Đủ căn cứ xác định một người đã thực hiện hành vi mà Bộ luật Hình sự quy định là tội phạm** | Có chứng cứ xác định người cụ thể đã thực hiện hành vi; các yếu tố cấu thành cơ bản đã được làm rõ | Khởi tố bị can |
-| **Tội phạm** | Chứng minh đầy đủ, vượt quá sự nghi ngờ hợp lý | Bản án của Tòa án |
+| Dấu hiệu tội phạm | Có cơ sở cho thấy đã xảy ra hành vi mà Bộ luật Hình sự quy định là tội phạm. Chưa cần xác định được người thực hiện, chưa cần làm rõ hết các yếu tố cấu thành | Khởi tố vụ án |
+| Đủ căn cứ xác định một người đã thực hiện hành vi mà Bộ luật Hình sự quy định là tội phạm | Có chứng cứ xác định người cụ thể đã thực hiện hành vi; các yếu tố cấu thành cơ bản đã được làm rõ | Khởi tố bị can |
+| Tội phạm | Chứng minh đầy đủ, vượt quá sự nghi ngờ hợp lý | Bản án của Tòa án |
 
-**Hai sai lệch cần tránh:**
+Hai sai lệch cần tránh:
 
-- **Khởi tố quá sớm**, khi mới có tố giác mà chưa xác minh gì, dẫn tới phải đình chỉ điều tra, phát sinh trách nhiệm bồi thường.
-- **Khởi tố quá muộn**, đòi hỏi phải có đủ chứng cứ như để kết tội mới khởi tố, dẫn tới mất thời hiệu, mất chứng cứ, bỏ lọt tội phạm. Đây là sai lệch phổ biến hơn trong án kinh tế.
+- Khởi tố quá sớm, khi mới có tố giác mà chưa xác minh gì, dẫn tới phải đình chỉ điều tra, phát sinh trách nhiệm bồi thường.
+- Khởi tố quá muộn, đòi hỏi phải có đủ chứng cứ như để kết tội mới khởi tố, dẫn tới mất thời hiệu, mất chứng cứ, bỏ lọt tội phạm. Đây là sai lệch phổ biến hơn trong án kinh tế.
 
-> Nguyên tắc thực tiễn: khởi tố vụ án là để **có công cụ tố tụng** tiến hành điều tra (khám xét, kê biên, hỏi cung, thực nghiệm). Chờ đủ chứng cứ mới khởi tố là tự tước bỏ công cụ của chính mình.
+> Nguyên tắc thực tiễn: khởi tố vụ án là để có công cụ tố tụng tiến hành điều tra (khám xét, kê biên, hỏi cung, thực nghiệm). Chờ đủ chứng cứ mới khởi tố là tự tước bỏ công cụ của chính mình.
 
 ### 3. Thẩm quyền khởi tố vụ án (Điều 153 BLTTHS)
 
@@ -60,16 +60,16 @@ Việc xác định dấu hiệu tội phạm dựa trên những căn cứ:
 Quyết định khởi tố vụ án hình sự phải ghi rõ:
 
 - Căn cứ khởi tố.
-- **Điều, khoản của Bộ luật Hình sự được áp dụng**.
+- Điều, khoản của Bộ luật Hình sự được áp dụng.
 - Các nội dung quy định tại khoản 2 Điều 132 BLTTHS: số, ngày, tháng, năm, địa điểm ban hành; căn cứ ban hành; nội dung; họ tên, chức vụ, chữ ký của người ban hành và đóng dấu.
 
-**Thời hạn gửi Viện kiểm sát:** Trong thời hạn **24 giờ** kể từ khi ra quyết định khởi tố vụ án hình sự, Cơ quan điều tra, cơ quan được giao nhiệm vụ tiến hành một số hoạt động điều tra phải gửi quyết định kèm theo tài liệu liên quan đến Viện kiểm sát có thẩm quyền để kiểm sát việc khởi tố.
+Thời hạn gửi Viện kiểm sát: Trong thời hạn 24 giờ kể từ khi ra quyết định khởi tố vụ án hình sự, Cơ quan điều tra, cơ quan được giao nhiệm vụ tiến hành một số hoạt động điều tra phải gửi quyết định kèm theo tài liệu liên quan đến Viện kiểm sát có thẩm quyền để kiểm sát việc khởi tố.
 
 ### 5. Kỹ thuật xác định điều, khoản áp dụng trong quyết định khởi tố vụ án
 
-> **[CẢNH BÁO]** Đây là nội dung quyết định chất lượng của cả vụ án. Ghi sai điều, khoản dẫn tới sai thẩm quyền điều tra, sai thời hạn điều tra, sai thời hạn tạm giam, sai việc chỉ định người bào chữa bắt buộc.
+> [CẢNH BÁO] Đây là nội dung quyết định chất lượng của cả vụ án. Ghi sai điều, khoản dẫn tới sai thẩm quyền điều tra, sai thời hạn điều tra, sai thời hạn tạm giam, sai việc chỉ định người bào chữa bắt buộc.
 
-**Quy trình xác định:**
+Quy trình xác định:
 
 1. Mô tả hành vi bằng ngôn ngữ thực tế, chưa dùng thuật ngữ pháp lý.
 2. Tra Bộ luật Hình sự để tìm điều luật phù hợp với hành vi.
@@ -79,7 +79,7 @@ Quyết định khởi tố vụ án hình sự phải ghi rõ:
 6. Xác định loại tội phạm theo Điều 9 BLHS.
 7. Kiểm tra thời hiệu truy cứu trách nhiệm hình sự theo Điều 27 BLHS.
 
-**Bảng loại tội phạm và thời hiệu (Điều 9, Điều 27 BLHS):**
+Bảng loại tội phạm và thời hiệu (Điều 9, Điều 27 BLHS):
 
 | Loại tội phạm | Mức cao nhất của khung hình phạt | Thời hiệu truy cứu |
 |---|---|---|
@@ -90,14 +90,14 @@ Quyết định khởi tố vụ án hình sự phải ghi rõ:
 
 Không áp dụng thời hiệu truy cứu trách nhiệm hình sự đối với các tội quy định tại Chương XIII (các tội xâm phạm an ninh quốc gia), Chương XXVI (các tội phá hoại hòa bình, chống loài người và tội phạm chiến tranh), tội tham ô tài sản thuộc trường hợp quy định tại khoản 3 và khoản 4 Điều 353 BLHS, tội nhận hối lộ thuộc trường hợp quy định tại khoản 3 và khoản 4 Điều 354 BLHS.
 
-> **[CẢNH BÁO]** Trong án kinh tế, hành vi thường xảy ra nhiều năm trước khi bị phát hiện. Phải tính thời hiệu ngay ở bước đầu. Lưu ý quy định về thời điểm bắt đầu tính thời hiệu (ngày tội phạm được thực hiện) và trường hợp người phạm tội cố tình trốn tránh, đã có quyết định truy nã thì thời hiệu tính lại kể từ khi người đó ra đầu thú hoặc bị bắt giữ.
+> [CẢNH BÁO] Trong án kinh tế, hành vi thường xảy ra nhiều năm trước khi bị phát hiện. Phải tính thời hiệu ngay ở bước đầu. Lưu ý quy định về thời điểm bắt đầu tính thời hiệu (ngày tội phạm được thực hiện) và trường hợp người phạm tội cố tình trốn tránh, đã có quyết định truy nã thì thời hiệu tính lại kể từ khi người đó ra đầu thú hoặc bị bắt giữ.
 
 ### 6. Thay đổi, bổ sung quyết định khởi tố vụ án hình sự (Điều 156 BLTTHS)
 
-- **Thay đổi** quyết định khởi tố vụ án: khi có căn cứ xác định tội phạm đã khởi tố không đúng với hành vi phạm tội xảy ra.
-- **Bổ sung** quyết định khởi tố vụ án: khi có căn cứ xác định còn tội phạm khác chưa bị khởi tố.
+- Thay đổi quyết định khởi tố vụ án: khi có căn cứ xác định tội phạm đã khởi tố không đúng với hành vi phạm tội xảy ra.
+- Bổ sung quyết định khởi tố vụ án: khi có căn cứ xác định còn tội phạm khác chưa bị khởi tố.
 
-Thủ tục: trong thời hạn **24 giờ** kể từ khi ra quyết định thay đổi hoặc bổ sung, Cơ quan điều tra phải gửi quyết định kèm theo tài liệu liên quan cho Viện kiểm sát cùng cấp hoặc Viện kiểm sát có thẩm quyền để kiểm sát.
+Thủ tục: trong thời hạn 24 giờ kể từ khi ra quyết định thay đổi hoặc bổ sung, Cơ quan điều tra phải gửi quyết định kèm theo tài liệu liên quan cho Viện kiểm sát cùng cấp hoặc Viện kiểm sát có thẩm quyền để kiểm sát.
 
 ---
 
@@ -105,7 +105,7 @@ Thủ tục: trong thời hạn **24 giờ** kể từ khi ra quyết định th
 
 ### 1. Danh mục tội phạm
 
-Chỉ được khởi tố vụ án hình sự về tội phạm quy định tại **khoản 1 các điều 134, 135, 136, 138, 139, 141, 143, 155 và 156** của Bộ luật Hình sự khi có yêu cầu của bị hại hoặc người đại diện của bị hại là người dưới 18 tuổi, người có nhược điểm về tâm thần hoặc thể chất hoặc đã chết.
+Chỉ được khởi tố vụ án hình sự về tội phạm quy định tại khoản 1 các điều 134, 135, 136, 138, 139, 141, 143, 155 và 156 của Bộ luật Hình sự khi có yêu cầu của bị hại hoặc người đại diện của bị hại là người dưới 18 tuổi, người có nhược điểm về tâm thần hoặc thể chất hoặc đã chết.
 
 | Điều BLHS | Tội danh |
 |---|---|
@@ -119,24 +119,24 @@ Chỉ được khởi tố vụ án hình sự về tội phạm quy định t�
 | Điều 155 khoản 1 | Làm nhục người khác |
 | Điều 156 khoản 1 | Vu khống |
 
-> **[MỚI 2021]** Luật số 02/2021/QH15 đã **loại bỏ Điều 226** (tội xâm phạm quyền sở hữu công nghiệp) khỏi danh mục này. Từ ngày 01/12/2021, tội phạm tại khoản 1 Điều 226 BLHS được khởi tố không cần yêu cầu của bị hại.
+> [MỚI 2021] Luật số 02/2021/QH15 đã loại bỏ Điều 226 (tội xâm phạm quyền sở hữu công nghiệp) khỏi danh mục này. Từ ngày 01/12/2021, tội phạm tại khoản 1 Điều 226 BLHS được khởi tố không cần yêu cầu của bị hại.
 
 ### 2. Rút yêu cầu khởi tố
 
-- Trường hợp người đã yêu cầu khởi tố **rút yêu cầu** thì vụ án phải được đình chỉ, trừ trường hợp có căn cứ xác định người đã yêu cầu rút yêu cầu khởi tố **trái với ý muốn của họ do bị ép buộc, cưỡng bức**.
-- Bị hại hoặc người đại diện của bị hại đã rút yêu cầu khởi tố thì **không có quyền yêu cầu lại**, trừ trường hợp rút yêu cầu do bị ép buộc, cưỡng bức.
+- Trường hợp người đã yêu cầu khởi tố rút yêu cầu thì vụ án phải được đình chỉ, trừ trường hợp có căn cứ xác định người đã yêu cầu rút yêu cầu khởi tố trái với ý muốn của họ do bị ép buộc, cưỡng bức.
+- Bị hại hoặc người đại diện của bị hại đã rút yêu cầu khởi tố thì không có quyền yêu cầu lại, trừ trường hợp rút yêu cầu do bị ép buộc, cưỡng bức.
 
 ### 3. Quy trình nghiệp vụ
 
 1. Kiểm tra tội danh có thuộc danh mục Điều 155 BLTTHS không.
-2. Nếu thuộc: yêu cầu bị hại làm **đơn yêu cầu khởi tố** bằng văn bản, hoặc lập biên bản ghi nhận yêu cầu khởi tố nếu bị hại trình bày trực tiếp.
+2. Nếu thuộc: yêu cầu bị hại làm đơn yêu cầu khởi tố bằng văn bản, hoặc lập biên bản ghi nhận yêu cầu khởi tố nếu bị hại trình bày trực tiếp.
 3. Giải thích rõ cho bị hại hậu quả pháp lý của việc yêu cầu khởi tố và việc rút yêu cầu (rút rồi không được yêu cầu lại).
 4. Nếu bị hại là người dưới 18 tuổi, người có nhược điểm về tâm thần hoặc thể chất, hoặc đã chết: xác định người đại diện hợp pháp và lấy yêu cầu từ người đại diện.
-5. Khi có đơn rút yêu cầu: **kiểm tra có bị ép buộc, cưỡng bức không**. Lấy lời khai bị hại, xác minh hoàn cảnh, kiểm tra việc thỏa thuận bồi thường có dấu hiệu cưỡng ép không.
+5. Khi có đơn rút yêu cầu: kiểm tra có bị ép buộc, cưỡng bức không. Lấy lời khai bị hại, xác minh hoàn cảnh, kiểm tra việc thỏa thuận bồi thường có dấu hiệu cưỡng ép không.
 6. Nếu xác định không bị ép buộc: ra quyết định đình chỉ điều tra.
 7. Nếu xác định bị ép buộc: tiếp tục điều tra, đồng thời xem xét dấu hiệu tội phạm khác của người ép buộc.
 
-> **[CẢNH BÁO]** Chỉ cần một văn bản yêu cầu khởi tố không hợp lệ (không rõ ý chí, không đúng người đại diện, không có chữ ký) là toàn bộ vụ án không có căn cứ khởi tố. Đây là lỗi dẫn đến đình chỉ vụ án và trách nhiệm bồi thường.
+> [CẢNH BÁO] Chỉ cần một văn bản yêu cầu khởi tố không hợp lệ (không rõ ý chí, không đúng người đại diện, không có chữ ký) là toàn bộ vụ án không có căn cứ khởi tố. Đây là lỗi dẫn đến đình chỉ vụ án và trách nhiệm bồi thường.
 
 ---
 
@@ -146,14 +146,14 @@ Chỉ được khởi tố vụ án hình sự về tội phạm quy định t�
 
 | STT | Căn cứ | Ghi chú nghiệp vụ |
 |---|---|---|
-| 1 | **Không có sự việc phạm tội** | Sự việc được tố giác không xảy ra trên thực tế |
-| 2 | **Hành vi không cấu thành tội phạm** | Sự việc có xảy ra nhưng không thỏa mãn cấu thành tội phạm nào, hoặc chưa đạt định lượng, hoặc thuộc trường hợp loại trừ trách nhiệm hình sự |
-| 3 | **Người thực hiện hành vi nguy hiểm cho xã hội chưa đến tuổi chịu trách nhiệm hình sự** | Đối chiếu Điều 12 BLHS: từ đủ 16 tuổi chịu trách nhiệm hình sự về mọi tội phạm; từ đủ 14 tuổi đến dưới 16 tuổi chỉ chịu trách nhiệm về tội phạm rất nghiêm trọng, đặc biệt nghiêm trọng thuộc danh mục luật định |
-| 4 | **Người mà hành vi phạm tội của họ đã có bản án hoặc quyết định đình chỉ vụ án có hiệu lực pháp luật** | Phải tra cứu tiền án, tiền sự trước khi khởi tố |
-| 5 | **Đã hết thời hiệu truy cứu trách nhiệm hình sự** | Đối chiếu Điều 27 BLHS và các trường hợp không áp dụng thời hiệu |
-| 6 | **Tội phạm đã được đại xá** | Rất ít gặp trong thực tiễn |
-| 7 | **Người thực hiện hành vi nguy hiểm cho xã hội đã chết**, trừ trường hợp cần tái thẩm đối với người khác | Phải có giấy chứng tử hoặc tài liệu xác nhận hợp pháp |
-| 8 | **Tội phạm quy định tại khoản 1 các điều 134, 135, 136, 138, 139, 141, 143, 155 và 156 BLHS mà bị hại hoặc người đại diện của bị hại không yêu cầu khởi tố** | Phải có văn bản thể hiện việc không yêu cầu khởi tố |
+| 1 | Không có sự việc phạm tội | Sự việc được tố giác không xảy ra trên thực tế |
+| 2 | Hành vi không cấu thành tội phạm | Sự việc có xảy ra nhưng không thỏa mãn cấu thành tội phạm nào, hoặc chưa đạt định lượng, hoặc thuộc trường hợp loại trừ trách nhiệm hình sự |
+| 3 | Người thực hiện hành vi nguy hiểm cho xã hội chưa đến tuổi chịu trách nhiệm hình sự | Đối chiếu Điều 12 BLHS: từ đủ 16 tuổi chịu trách nhiệm hình sự về mọi tội phạm; từ đủ 14 tuổi đến dưới 16 tuổi chỉ chịu trách nhiệm về tội phạm rất nghiêm trọng, đặc biệt nghiêm trọng thuộc danh mục luật định |
+| 4 | Người mà hành vi phạm tội của họ đã có bản án hoặc quyết định đình chỉ vụ án có hiệu lực pháp luật | Phải tra cứu tiền án, tiền sự trước khi khởi tố |
+| 5 | Đã hết thời hiệu truy cứu trách nhiệm hình sự | Đối chiếu Điều 27 BLHS và các trường hợp không áp dụng thời hiệu |
+| 6 | Tội phạm đã được đại xá | Ít gặp trong thực tiễn |
+| 7 | Người thực hiện hành vi nguy hiểm cho xã hội đã chết, trừ trường hợp cần tái thẩm đối với người khác | Phải có giấy chứng tử hoặc tài liệu xác nhận hợp pháp |
+| 8 | Tội phạm quy định tại khoản 1 các điều 134, 135, 136, 138, 139, 141, 143, 155 và 156 BLHS mà bị hại hoặc người đại diện của bị hại không yêu cầu khởi tố | Phải có văn bản thể hiện việc không yêu cầu khởi tố |
 
 ### 2. Các trường hợp loại trừ trách nhiệm hình sự cần kiểm tra khi đánh giá "hành vi không cấu thành tội phạm"
 
@@ -172,11 +172,11 @@ Theo Chương IV BLHS:
 1. Hoàn thành việc kiểm tra, xác minh, bảo đảm đã làm rõ căn cứ không khởi tố.
 2. Lập báo cáo đề xuất nêu rõ căn cứ pháp lý và chứng cứ chứng minh.
 3. Ra quyết định không khởi tố vụ án hình sự, ghi rõ căn cứ tại điểm, khoản, điều của Điều 157 BLTTHS.
-4. **Trong thời hạn 24 giờ**, gửi quyết định kèm tài liệu liên quan cho Viện kiểm sát cùng cấp.
+4. Trong thời hạn 24 giờ, gửi quyết định kèm tài liệu liên quan cho Viện kiểm sát cùng cấp.
 5. Thông báo cho cơ quan, tổ chức, cá nhân đã tố giác, báo tin về tội phạm, kiến nghị khởi tố và người bị tố giác, người bị kiến nghị khởi tố.
 6. Nếu có dấu hiệu vi phạm hành chính hoặc vi phạm khác: đồng thời chuyển tài liệu cho cơ quan có thẩm quyền xử lý.
 
-> **[CẢNH BÁO]** Viện kiểm sát có quyền **hủy bỏ quyết định không khởi tố vụ án hình sự** trái pháp luật và trực tiếp khởi tố vụ án. Quyết định không khởi tố bị hủy bỏ là một trong những chỉ tiêu phản ánh chất lượng công tác bị theo dõi chặt chẽ.
+> [CẢNH BÁO] Viện kiểm sát có quyền hủy bỏ quyết định không khởi tố vụ án hình sự trái pháp luật và trực tiếp khởi tố vụ án. Quyết định không khởi tố bị hủy bỏ là một trong những chỉ tiêu phản ánh chất lượng công tác bị theo dõi chặt chẽ.
 
 ---
 
@@ -184,14 +184,14 @@ Theo Chương IV BLHS:
 
 ### 1. Căn cứ khởi tố bị can
 
-> Khi có đủ căn cứ để xác định **một người hoặc pháp nhân** đã thực hiện hành vi mà Bộ luật Hình sự quy định là tội phạm thì Cơ quan điều tra ra quyết định khởi tố bị can.
+> Khi có đủ căn cứ để xác định một người hoặc pháp nhân đã thực hiện hành vi mà Bộ luật Hình sự quy định là tội phạm thì Cơ quan điều tra ra quyết định khởi tố bị can.
 
 "Đủ căn cứ" ở đây không đòi hỏi mức độ chứng minh như để kết tội, nhưng phải:
 
-- Xác định được **người cụ thể** (họ tên, năm sinh, nơi cư trú, giấy tờ tùy thân).
-- Có chứng cứ xác định người đó đã thực hiện **hành vi khách quan** của tội phạm.
-- Có cơ sở xác định **lỗi** theo cấu thành tội phạm.
-- Xác định được **điều, khoản** của Bộ luật Hình sự áp dụng.
+- Xác định được người cụ thể (họ tên, năm sinh, nơi cư trú, giấy tờ tùy thân).
+- Có chứng cứ xác định người đó đã thực hiện hành vi khách quan của tội phạm.
+- Có cơ sở xác định lỗi theo cấu thành tội phạm.
+- Xác định được điều, khoản của Bộ luật Hình sự áp dụng.
 
 ### 2. Nội dung quyết định khởi tố bị can
 
@@ -200,30 +200,30 @@ Quyết định khởi tố bị can phải ghi rõ:
 - Thời gian, địa điểm ra quyết định.
 - Họ tên, chức vụ người ra quyết định.
 - Họ tên, ngày, tháng, năm sinh, quốc tịch, dân tộc, tôn giáo, giới tính, chỗ ở, nghề nghiệp của bị can.
-- Bị can bị khởi tố về **tội gì, theo điều, khoản nào** của Bộ luật Hình sự.
+- Bị can bị khởi tố về tội gì, theo điều, khoản nào của Bộ luật Hình sự.
 - Thời gian, địa điểm phạm tội và những tình tiết khác của tội phạm.
 
-Trường hợp bị can bị khởi tố về nhiều tội khác nhau thì quyết định khởi tố bị can phải ghi rõ **từng tội** bị khởi tố.
+Trường hợp bị can bị khởi tố về nhiều tội khác nhau thì quyết định khởi tố bị can phải ghi rõ từng tội bị khởi tố.
 
 ### 3. Thủ tục phê chuẩn và thời hạn
 
 | Bước | Chủ thể | Thời hạn |
 |---|---|---|
-| Gửi quyết định khởi tố bị can và tài liệu liên quan cho Viện kiểm sát để xét phê chuẩn | Cơ quan điều tra | **24 giờ** kể từ khi ra quyết định |
-| Quyết định phê chuẩn, hủy bỏ quyết định khởi tố bị can, hoặc yêu cầu bổ sung chứng cứ, tài liệu | Viện kiểm sát | **03 ngày** kể từ ngày nhận được quyết định khởi tố bị can |
-| Nếu Viện kiểm sát yêu cầu bổ sung: ra quyết định phê chuẩn hoặc hủy bỏ sau khi nhận chứng cứ, tài liệu bổ sung | Viện kiểm sát | **03 ngày** kể từ ngày nhận chứng cứ, tài liệu bổ sung |
+| Gửi quyết định khởi tố bị can và tài liệu liên quan cho Viện kiểm sát để xét phê chuẩn | Cơ quan điều tra | 24 giờ kể từ khi ra quyết định |
+| Quyết định phê chuẩn, hủy bỏ quyết định khởi tố bị can, hoặc yêu cầu bổ sung chứng cứ, tài liệu | Viện kiểm sát | 03 ngày kể từ ngày nhận được quyết định khởi tố bị can |
+| Nếu Viện kiểm sát yêu cầu bổ sung: ra quyết định phê chuẩn hoặc hủy bỏ sau khi nhận chứng cứ, tài liệu bổ sung | Viện kiểm sát | 03 ngày kể từ ngày nhận chứng cứ, tài liệu bổ sung |
 
 ### 4. Giao quyết định khởi tố bị can [BẮT BUỘC]
 
-Sau khi nhận được quyết định phê chuẩn quyết định khởi tố bị can hoặc quyết định khởi tố bị can của Viện kiểm sát, Cơ quan điều tra phải **giao ngay**:
+Sau khi nhận được quyết định phê chuẩn quyết định khởi tố bị can hoặc quyết định khởi tố bị can của Viện kiểm sát, Cơ quan điều tra phải giao ngay:
 
 - Quyết định khởi tố bị can.
 - Quyết định phê chuẩn quyết định khởi tố bị can.
-- **Giải thích quyền và nghĩa vụ** cho bị can.
+- Giải thích quyền và nghĩa vụ cho bị can.
 
-Việc giao, nhận các quyết định này phải được **lập biên bản** theo quy định tại Điều 133 BLTTHS.
+Việc giao, nhận các quyết định này phải được lập biên bản theo quy định tại Điều 133 BLTTHS.
 
-> **[CẢNH BÁO]** Không giao quyết định khởi tố bị can cho bị can, hoặc giao mà không lập biên bản, là vi phạm nghiêm trọng thủ tục tố tụng và là một trong các lý do trả hồ sơ phổ biến nhất. Biên bản giao nhận phải có chữ ký của bị can; nếu bị can từ chối ký thì ghi rõ lý do và có chữ ký của người chứng kiến.
+> [CẢNH BÁO] Không giao quyết định khởi tố bị can cho bị can, hoặc giao mà không lập biên bản, là vi phạm nghiêm trọng thủ tục tố tụng và là một trong các lý do trả hồ sơ phổ biến nhất. Biên bản giao nhận phải có chữ ký của bị can; nếu bị can từ chối ký thì ghi rõ lý do và có chữ ký của người chứng kiến.
 
 ### 5. Bảng kiểm tra trước khi ra quyết định khởi tố bị can
 
@@ -246,12 +246,12 @@ Việc giao, nhận các quyết định này phải được **lập biên bả
 
 ### 6. Thay đổi hoặc bổ sung quyết định khởi tố bị can (Điều 180 BLTTHS)
 
-- **Thay đổi** quyết định khởi tố bị can: khi có căn cứ xác định hành vi của bị can **không phạm vào tội đã bị khởi tố**.
-- **Bổ sung** quyết định khởi tố bị can: khi có căn cứ xác định bị can còn thực hiện **hành vi khác** mà Bộ luật Hình sự quy định là tội phạm.
+- Thay đổi quyết định khởi tố bị can: khi có căn cứ xác định hành vi của bị can không phạm vào tội đã bị khởi tố.
+- Bổ sung quyết định khởi tố bị can: khi có căn cứ xác định bị can còn thực hiện hành vi khác mà Bộ luật Hình sự quy định là tội phạm.
 
-**Thủ tục:** Trong thời hạn **24 giờ** kể từ khi ra quyết định thay đổi hoặc bổ sung quyết định khởi tố bị can, Cơ quan điều tra phải gửi quyết định này và tài liệu liên quan cho Viện kiểm sát cùng cấp để xét phê chuẩn. Trong thời hạn **03 ngày** kể từ ngày nhận được quyết định, Viện kiểm sát phải quyết định phê chuẩn hoặc hủy bỏ.
+Thủ tục: Trong thời hạn 24 giờ kể từ khi ra quyết định thay đổi hoặc bổ sung quyết định khởi tố bị can, Cơ quan điều tra phải gửi quyết định này và tài liệu liên quan cho Viện kiểm sát cùng cấp để xét phê chuẩn. Trong thời hạn 03 ngày kể từ ngày nhận được quyết định, Viện kiểm sát phải quyết định phê chuẩn hoặc hủy bỏ.
 
-> **[CẢNH BÁO]** Trong án kinh tế, việc thay đổi tội danh trong quá trình điều tra là bình thường và thường xảy ra sau khi có kết luận giám định. Quan trọng là phải làm đúng thủ tục thay đổi, không được tự ý điều tra theo tội danh mới mà chưa có quyết định thay đổi được phê chuẩn.
+> [CẢNH BÁO] Trong án kinh tế, việc thay đổi tội danh trong quá trình điều tra là bình thường và thường xảy ra sau khi có kết luận giám định. Quan trọng là phải làm đúng thủ tục thay đổi, không được tự ý điều tra theo tội danh mới mà chưa có quyết định thay đổi được phê chuẩn.
 
 ---
 
@@ -268,14 +268,14 @@ Trước khi khởi tố bị can là:
 
 phải thực hiện đầy đủ các quy định về báo cáo, xin ý kiến theo quy định của Đảng và của ngành. Về mặt tố tụng, đối với đại biểu Quốc hội, đại biểu Hội đồng nhân dân, phải tuân thủ quy định về quyền miễn trừ theo Luật Tổ chức Quốc hội, Luật Tổ chức chính quyền địa phương.
 
-> **[BẮT BUỘC]** Không được khởi tố, bắt, giam, giữ, khám xét nơi ở và nơi làm việc của đại biểu Quốc hội nếu không có sự đồng ý của Quốc hội hoặc, trong thời gian Quốc hội không họp, của Ủy ban Thường vụ Quốc hội. Trường hợp đại biểu Quốc hội bị bắt vì phạm tội quả tang thì cơ quan tạm giữ phải báo cáo ngay để Quốc hội hoặc Ủy ban Thường vụ Quốc hội xem xét, quyết định.
+> [BẮT BUỘC] Không được khởi tố, bắt, giam, giữ, khám xét nơi ở và nơi làm việc của đại biểu Quốc hội nếu không có sự đồng ý của Quốc hội hoặc, trong thời gian Quốc hội không họp, của Ủy ban Thường vụ Quốc hội. Trường hợp đại biểu Quốc hội bị bắt vì phạm tội quả tang thì cơ quan tạm giữ phải báo cáo ngay để Quốc hội hoặc Ủy ban Thường vụ Quốc hội xem xét, quyết định.
 
 ### 2. Khởi tố bị can là người dưới 18 tuổi
 
-- Phải xác định chính xác ngày, tháng, năm sinh bằng giấy tờ hộ tịch. Trường hợp không xác định được, áp dụng quy định về xác định tuổi theo Luật Tư pháp người chưa thành niên và hướng dẫn của Hội đồng Thẩm phán Tòa án nhân dân tối cao theo hướng **có lợi cho người bị buộc tội**.
+- Phải xác định chính xác ngày, tháng, năm sinh bằng giấy tờ hộ tịch. Trường hợp không xác định được, áp dụng quy định về xác định tuổi theo Luật Tư pháp người chưa thành niên và hướng dẫn của Hội đồng Thẩm phán Tòa án nhân dân tối cao theo hướng có lợi cho người bị buộc tội.
 - Phải có người đại diện tham gia tố tụng.
-- Phải xem xét khả năng áp dụng **biện pháp xử lý chuyển hướng** theo Luật Tư pháp người chưa thành niên năm 2024.
-- Phải **tách vụ án** nếu trong vụ án còn có bị can là người đã thành niên.
+- Phải xem xét khả năng áp dụng biện pháp xử lý chuyển hướng theo Luật Tư pháp người chưa thành niên năm 2024.
+- Phải tách vụ án nếu trong vụ án còn có bị can là người đã thành niên.
 
 Chi tiết xem Phần 17.
 
@@ -299,10 +299,10 @@ Vẫn ra quyết định khởi tố bị can nếu đã xác định được n
 
 | Khái niệm | Định nghĩa | Ý nghĩa |
 |---|---|---|
-| **Tự thú** | Người phạm tội tự nguyện khai báo với cơ quan, tổ chức về hành vi phạm tội của mình **trước khi tội phạm hoặc người phạm tội bị phát hiện** | Tình tiết giảm nhẹ theo Điều 51 khoản 1 điểm r BLHS; là căn cứ khởi tố vụ án theo Điều 143 BLTTHS |
-| **Đầu thú** | Khi hành vi phạm tội của một người **đã bị phát hiện**, người đó tự nguyện ra trình diện và khai báo với cơ quan có thẩm quyền | Tình tiết giảm nhẹ theo Điều 51 khoản 2 BLHS, Tòa án xem xét |
+| Tự thú | Người phạm tội tự nguyện khai báo với cơ quan, tổ chức về hành vi phạm tội của mình trước khi tội phạm hoặc người phạm tội bị phát hiện | Tình tiết giảm nhẹ theo Điều 51 khoản 1 điểm r BLHS; là căn cứ khởi tố vụ án theo Điều 143 BLTTHS |
+| Đầu thú | Khi hành vi phạm tội của một người đã bị phát hiện, người đó tự nguyện ra trình diện và khai báo với cơ quan có thẩm quyền | Tình tiết giảm nhẹ theo Điều 51 khoản 2 BLHS, Tòa án xem xét |
 
-**Thủ tục khi tiếp nhận người tự thú, đầu thú:**
+Thủ tục khi tiếp nhận người tự thú, đầu thú:
 
 1. Lập biên bản tiếp nhận người tự thú, đầu thú theo mẫu.
 2. Lấy lời khai ban đầu, ghi nhận đầy đủ nội dung khai báo.
@@ -311,7 +311,7 @@ Vẫn ra quyết định khởi tố bị can nếu đã xác định được n
 5. Báo cáo Thủ trưởng Cơ quan điều tra để quyết định việc khởi tố và biện pháp ngăn chặn.
 6. Thông báo cho Viện kiểm sát.
 
-> **[CẢNH BÁO]** Lời tự thú một mình không đủ để khởi tố và không đủ để kết tội. Theo Điều 98 khoản 2 BLTTHS, lời nhận tội của bị can chỉ có thể được coi là chứng cứ **nếu phù hợp với những chứng cứ khác của vụ án**. Không được dùng lời nhận tội của bị can làm chứng cứ duy nhất để buộc tội, kết tội.
+> [CẢNH BÁO] Lời tự thú một mình không đủ để khởi tố và không đủ để kết tội. Theo Điều 98 khoản 2 BLTTHS, lời nhận tội của bị can chỉ có thể được coi là chứng cứ nếu phù hợp với những chứng cứ khác của vụ án. Không được dùng lời nhận tội của bị can làm chứng cứ duy nhất để buộc tội, kết tội.
 
 ---
 

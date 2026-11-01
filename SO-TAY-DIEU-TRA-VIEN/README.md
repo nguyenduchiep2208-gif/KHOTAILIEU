@@ -1,6 +1,6 @@
 # SỔ TAY ĐIỀU TRA VIÊN
 
-**Tài liệu nghiệp vụ tra cứu, áp dụng pháp luật tố tụng hình sự**
+Tài liệu nghiệp vụ tra cứu, áp dụng pháp luật tố tụng hình sự
 
 | Hạng mục | Nội dung |
 |---|---|
@@ -12,13 +12,13 @@
 | Phạm vi | Giai đoạn tiếp nhận, giải quyết nguồn tin về tội phạm; khởi tố; điều tra; kết thúc điều tra |
 | Số phần chính | 23 phần |
 | Số phụ lục | 06 phụ lục |
-| Bản in | [Word](ban-in/SO%20TAY%20DIEU%20TRA%20VIEN.docx) và [PDF](ban-in/SO%20TAY%20DIEU%20TRA%20VIEN.pdf) 384 trang A4, thể thức Nghị định 30/2020/NĐ-CP |
+| Bản in | [Word](ban-in/SO%20TAY%20DIEU%20TRA%20VIEN.docx) và [PDF](ban-in/SO%20TAY%20DIEU%20TRA%20VIEN.pdf) 471 trang A4, thể thức Nghị định 30/2020/NĐ-CP |
 
 ---
 
 ## I. LỜI NÓI ĐẦU
 
-Hoạt động điều tra hình sự là khâu đầu tiên và có ý nghĩa quyết định đối với toàn bộ quá trình giải quyết vụ án hình sự. Chất lượng điều tra quyết định chất lượng truy tố, xét xử; một sai sót nhỏ ở giai đoạn điều tra có thể dẫn đến hậu quả không khắc phục được, làm oan người vô tội hoặc bỏ lọt tội phạm.
+Hoạt động điều tra hình sự là giai đoạn đầu của quá trình giải quyết vụ án hình sự, có ảnh hưởng trực tiếp đến chất lượng truy tố và xét xử; sai sót phát sinh ở giai đoạn điều tra có thể dẫn đến hậu quả không khắc phục được, làm oan người vô tội hoặc bỏ lọt tội phạm.
 
 Từ năm 2025 đến nay, hệ thống pháp luật tố tụng hình sự Việt Nam đã trải qua đợt thay đổi sâu rộng nhất kể từ năm 2015:
 
@@ -27,7 +27,7 @@ Từ năm 2025 đến nay, hệ thống pháp luật tố tụng hình sự Vi�
 - Luật Tư pháp người chưa thành niên năm 2024 có hiệu lực từ ngày 01/01/2026, thiết lập chế định xử lý chuyển hướng và thủ tục tố tụng riêng cho người chưa thành niên.
 - Luật Giám định tư pháp năm 2025 có hiệu lực từ ngày 01/5/2026.
 - Nghị định số 250/2025/NĐ-CP thay thế toàn bộ khung pháp lý về định giá tài sản trong tố tụng hình sự.
-- Khung pháp lý về tài sản số, tài sản mã hóa được hình thành, đặt ra yêu cầu nghiệp vụ hoàn toàn mới về thu giữ, bảo quản, xử lý vật chứng.
+- Khung pháp lý về tài sản số, tài sản mã hóa được hình thành, đặt ra yêu cầu nghiệp vụ mới về thu giữ, bảo quản và xử lý vật chứng.
 
 Sổ tay này được biên soạn nhằm cung cấp một công cụ tra cứu nhanh, chính xác, có hệ thống cho Điều tra viên trong công tác hằng ngày: từ việc xác định thẩm quyền, tính thời hạn, lựa chọn biện pháp tố tụng, đến kỹ năng tiến hành từng hoạt động điều tra cụ thể và phòng ngừa các sai sót thường gặp.
 
@@ -35,18 +35,18 @@ Sổ tay này được biên soạn nhằm cung cấp một công cụ tra cứu
 
 ## II. CẢNH BÁO SỬ DỤNG
 
-> **Đây là tài liệu tham khảo nghiệp vụ, không phải văn bản quy phạm pháp luật và không thay thế văn bản quy phạm pháp luật.**
+> Đây là tài liệu tham khảo nghiệp vụ, không phải văn bản quy phạm pháp luật và không thay thế văn bản quy phạm pháp luật.
 
 Khi áp dụng, Điều tra viên bắt buộc phải:
 
 1. Đối chiếu trực tiếp với văn bản gốc đăng trên Công báo hoặc Cơ sở dữ liệu quốc gia về pháp luật trước khi ban hành bất kỳ quyết định tố tụng nào.
-2. Kiểm tra hiệu lực hiện hành của văn bản, đặc biệt đối với các văn bản ban hành trong giai đoạn 2025 đến 2026 do tần suất sửa đổi rất cao.
+2. Kiểm tra hiệu lực hiện hành của văn bản, đặc biệt đối với các văn bản ban hành trong giai đoạn 2025 đến 2026 do tần suất sửa đổi cao trong giai đoạn này.
 3. Sử dụng đúng biểu mẫu đang có hiệu lực theo Thông tư số 119/2021/TT-BCA và văn bản sửa đổi, bổ sung.
 4. Tuân thủ các quy định, quy trình, quy chế nội bộ của ngành và chỉ đạo của Thủ trưởng Cơ quan điều tra có thẩm quyền.
 
-**Về số hiệu điều luật:** Sổ tay dẫn chiếu theo số điều của Bộ luật Tố tụng hình sự năm 2015 đã được sửa đổi, bổ sung. Trường hợp một nội dung đã được Luật số 99/2025/QH15 sửa đổi, Sổ tay ghi rõ dấu hiệu nhận biết. Các nội dung được đánh dấu **[CẦN ĐỐI CHIẾU]** là những nội dung mà tại thời điểm biên soạn, nguồn tra cứu là tài liệu thứ cấp, Điều tra viên phải kiểm tra lại văn bản gốc trước khi áp dụng.
+Về số hiệu điều luật: Sổ tay dẫn chiếu theo số điều của Bộ luật Tố tụng hình sự năm 2015 đã được sửa đổi, bổ sung. Trường hợp một nội dung đã được Luật số 99/2025/QH15 sửa đổi, Sổ tay ghi rõ dấu hiệu nhận biết. Các nội dung được đánh dấu [CẦN ĐỐI CHIẾU] là những nội dung mà tại thời điểm biên soạn, nguồn tra cứu là tài liệu thứ cấp, Điều tra viên phải kiểm tra lại văn bản gốc trước khi áp dụng.
 
-**Về dự thảo Luật Tổ chức cơ quan điều tra hình sự (sửa đổi):** Tại thời điểm biên soạn, dự thảo đang được Quốc hội khóa XVI xem xét tại Kỳ họp thứ 2 (trình ngày 17/10/2026), chưa được thông qua. Sổ tay trình bày theo luật hiện hành và ghi chú định hướng sửa đổi tại Phần 3 để Điều tra viên chủ động cập nhật.
+Về dự thảo Luật Tổ chức cơ quan điều tra hình sự (sửa đổi): Tại thời điểm biên soạn, dự thảo đang được Quốc hội khóa XVI xem xét tại Kỳ họp thứ 2 (trình ngày 17/10/2026), chưa được thông qua. Sổ tay trình bày theo luật hiện hành và ghi chú định hướng sửa đổi tại Phần 3 để Điều tra viên chủ động cập nhật.
 
 ---
 
@@ -136,15 +136,15 @@ Khi áp dụng, Điều tra viên bắt buộc phải:
 
 ## V. QUY ƯỚC TRÌNH BÀY
 
-- Ký hiệu **BLTTHS**: Bộ luật Tố tụng hình sự năm 2015, đã được sửa đổi, bổ sung năm 2021 và năm 2025.
-- Ký hiệu **BLHS**: Bộ luật Hình sự năm 2015, đã được sửa đổi, bổ sung năm 2017 và năm 2025.
-- Ký hiệu **CQĐT**: Cơ quan điều tra. **ĐTV**: Điều tra viên. **VKS**: Viện kiểm sát. **KSV**: Kiểm sát viên.
+- Ký hiệu BLTTHS: Bộ luật Tố tụng hình sự năm 2015, đã được sửa đổi, bổ sung năm 2021 và năm 2025.
+- Ký hiệu BLHS: Bộ luật Hình sự năm 2015, đã được sửa đổi, bổ sung năm 2017 và năm 2025.
+- Ký hiệu CQĐT: Cơ quan điều tra. ĐTV: Điều tra viên. VKS: Viện kiểm sát. KSV: Kiểm sát viên.
 - Phân cấp nội dung sử dụng dấu "-" cho cấp một và dấu "+" cho cấp hai.
 - Biểu tượng cảnh báo:
-  - **[BẮT BUỘC]**: thủ tục bắt buộc, vi phạm làm mất giá trị chứng cứ hoặc vô hiệu quyết định tố tụng.
-  - **[CẢNH BÁO]**: sai sót thường gặp, dễ bị Viện kiểm sát trả hồ sơ hoặc Tòa án hủy án.
-  - **[CẦN ĐỐI CHIẾU]**: nội dung cần kiểm tra lại văn bản gốc trước khi áp dụng.
-  - **[MỚI 2025]**, **[MỚI 2026]**: nội dung mới hoặc vừa thay đổi, cần đặc biệt lưu ý.
+  - [BẮT BUỘC]: thủ tục bắt buộc, vi phạm làm mất giá trị chứng cứ hoặc vô hiệu quyết định tố tụng.
+  - [CẢNH BÁO]: sai sót thường gặp, dễ bị Viện kiểm sát trả hồ sơ hoặc Tòa án hủy án.
+  - [CẦN ĐỐI CHIẾU]: nội dung cần kiểm tra lại văn bản gốc trước khi áp dụng.
+  - [MỚI 2025], [MỚI 2026]: nội dung mới hoặc vừa thay đổi, cần đặc biệt lưu ý.
 
 ---
 
@@ -157,4 +157,4 @@ Khi áp dụng, Điều tra viên bắt buộc phải:
 
 ---
 
-*Tài liệu được biên soạn và lưu trữ phục vụ công tác nghiên cứu, tra cứu nghiệp vụ cá nhân.*
+Tài liệu được biên soạn và lưu trữ phục vụ công tác nghiên cứu, tra cứu nghiệp vụ cá nhân.

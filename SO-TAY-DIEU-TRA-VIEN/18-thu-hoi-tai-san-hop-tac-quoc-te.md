@@ -6,17 +6,17 @@
 
 ## I. CĂN CỨ PHÁP LÝ
 
-- Bộ luật Tố tụng hình sự năm 2015: Điều 106 về xử lý vật chứng; Điều 128, Điều 129 về kê biên tài sản, phong tỏa tài khoản; **Phần thứ tám về hợp tác quốc tế (Điều 491 đến Điều 508)**.
-- Bộ luật Hình sự năm 2015: **Điều 47 về tịch thu vật, tiền trực tiếp liên quan đến tội phạm**; **Điều 48 về trả lại tài sản, sửa chữa hoặc bồi thường thiệt hại**; Điều 324 về tội rửa tiền.
-- **Luật Tương trợ tư pháp về hình sự số 103/2025/QH15**, thông qua ngày 26/11/2025, **có hiệu lực từ ngày 01/7/2026**. [MỚI 2026]
-- **Luật Dẫn độ số 100/2025/QH15**, thông qua ngày 26/11/2025, **có hiệu lực từ ngày 01/7/2026**. [MỚI 2026]
-- **Luật Chuyển giao người đang chấp hành án phạt tù số 101/2025/QH15**, thông qua ngày 26/11/2025, **có hiệu lực từ ngày 01/7/2026**. [MỚI 2026]
+- Bộ luật Tố tụng hình sự năm 2015: Điều 106 về xử lý vật chứng; Điều 128, Điều 129 về kê biên tài sản, phong tỏa tài khoản; Phần thứ tám về hợp tác quốc tế (Điều 491 đến Điều 508).
+- Bộ luật Hình sự năm 2015: Điều 47 về tịch thu vật, tiền trực tiếp liên quan đến tội phạm; Điều 48 về trả lại tài sản, sửa chữa hoặc bồi thường thiệt hại; Điều 324 về tội rửa tiền.
+- Luật Tương trợ tư pháp về hình sự số 103/2025/QH15, thông qua ngày 26/11/2025, có hiệu lực từ ngày 01/7/2026. [MỚI 2026]
+- Luật Dẫn độ số 100/2025/QH15, thông qua ngày 26/11/2025, có hiệu lực từ ngày 01/7/2026. [MỚI 2026]
+- Luật Chuyển giao người đang chấp hành án phạt tù số 101/2025/QH15, thông qua ngày 26/11/2025, có hiệu lực từ ngày 01/7/2026. [MỚI 2026]
 - Luật Phòng, chống tham nhũng năm 2018.
 - Luật Phòng, chống rửa tiền năm 2022.
 - Luật Thi hành án dân sự và các văn bản hướng dẫn.
 - Công ước của Liên hợp quốc về chống tham nhũng; Công ước của Liên hợp quốc về chống tội phạm có tổ chức xuyên quốc gia; các hiệp định tương trợ tư pháp song phương mà Việt Nam là thành viên.
 
-> **[MỚI 2026] [CẦN ĐỐI CHIẾU]** Ba luật mới nêu trên đã **thay thế Luật Tương trợ tư pháp năm 2007** (đã được sửa đổi, bổ sung bởi Luật số 81/2025/QH15), tách thành các luật chuyên biệt về tương trợ tư pháp hình sự, dẫn độ và chuyển giao người đang chấp hành án phạt tù. Việc viện dẫn Luật Tương trợ tư pháp năm 2007 từ ngày 01/7/2026 là **sai căn cứ pháp lý**. **Bắt buộc** tra toàn văn ba luật mới và văn bản hướng dẫn trước khi lập hồ sơ yêu cầu tương trợ tư pháp hoặc dẫn độ.
+> [MỚI 2026] [CẦN ĐỐI CHIẾU] Ba luật mới nêu trên đã thay thế Luật Tương trợ tư pháp năm 2007 (đã được sửa đổi, bổ sung bởi Luật số 81/2025/QH15), tách thành các luật chuyên biệt về tương trợ tư pháp hình sự, dẫn độ và chuyển giao người đang chấp hành án phạt tù. Việc viện dẫn Luật Tương trợ tư pháp năm 2007 từ ngày 01/7/2026 là sai căn cứ pháp lý. Bắt buộc tra toàn văn ba luật mới và văn bản hướng dẫn trước khi lập hồ sơ yêu cầu tương trợ tư pháp hoặc dẫn độ.
 
 ---
 
@@ -25,11 +25,11 @@
 Trong án kinh tế, tham nhũng, việc xử lý người phạm tội và việc thu hồi tài sản là hai mục tiêu độc lập. Trên thực tế:
 
 - Việc chứng minh tội phạm có thể thành công nhưng tài sản đã bị tẩu tán hết.
-- Tỷ lệ thu hồi tài sản là **chỉ tiêu đánh giá** chất lượng công tác, được theo dõi thường xuyên.
+- Tỷ lệ thu hồi tài sản là chỉ tiêu đánh giá chất lượng công tác, được theo dõi thường xuyên.
 - Thiệt hại không được khắc phục là nguyên nhân gây bức xúc xã hội lớn nhất trong các vụ án kinh tế.
-- Đối với bị can, việc nộp lại tài sản là **căn cứ giảm nhẹ trách nhiệm hình sự** quan trọng nhất, và theo Luật số 86/2025/QH15 còn là căn cứ xét giảm án đối với tội tham ô tài sản, tội nhận hối lộ khi nộp lại ít nhất ba phần tư tài sản.
+- Đối với bị can, việc nộp lại tài sản là tình tiết giảm nhẹ trách nhiệm hình sự theo Điều 51 BLHS và theo Luật số 86/2025/QH15 còn là căn cứ xét giảm án đối với tội tham ô tài sản, tội nhận hối lộ khi nộp lại ít nhất ba phần tư tài sản.
 
-> **[BẮT BUỘC]** Nguyên tắc vận hành: **thu hồi tài sản phải bắt đầu trước khi bị can biết mình bị điều tra.** Mọi biện pháp thực hiện sau thời điểm đó đều chạy sau tài sản đang bị tẩu tán.
+> [BẮT BUỘC] Nguyên tắc vận hành: thu hồi tài sản phải bắt đầu trước khi bị can biết mình bị điều tra. Mọi biện pháp thực hiện sau thời điểm đó đều chạy sau tài sản đang bị tẩu tán.
 
 ---
 
@@ -37,11 +37,11 @@ Trong án kinh tế, tham nhũng, việc xử lý người phạm tội và vi�
 
 | Trụ cột | Cơ sở pháp lý | Phạm vi áp dụng | Hạn chế |
 |---|---|---|---|
-| **1. Xử lý vật chứng** | Điều 106 BLTTHS | Tiền, tài sản **do phạm tội mà có**; công cụ, phương tiện phạm tội | Phải chứng minh tài sản là vật chứng |
-| **2. Tịch thu vật, tiền trực tiếp liên quan đến tội phạm** | Điều 47 BLHS | Công cụ, phương tiện phạm tội; vật, tiền do phạm tội hoặc do mua bán, đổi chác những thứ ấy mà có; khoản thu lợi bất chính; vật thuộc loại Nhà nước cấm lưu hành | Không áp dụng đối với tài sản của người khác nếu họ không có lỗi, trừ trường hợp luật định |
-| **3. Kê biên tài sản, phong tỏa tài khoản** | Điều 128, Điều 129 BLTTHS | Bảo đảm hình phạt tiền, tịch thu tài sản, bồi thường thiệt hại | Kê biên chỉ áp dụng với tài sản **của bị can, bị cáo**; phong tỏa có thể áp dụng với tài khoản của người khác nếu tiền liên quan đến hành vi phạm tội |
-| **4. Trả lại tài sản, bồi thường thiệt hại** | Điều 48 BLHS; giải quyết phần dân sự trong vụ án hình sự | Tài sản của bị hại, đương sự; thiệt hại phải bồi thường | Phụ thuộc khả năng thi hành án |
-| **5. Khởi tố tội rửa tiền** | Điều 324 BLHS | Tài sản đã chuyển sang người thứ ba biết rõ nguồn gốc | Phải chứng minh tội phạm nguồn và nhận thức của người nhận |
+| 1. Xử lý vật chứng | Điều 106 BLTTHS | Tiền, tài sản do phạm tội mà có; công cụ, phương tiện phạm tội | Phải chứng minh tài sản là vật chứng |
+| 2. Tịch thu vật, tiền trực tiếp liên quan đến tội phạm | Điều 47 BLHS | Công cụ, phương tiện phạm tội; vật, tiền do phạm tội hoặc do mua bán, đổi chác những thứ ấy mà có; khoản thu lợi bất chính; vật thuộc loại Nhà nước cấm lưu hành | Không áp dụng đối với tài sản của người khác nếu họ không có lỗi, trừ trường hợp luật định |
+| 3. Kê biên tài sản, phong tỏa tài khoản | Điều 128, Điều 129 BLTTHS | Bảo đảm hình phạt tiền, tịch thu tài sản, bồi thường thiệt hại | Kê biên chỉ áp dụng với tài sản của bị can, bị cáo; phong tỏa có thể áp dụng với tài khoản của người khác nếu tiền liên quan đến hành vi phạm tội |
+| 4. Trả lại tài sản, bồi thường thiệt hại | Điều 48 BLHS; giải quyết phần dân sự trong vụ án hình sự | Tài sản của bị hại, đương sự; thiệt hại phải bồi thường | Phụ thuộc khả năng thi hành án |
+| 5. Khởi tố tội rửa tiền | Điều 324 BLHS | Tài sản đã chuyển sang người thứ ba biết rõ nguồn gốc | Phải chứng minh tội phạm nguồn và nhận thức của người nhận |
 
 ### Lựa chọn trụ cột phù hợp theo tình huống
 
@@ -65,15 +65,15 @@ Trong án kinh tế, tham nhũng, việc xử lý người phạm tội và vi�
 | Việc làm được | Lưu ý |
 |---|---|
 | Yêu cầu cơ quan, tổ chức, cá nhân cung cấp thông tin về tài sản (Điều 147 khoản 3 BLTTHS) | Có thể yêu cầu ngân hàng, cơ quan đăng ký đất đai, cơ quan đăng ký kinh doanh |
-| **Tạm hoãn xuất cảnh** đối với người bị tố giác, người bị kiến nghị khởi tố (Điều 124 BLTTHS) | Đây là biện pháp duy nhất về người có thể áp dụng ở giai đoạn này |
+| Tạm hoãn xuất cảnh đối với người bị tố giác, người bị kiến nghị khởi tố (Điều 124 BLTTHS) | Đây là biện pháp duy nhất về người có thể áp dụng ở giai đoạn này |
 | Yêu cầu thông tin từ cơ quan thực hiện chức năng phòng, chống rửa tiền | Theo Luật Phòng, chống rửa tiền năm 2022 |
 | Đề nghị tổ chức tài chính áp dụng biện pháp trì hoãn giao dịch | Khi có cơ sở hợp lý theo quy định về phòng, chống rửa tiền |
 
-> **[BẮT BUỘC]** **Không được kê biên tài sản ở giai đoạn này**, vì kê biên chỉ áp dụng đối với bị can, bị cáo. Phong tỏa tài khoản áp dụng đối với "người bị buộc tội", tức là từ khi bị bắt, bị tạm giữ trở đi.
+> [BẮT BUỘC] Không được kê biên tài sản ở giai đoạn này, vì kê biên chỉ áp dụng đối với bị can, bị cáo. Phong tỏa tài khoản áp dụng đối với "người bị buộc tội", tức là từ khi bị bắt, bị tạm giữ trở đi.
 
 ### 2. Ngay khi khởi tố bị can
 
-> **[BẮT BUỘC]** Khởi tố bị can là thời điểm "mở khóa" thẩm quyền kê biên tài sản. Phải chuẩn bị **trước** toàn bộ hồ sơ để thực hiện ngay trong cùng ngày:
+> [BẮT BUỘC] Khởi tố bị can là thời điểm "mở khóa" thẩm quyền kê biên tài sản. Phải chuẩn bị trước toàn bộ hồ sơ để thực hiện ngay trong cùng ngày:
 
 ```
 CÙNG MỘT THỜI ĐIỂM (không tuần tự):
@@ -117,24 +117,24 @@ CÙNG MỘT THỜI ĐIỂM (không tuần tự):
 | Số tiền đã phong tỏa | | |
 | Vật chứng là tiền, tài sản đã thu giữ | | |
 | Tài sản buộc nộp của pháp nhân (nếu có) | | |
-| **Tổng giá trị đã bảo đảm** | | |
-| **Tỷ lệ so với thiệt hại** | | |
+| Tổng giá trị đã bảo đảm | | |
+| Tỷ lệ so với thiệt hại | | |
 | Tài sản đã xác minh nhưng chưa áp dụng được biện pháp, lý do | | |
 | Tài sản nghi vấn chưa xác minh được | | |
 | Tài sản ở nước ngoài, tình trạng yêu cầu tương trợ tư pháp | | |
 
-> **[BẮT BUỘC]** Bảng này phải được cập nhật và báo cáo tại từng mốc: khi khởi tố bị can, mỗi lần gia hạn điều tra, và khi kết thúc điều tra. Nội dung phải được nêu trong bản kết luận điều tra.
+> [BẮT BUỘC] Bảng này phải được cập nhật và báo cáo tại từng mốc: khi khởi tố bị can, mỗi lần gia hạn điều tra, và khi kết thúc điều tra. Nội dung phải được nêu trong bản kết luận điều tra.
 
 ### 5. Chứng minh tài sản đứng tên người khác
 
-Xem chi tiết tại **Phần 08 mục VII.3**. Tóm tắt sáu hướng chứng minh:
+Xem chi tiết tại Phần 08 mục VII.3. Tóm tắt sáu hướng chứng minh:
 
-1. **Dòng tiền**: nguồn tiền mua tài sản xuất phát từ bị can.
-2. **Thu nhập của người đứng tên** không tương xứng giá trị tài sản.
-3. **Quyền chi phối thực tế**: bị can sử dụng, quản lý, thu lợi, thanh toán chi phí duy trì.
-4. **Thời điểm chuyển dịch** ngay trước hoặc sau khi có dấu hiệu bị điều tra.
-5. **Giá giao dịch** thấp bất thường hoặc không có chứng từ thanh toán.
-6. **Quan hệ giữa các bên**: thân thích, phụ thuộc về công việc.
+1. Dòng tiền: nguồn tiền mua tài sản xuất phát từ bị can.
+2. Thu nhập của người đứng tên không tương xứng giá trị tài sản.
+3. Quyền chi phối thực tế: bị can sử dụng, quản lý, thu lợi, thanh toán chi phí duy trì.
+4. Thời điểm chuyển dịch ngay trước hoặc sau khi có dấu hiệu bị điều tra.
+5. Giá giao dịch thấp bất thường hoặc không có chứng từ thanh toán.
+6. Quan hệ giữa các bên: thân thích, phụ thuộc về công việc.
 
 ### 6. Khuyến khích bị can tự nguyện nộp lại tài sản
 
@@ -142,14 +142,14 @@ Xem chi tiết tại **Phần 08 mục VII.3**. Tóm tắt sáu hướng chứng
 
 | Nội dung giải thích | Căn cứ |
 |---|---|
-| Tự nguyện sửa chữa, bồi thường thiệt hại, khắc phục hậu quả là **tình tiết giảm nhẹ trách nhiệm hình sự** | Điều 51 khoản 1 điểm b BLHS |
-| Người phạm tội tích cực hợp tác với cơ quan có trách nhiệm trong việc phát hiện tội phạm hoặc trong quá trình giải quyết vụ án là **tình tiết giảm nhẹ** | Điều 51 khoản 1 điểm t BLHS |
-| Người phạm tội **tự nguyện nộp lại ít nhất ba phần tư tài sản** tham ô, nhận hối lộ được xét giảm án theo cơ chế mới | Luật số 86/2025/QH15 sửa đổi, bổ sung BLHS. **[CẦN ĐỐI CHIẾU]** nội dung chi tiết tại Điều 40, Điều 63 BLHS được sửa đổi |
+| Tự nguyện sửa chữa, bồi thường thiệt hại, khắc phục hậu quả là tình tiết giảm nhẹ trách nhiệm hình sự | Điều 51 khoản 1 điểm b BLHS |
+| Người phạm tội tích cực hợp tác với cơ quan có trách nhiệm trong việc phát hiện tội phạm hoặc trong quá trình giải quyết vụ án là tình tiết giảm nhẹ | Điều 51 khoản 1 điểm t BLHS |
+| Người phạm tội tự nguyện nộp lại ít nhất ba phần tư tài sản tham ô, nhận hối lộ được xét giảm án theo cơ chế mới | Luật số 86/2025/QH15 sửa đổi, bổ sung BLHS. [CẦN ĐỐI CHIẾU] nội dung chi tiết tại Điều 40, Điều 63 BLHS được sửa đổi |
 | Việc khắc phục thiệt hại được xem xét khi quyết định hình phạt và khi xét đặc xá, tha tù trước thời hạn có điều kiện | Điều 50, Điều 66 BLHS và pháp luật về đặc xá |
 
-> **[BẮT BUỘC]** Phải **giải thích trung thực, đúng quy định**, không được hứa hẹn về mức hình phạt cụ thể hoặc về việc thay đổi biện pháp ngăn chặn. Hứa hẹn những điều ngoài thẩm quyền là hành vi bị cấm và có thể bị xem là thủ đoạn trái pháp luật.
+> [BẮT BUỘC] Phải giải thích trung thực, đúng quy định, không được hứa hẹn về mức hình phạt cụ thể hoặc về việc thay đổi biện pháp ngăn chặn. Hứa hẹn những điều ngoài thẩm quyền là hành vi bị cấm và có thể bị xem là thủ đoạn trái pháp luật.
 
-Thủ tục khi bị can tự nguyện nộp: lập **biên bản về việc tự nguyện nộp tài sản**, ghi rõ loại tài sản, số lượng, giá trị, nguồn gốc theo lời khai, mục đích nộp (khắc phục thiệt hại hay bảo đảm thi hành án); chuyển tài sản vào tài khoản tạm giữ hoặc Kho bạc Nhà nước theo quy định; cấp giấy xác nhận cho bị can; thông báo cho Viện kiểm sát.
+Thủ tục khi bị can tự nguyện nộp: lập biên bản về việc tự nguyện nộp tài sản, ghi rõ loại tài sản, số lượng, giá trị, nguồn gốc theo lời khai, mục đích nộp (khắc phục thiệt hại hay bảo đảm thi hành án); chuyển tài sản vào tài khoản tạm giữ hoặc Kho bạc Nhà nước theo quy định; cấp giấy xác nhận cho bị can; thông báo cho Viện kiểm sát.
 
 ---
 
@@ -201,17 +201,17 @@ Thủ tục khi bị can tự nguyện nộp: lập **biên bản về việc t�
 
 ### 1. Nguyên tắc (Điều 491 BLTTHS)
 
-- Hợp tác quốc tế trong tố tụng hình sự được thực hiện trên nguyên tắc **tôn trọng độc lập, chủ quyền, toàn vẹn lãnh thổ quốc gia, không can thiệp vào công việc nội bộ của nhau, bình đẳng và cùng có lợi**, phù hợp với **Hiến pháp, pháp luật Việt Nam và điều ước quốc tế** mà Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên.
-- Trường hợp Việt Nam **chưa ký kết hoặc chưa là thành viên** của điều ước quốc tế có liên quan thì việc hợp tác quốc tế trong tố tụng hình sự được thực hiện theo **nguyên tắc có đi có lại** nhưng không trái pháp luật Việt Nam, phù hợp với pháp luật quốc tế và tập quán quốc tế.
+- Hợp tác quốc tế trong tố tụng hình sự được thực hiện trên nguyên tắc tôn trọng độc lập, chủ quyền, toàn vẹn lãnh thổ quốc gia, không can thiệp vào công việc nội bộ của nhau, bình đẳng và cùng có lợi, phù hợp với Hiến pháp, pháp luật Việt Nam và điều ước quốc tế mà Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên.
+- Trường hợp Việt Nam chưa ký kết hoặc chưa là thành viên của điều ước quốc tế có liên quan thì việc hợp tác quốc tế trong tố tụng hình sự được thực hiện theo nguyên tắc có đi có lại nhưng không trái pháp luật Việt Nam, phù hợp với pháp luật quốc tế và tập quán quốc tế.
 
 ### 2. Bốn hình thức hợp tác chủ yếu
 
 | Hình thức | Văn bản điều chỉnh | Nội dung |
 |---|---|---|
-| **Tương trợ tư pháp về hình sự** | **Luật Tương trợ tư pháp về hình sự số 103/2025/QH15** (hiệu lực 01/7/2026); Phần thứ tám BLTTHS | Thu thập, cung cấp chứng cứ; lấy lời khai; tống đạt giấy tờ; truy tìm, phong tỏa, kê biên, tịch thu tài sản do phạm tội mà có; triệu tập người làm chứng, người giám định |
-| **Dẫn độ** | **Luật Dẫn độ số 100/2025/QH15** (hiệu lực 01/7/2026); Phần thứ tám BLTTHS | Chuyển giao người bị truy cứu trách nhiệm hình sự hoặc người bị kết án để truy cứu trách nhiệm hình sự hoặc thi hành án |
-| **Chuyển giao người đang chấp hành án phạt tù** | **Luật Chuyển giao người đang chấp hành án phạt tù số 101/2025/QH15** (hiệu lực 01/7/2026) | Chuyển giao người đang chấp hành án phạt tù về nước mà người đó là công dân |
-| **Phối hợp điều tra, hợp tác nghiệp vụ** | BLTTHS; các hiệp định, thỏa thuận hợp tác; kênh Interpol, ASEANAPOL | Trao đổi thông tin; truy nã quốc tế; phối hợp điều tra; áp dụng biện pháp điều tra tố tụng đặc biệt theo quy định |
+| Tương trợ tư pháp về hình sự | Luật Tương trợ tư pháp về hình sự số 103/2025/QH15 (hiệu lực 01/7/2026); Phần thứ tám BLTTHS | Thu thập, cung cấp chứng cứ; lấy lời khai; tống đạt giấy tờ; truy tìm, phong tỏa, kê biên, tịch thu tài sản do phạm tội mà có; triệu tập người làm chứng, người giám định |
+| Dẫn độ | Luật Dẫn độ số 100/2025/QH15 (hiệu lực 01/7/2026); Phần thứ tám BLTTHS | Chuyển giao người bị truy cứu trách nhiệm hình sự hoặc người bị kết án để truy cứu trách nhiệm hình sự hoặc thi hành án |
+| Chuyển giao người đang chấp hành án phạt tù | Luật Chuyển giao người đang chấp hành án phạt tù số 101/2025/QH15 (hiệu lực 01/7/2026) | Chuyển giao người đang chấp hành án phạt tù về nước mà người đó là công dân |
+| Phối hợp điều tra, hợp tác nghiệp vụ | BLTTHS; các hiệp định, thỏa thuận hợp tác; kênh Interpol, ASEANAPOL | Trao đổi thông tin; truy nã quốc tế; phối hợp điều tra; áp dụng biện pháp điều tra tố tụng đặc biệt theo quy định |
 
 ### 3. Khi nào phải yêu cầu tương trợ tư pháp
 
@@ -219,23 +219,23 @@ Thủ tục khi bị can tự nguyện nộp: lập **biên bản về việc t�
 |---|---|---|
 | Thông tin công khai về doanh nghiệp nước ngoài | Tra cứu nguồn công khai | Không bắt buộc |
 | Trao đổi thông tin nghiệp vụ, định hướng | Kênh Interpol, hợp tác nghiệp vụ | Không bắt buộc |
-| **Lấy lời khai người ở nước ngoài để làm chứng cứ** | Không | **Bắt buộc** |
-| **Thu thập tài liệu từ cơ quan, tổ chức nước ngoài để làm chứng cứ** | Không | **Bắt buộc** |
-| **Phong tỏa, kê biên, tịch thu tài sản ở nước ngoài** | Không | **Bắt buộc** |
-| **Tống đạt giấy tờ tố tụng cho người ở nước ngoài** | Không | **Bắt buộc** |
-| **Bắt giữ, chuyển giao người đang ở nước ngoài** | Không | **Bắt buộc** (thủ tục dẫn độ) |
+| Lấy lời khai người ở nước ngoài để làm chứng cứ | Không | Bắt buộc |
+| Thu thập tài liệu từ cơ quan, tổ chức nước ngoài để làm chứng cứ | Không | Bắt buộc |
+| Phong tỏa, kê biên, tịch thu tài sản ở nước ngoài | Không | Bắt buộc |
+| Tống đạt giấy tờ tố tụng cho người ở nước ngoài | Không | Bắt buộc |
+| Bắt giữ, chuyển giao người đang ở nước ngoài | Không | Bắt buộc (thủ tục dẫn độ) |
 
-> **[BẮT BUỘC]** Chứng cứ thu thập từ nước ngoài **không qua thủ tục tương trợ tư pháp** thì không bảo đảm tính hợp pháp theo Điều 87 khoản 2 BLTTHS và sẽ bị loại trừ. Tài liệu lấy từ nguồn công khai trên mạng, tài liệu do đối tác nước ngoài gửi qua thư điện tử, tài liệu do bị hại tự thu thập ở nước ngoài đều cần được xử lý đúng thủ tục trước khi đưa vào hồ sơ.
+> [BẮT BUỘC] Chứng cứ thu thập từ nước ngoài không qua thủ tục tương trợ tư pháp thì không bảo đảm tính hợp pháp theo Điều 87 khoản 2 BLTTHS và sẽ bị loại trừ. Tài liệu lấy từ nguồn công khai trên mạng, tài liệu do đối tác nước ngoài gửi qua thư điện tử, tài liệu do bị hại tự thu thập ở nước ngoài đều cần được xử lý đúng thủ tục trước khi đưa vào hồ sơ.
 
 ### 4. Quy trình lập hồ sơ yêu cầu tương trợ tư pháp
 
 ```
 BƯỚC 1. XÁC ĐỊNH CƠ SỞ PHÁP LÝ
-  - Việt Nam và nước được yêu cầu có hiệp định tương trợ tư pháp
-    song phương không?
-  - Có cùng là thành viên của công ước đa phương nào không (Công ước
+  - Hiệp định tương trợ tư pháp song phương giữa Việt Nam và nước
+    được yêu cầu
+  - Công ước đa phương mà cả hai nước cùng là thành viên (Công ước
     của Liên hợp quốc về chống tham nhũng, Công ước của Liên hợp quốc
-    về chống tội phạm có tổ chức xuyên quốc gia)?
+    về chống tội phạm có tổ chức xuyên quốc gia)
   - Nếu không có: áp dụng nguyên tắc có đi có lại
 
 BƯỚC 2. XÁC ĐỊNH NỘI DUNG YÊU CẦU
@@ -273,7 +273,7 @@ BƯỚC 6. TIẾP NHẬN VÀ SỬ DỤNG KẾT QUẢ
     với chứng cứ khác của vụ án
 ```
 
-> **[BẮT BUỘC]** **Thời gian thực hiện tương trợ tư pháp rất dài.** Phải gửi yêu cầu **ngay khi xác định được nhu cầu**, không chờ. Nếu đã gửi yêu cầu mà chưa có kết quả khi hết thời hạn điều tra, đây là căn cứ tạm đình chỉ điều tra theo Điều 229 khoản 1 điểm c BLTTHS. Hồ sơ phải lưu đầy đủ bằng chứng về việc đã gửi và đã đôn đốc.
+> [BẮT BUỘC] Thời gian thực hiện tương trợ tư pháp về hình sự thường kéo dài nhiều tháng, do đó phải gửi yêu cầu ngay khi xác định được nhu cầu. Nếu đã gửi yêu cầu mà chưa có kết quả khi hết thời hạn điều tra, đây là căn cứ tạm đình chỉ điều tra theo Điều 229 khoản 1 điểm c BLTTHS. Hồ sơ phải lưu đầy đủ bằng chứng về việc đã gửi và đã đôn đốc.
 
 ### 5. Thu hồi tài sản ở nước ngoài
 
@@ -281,28 +281,28 @@ BƯỚC 6. TIẾP NHẬN VÀ SỬ DỤNG KẾT QUẢ
 
 | Điều kiện | Nội dung |
 |---|---|
-| **Xác định được tài sản** | Loại tài sản, vị trí, người đứng tên, tổ chức đang nắm giữ |
-| **Chứng minh được nguồn gốc** | Tài sản do phạm tội mà có, có chuỗi dòng tiền từ hành vi phạm tội đến tài sản |
-| **Có cơ sở pháp lý** | Hiệp định song phương, công ước đa phương, hoặc nguyên tắc có đi có lại |
-| **Có quyết định của cơ quan có thẩm quyền Việt Nam** | Lệnh kê biên, quyết định tịch thu, hoặc bản án có hiệu lực |
-| **Đáp ứng yêu cầu của nước được yêu cầu** | Mỗi nước có chuẩn chứng minh và thủ tục khác nhau; thường đòi hỏi mức chứng minh cao |
+| Xác định được tài sản | Loại tài sản, vị trí, người đứng tên, tổ chức đang nắm giữ |
+| Chứng minh được nguồn gốc | Tài sản do phạm tội mà có, có chuỗi dòng tiền từ hành vi phạm tội đến tài sản |
+| Có cơ sở pháp lý | Hiệp định song phương, công ước đa phương, hoặc nguyên tắc có đi có lại |
+| Có quyết định của cơ quan có thẩm quyền Việt Nam | Lệnh kê biên, quyết định tịch thu, hoặc bản án có hiệu lực |
+| Đáp ứng yêu cầu của nước được yêu cầu | Mỗi nước có chuẩn chứng minh và thủ tục khác nhau; thường đòi hỏi mức chứng minh cao |
 
-**Ý nghĩa của chế định xét xử vắng mặt:** Việc Luật số 99/2025/QH15 cho phép kết luận điều tra, truy tố, xét xử vắng mặt có ý nghĩa đặc biệt quan trọng đối với thu hồi tài sản ở nước ngoài, vì **bản án có hiệu lực pháp luật** thường là điều kiện bắt buộc để nước ngoài thực hiện việc tịch thu và chuyển trả tài sản. Xem **Phần 12 mục VIII**.
+Ý nghĩa của chế định xét xử vắng mặt: Việc Luật số 99/2025/QH15 cho phép kết luận điều tra, truy tố, xét xử vắng mặt có ý nghĩa đặc biệt quan trọng đối với thu hồi tài sản ở nước ngoài, vì bản án có hiệu lực pháp luật thường là điều kiện bắt buộc để nước ngoài thực hiện việc tịch thu và chuyển trả tài sản. Xem Phần 12 mục VIII.
 
 ### 6. Dẫn độ và truy nã quốc tế
 
 | Nội dung | Yêu cầu |
 |---|---|
-| **Điều kiện dẫn độ** | Theo Luật Dẫn độ số 100/2025/QH15 và điều ước quốc tế; thường yêu cầu hành vi là tội phạm theo pháp luật của cả hai nước (nguyên tắc tội phạm kép) và mức hình phạt đạt ngưỡng nhất định |
-| **Trường hợp từ chối dẫn độ** | Người bị yêu cầu dẫn độ là công dân của nước được yêu cầu; hành vi không phải tội phạm theo pháp luật nước được yêu cầu; đã hết thời hiệu; có căn cứ cho rằng người đó bị truy cứu vì lý do phân biệt đối xử; và các trường hợp khác theo luật và điều ước quốc tế |
-| **Truy nã quốc tế** | Thực hiện qua kênh Interpol; phải có quyết định truy nã của Cơ quan điều tra Việt Nam và hồ sơ đáp ứng yêu cầu của Interpol |
-| **Hồ sơ truy nã quốc tế** | Ảnh chân dung rõ nét; đặc điểm nhận dạng; thông tin hộ chiếu, số định danh; tội danh và điều luật; quyết định truy nã; thông tin về khả năng nơi ở ở nước ngoài |
+| Điều kiện dẫn độ | Theo Luật Dẫn độ số 100/2025/QH15 và điều ước quốc tế; thường yêu cầu hành vi là tội phạm theo pháp luật của cả hai nước (nguyên tắc tội phạm kép) và mức hình phạt đạt ngưỡng nhất định |
+| Trường hợp từ chối dẫn độ | Người bị yêu cầu dẫn độ là công dân của nước được yêu cầu; hành vi không phải tội phạm theo pháp luật nước được yêu cầu; đã hết thời hiệu; có căn cứ cho rằng người đó bị truy cứu vì lý do phân biệt đối xử; và các trường hợp khác theo luật và điều ước quốc tế |
+| Truy nã quốc tế | Thực hiện qua kênh Interpol; phải có quyết định truy nã của Cơ quan điều tra Việt Nam và hồ sơ đáp ứng yêu cầu của Interpol |
+| Hồ sơ truy nã quốc tế | Ảnh chân dung rõ nét; đặc điểm nhận dạng; thông tin hộ chiếu, số định danh; tội danh và điều luật; quyết định truy nã; thông tin về khả năng nơi ở ở nước ngoài |
 
-> **[CẦN ĐỐI CHIẾU]** Điều kiện, trình tự, thủ tục dẫn độ phải tra tại toàn văn Luật Dẫn độ số 100/2025/QH15 và điều ước quốc tế áp dụng với từng nước. Hồ sơ dẫn độ do cơ quan có thẩm quyền lập theo quy định, Cơ quan điều tra có trách nhiệm cung cấp đầy đủ tài liệu.
+> [CẦN ĐỐI CHIẾU] Điều kiện, trình tự, thủ tục dẫn độ phải tra tại toàn văn Luật Dẫn độ số 100/2025/QH15 và điều ước quốc tế áp dụng với từng nước. Hồ sơ dẫn độ do cơ quan có thẩm quyền lập theo quy định, Cơ quan điều tra có trách nhiệm cung cấp đầy đủ tài liệu.
 
 ### 7. Kênh hợp tác nghiệp vụ
 
-Ngoài tương trợ tư pháp chính thức, có thể sử dụng kênh hợp tác nghiệp vụ để **định hướng điều tra** (không trực tiếp tạo ra chứng cứ):
+Ngoài tương trợ tư pháp chính thức, có thể sử dụng kênh hợp tác nghiệp vụ để định hướng điều tra (không trực tiếp tạo ra chứng cứ):
 
 - Kênh Interpol: trao đổi thông tin tội phạm, truy nã quốc tế, thông báo quốc tế.
 - Kênh ASEANAPOL và hợp tác khu vực.
@@ -310,7 +310,7 @@ Ngoài tương trợ tư pháp chính thức, có thể sử dụng kênh hợp 
 - Sĩ quan liên lạc, tùy viên Công an tại cơ quan đại diện Việt Nam ở nước ngoài.
 - Các thỏa thuận hợp tác song phương giữa Bộ Công an Việt Nam và cơ quan thực thi pháp luật nước ngoài.
 
-> **[BẮT BUỘC]** Thông tin thu được qua kênh hợp tác nghiệp vụ **chỉ dùng để định hướng điều tra**. Để trở thành chứng cứ, phải thu thập lại qua thủ tục tương trợ tư pháp hoặc qua hoạt động điều tra hợp pháp trong nước.
+> [BẮT BUỘC] Thông tin thu được qua kênh hợp tác nghiệp vụ chỉ dùng để định hướng điều tra. Để trở thành chứng cứ, phải thu thập lại qua thủ tục tương trợ tư pháp hoặc qua hoạt động điều tra hợp pháp trong nước.
 
 ---
 

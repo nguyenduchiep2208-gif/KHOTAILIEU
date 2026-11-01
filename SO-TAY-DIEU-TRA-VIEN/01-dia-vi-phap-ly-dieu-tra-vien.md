@@ -24,13 +24,13 @@ Theo Điều 34 BLTTHS, người tiến hành tố tụng gồm hai nhóm:
 - Người tiến hành tố tụng của Cơ quan điều tra: Thủ trưởng, Phó Thủ trưởng Cơ quan điều tra, Điều tra viên, Cán bộ điều tra.
 - Người tiến hành tố tụng của Viện kiểm sát, Tòa án.
 
-Điều tra viên không phải là người ra quyết định tố tụng chủ yếu. Phần lớn quyết định tố tụng quan trọng thuộc thẩm quyền của Thủ trưởng, Phó Thủ trưởng Cơ quan điều tra (Điều 36 BLTTHS). Điều tra viên là người **trực tiếp thực hiện** các hoạt động điều tra và **chịu trách nhiệm cá nhân** về hành vi, quyết định của mình.
+Thẩm quyền ban hành phần lớn quyết định tố tụng thuộc về Thủ trưởng, Phó Thủ trưởng Cơ quan điều tra theo Điều 36 BLTTHS; Điều tra viên là người trực tiếp tiến hành các hoạt động điều tra và chịu trách nhiệm cá nhân về hành vi, quyết định của mình trong phạm vi được phân công.
 
 ### 2. Ranh giới thẩm quyền giữa Thủ trưởng Cơ quan điều tra và Điều tra viên
 
-Đây là điểm mà Điều tra viên mới hay nhầm lẫn và dẫn đến ban hành văn bản vượt thẩm quyền.
+Việc xác định không chính xác ranh giới thẩm quyền giữa hai chủ thể này là nguyên nhân phát sinh tình trạng ban hành văn bản vượt thẩm quyền trong thực tiễn.
 
-**Thuộc thẩm quyền Thủ trưởng, Phó Thủ trưởng Cơ quan điều tra (Điều 36 BLTTHS):**
+Thuộc thẩm quyền Thủ trưởng, Phó Thủ trưởng Cơ quan điều tra (Điều 36 BLTTHS):
 
 - Quyết định khởi tố, không khởi tố, thay đổi, bổ sung quyết định khởi tố vụ án hình sự, khởi tố bị can.
 - Quyết định áp dụng, thay đổi, hủy bỏ biện pháp ngăn chặn, biện pháp cưỡng chế.
@@ -40,7 +40,7 @@ Theo Điều 34 BLTTHS, người tiến hành tố tụng gồm hai nhóm:
 - Quyết định nhập hoặc tách vụ án; ủy thác điều tra.
 - Phân công, thay đổi Điều tra viên, Cán bộ điều tra; kiểm tra các hoạt động điều tra.
 
-**Thuộc thẩm quyền Điều tra viên (Điều 37 khoản 1 BLTTHS):**
+Thuộc thẩm quyền Điều tra viên (Điều 37 khoản 1 BLTTHS):
 
 - Trực tiếp kiểm tra, xác minh và lập hồ sơ giải quyết nguồn tin về tội phạm.
 - Lập hồ sơ vụ án hình sự.
@@ -51,25 +51,25 @@ Theo Điều 34 BLTTHS, người tiến hành tố tụng gồm hai nhóm:
 - Tiến hành khám nghiệm hiện trường, khai quật tử thi, khám nghiệm tử thi, xem xét dấu vết trên thân thể, đối chất, nhận dạng, thực nghiệm điều tra.
 - Thực hiện nhiệm vụ, quyền hạn tố tụng khác thuộc thẩm quyền của Cơ quan điều tra theo sự phân công của Thủ trưởng Cơ quan điều tra.
 
-> **[CẢNH BÁO]** Điều tra viên **ra quyết định** áp giải, dẫn giải (tự mình ký), nhưng chỉ **thi hành** lệnh bắt, khám xét, kê biên, phong tỏa do Thủ trưởng, Phó Thủ trưởng ký. Nhầm lẫn hai nhóm này dẫn đến quyết định vô hiệu và phải hủy bỏ kết quả thu được.
+> [CẢNH BÁO] Điều tra viên ra quyết định áp giải, dẫn giải (tự mình ký), nhưng chỉ thi hành lệnh bắt, khám xét, kê biên, phong tỏa do Thủ trưởng, Phó Thủ trưởng ký. Nhầm lẫn hai nhóm này dẫn đến quyết định vô hiệu và phải hủy bỏ kết quả thu được.
 
 ### 3. Cơ chế ủy quyền cho Điều tra viên [MỚI 2025]
 
 Luật số 99/2025/QH15 đã sửa đổi khoản 4 Điều 36 BLTTHS theo hướng:
 
-- Nguyên tắc: Thủ trưởng, Phó Thủ trưởng Cơ quan điều tra **không được ủy quyền** cho Điều tra viên thực hiện nhiệm vụ, quyền hạn của mình.
-- Ngoại lệ duy nhất: trường hợp quy định tại khoản 1a Điều 37 BLTTHS.
+- Nguyên tắc: Thủ trưởng, Phó Thủ trưởng Cơ quan điều tra không được ủy quyền cho Điều tra viên thực hiện nhiệm vụ, quyền hạn của mình.
+- Ngoại lệ: trường hợp quy định tại khoản 1a Điều 37 BLTTHS.
 
 Luật số 99/2025/QH15 bổ sung khoản 1a vào Điều 37 BLTTHS với nội dung cơ bản:
 
-- Chủ thể: Điều tra viên trung cấp, Điều tra viên cao cấp **là Trưởng Công an cấp xã hoặc Phó Trưởng Công an cấp xã**.
+- Chủ thể: Điều tra viên trung cấp, Điều tra viên cao cấp là Trưởng Công an cấp xã hoặc Phó Trưởng Công an cấp xã.
 - Điều kiện: được Thủ trưởng Cơ quan điều tra cấp tỉnh phân công hoặc ủy quyền.
 - Phạm vi: trực tiếp tổ chức, chỉ đạo việc thụ lý, giải quyết nguồn tin về tội phạm; khởi tố, điều tra vụ án hình sự về tội phạm ít nghiêm trọng, tội phạm nghiêm trọng xảy ra trên địa bàn cấp xã.
 - Giới hạn: không bao gồm thẩm quyền quyết định áp dụng, thay đổi, hủy bỏ biện pháp điều tra tố tụng đặc biệt.
 
 Luật số 99/2025/QH15 cũng sửa đổi khoản 2 Điều 110 BLTTHS để bổ sung Điều tra viên thuộc trường hợp khoản 1a Điều 37 vào nhóm người có thẩm quyền ra lệnh giữ người trong trường hợp khẩn cấp.
 
-> **[CẦN ĐỐI CHIẾU]** Nội dung chi tiết khoản 1a Điều 37, đặc biệt danh mục ngoại lệ về thẩm quyền, phải được kiểm tra tại toàn văn Luật số 99/2025/QH15 và Điều 6 Thông tư liên tịch số 04/2025/TTLT-BCA-VKSNDTC-TANDTC ngày 27/6/2025 trước khi vận dụng.
+> [CẦN ĐỐI CHIẾU] Nội dung chi tiết khoản 1a Điều 37, đặc biệt danh mục ngoại lệ về thẩm quyền, phải được kiểm tra tại toàn văn Luật số 99/2025/QH15 và Điều 6 Thông tư liên tịch số 04/2025/TTLT-BCA-VKSNDTC-TANDTC ngày 27/6/2025 trước khi vận dụng.
 
 ### 4. Cán bộ điều tra
 
@@ -81,7 +81,7 @@ Theo Điều 38 BLTTHS, Cán bộ điều tra thuộc Cơ quan điều tra thự
 
 Cán bộ điều tra chịu trách nhiệm trước pháp luật và trước Thủ trưởng, Phó Thủ trưởng Cơ quan điều tra, Điều tra viên về hành vi của mình.
 
-> **[CẢNH BÁO]** Cán bộ điều tra **không được tự mình** hỏi cung bị can, lấy lời khai. Cán bộ điều tra chỉ ghi biên bản khi Điều tra viên tiến hành. Biên bản hỏi cung do Cán bộ điều tra tự thực hiện không có giá trị chứng minh và là vi phạm tố tụng nghiêm trọng.
+> [CẢNH BÁO] Cán bộ điều tra không được tự mình hỏi cung bị can, lấy lời khai. Cán bộ điều tra chỉ ghi biên bản khi Điều tra viên tiến hành. Biên bản hỏi cung do Cán bộ điều tra tự thực hiện không có giá trị chứng minh và là vi phạm tố tụng nghiêm trọng.
 
 ---
 
@@ -116,7 +116,7 @@ Luật cũng quy định trường hợp đặc biệt: do nhu cầu cán bộ, 
 
 Việc phân công Điều tra viên phải tương thích với ngạch. Phân công Điều tra viên sơ cấp thụ lý vụ án đặc biệt nghiêm trọng là vi phạm quy định về tổ chức, có thể bị Viện kiểm sát kiến nghị khắc phục. Trong thực tiễn, với vụ án phức tạp thường thành lập tổ điều tra do Điều tra viên trung cấp hoặc cao cấp làm tổ trưởng, Điều tra viên sơ cấp tham gia thực hiện từng phần việc cụ thể.
 
-[MỚI 2025] Kể từ khi bổ sung khoản 1a Điều 37 BLTTHS, ngạch Điều tra viên còn là điều kiện bắt buộc để Trưởng, Phó Trưởng Công an cấp xã được phân công giải quyết nguồn tin và điều tra vụ án: phải là Điều tra viên **trung cấp** hoặc **cao cấp**, Điều tra viên sơ cấp không thuộc diện này.
+[MỚI 2025] Kể từ khi bổ sung khoản 1a Điều 37 BLTTHS, ngạch Điều tra viên còn là điều kiện bắt buộc để Trưởng, Phó Trưởng Công an cấp xã được phân công giải quyết nguồn tin và điều tra vụ án: phải là Điều tra viên trung cấp hoặc cao cấp, Điều tra viên sơ cấp không thuộc diện này.
 
 ---
 
@@ -130,7 +130,7 @@ Theo Điều 54 Luật Tổ chức cơ quan điều tra hình sự năm 2015, Đ
 4. Đưa hồ sơ, tài liệu của vụ án, vụ việc ra khỏi cơ quan nếu không vì nhiệm vụ được giao hoặc không được sự đồng ý của người có thẩm quyền.
 5. Tiếp bị can, bị cáo, đương sự hoặc người tham gia tố tụng khác trong vụ án, vụ việc mà mình có thẩm quyền giải quyết ngoài nơi quy định.
 
-> **[CẢNH BÁO]** Khoản 5 là quy định bị vi phạm nhiều nhất trong thực tiễn, thường dưới dạng gặp gỡ ngoài trụ sở để "trao đổi", "giải thích". Hành vi này dù không nhằm mục đích vụ lợi vẫn là vi phạm kỷ luật, và là tình tiết bất lợi nghiêm trọng khi có đơn tố cáo.
+> [CẢNH BÁO] Khoản 5 thường bị vi phạm dưới hình thức gặp gỡ người tham gia tố tụng ngoài trụ sở với lý do trao đổi, giải thích nội dung vụ án; hành vi này cấu thành vi phạm kỷ luật ngay cả khi không nhằm mục đích vụ lợi, đồng thời là tình tiết bất lợi khi có đơn tố cáo.
 
 ---
 
@@ -140,13 +140,13 @@ Theo Điều 54 Luật Tổ chức cơ quan điều tra hình sự năm 2015, Đ
 
 Điều tra viên phải từ chối tiến hành tố tụng hoặc bị thay đổi khi thuộc một trong các trường hợp:
 
-**Nhóm căn cứ chung (Điều 49):**
+Nhóm căn cứ chung (Điều 49):
 
 - Đồng thời là bị hại, đương sự; là người đại diện, người thân thích của bị hại, đương sự hoặc của bị can, bị cáo.
 - Đã tham gia với tư cách người bào chữa, người làm chứng, người giám định, người định giá tài sản, người phiên dịch, người dịch thuật trong vụ án đó.
 - Có căn cứ rõ ràng khác để cho rằng họ có thể không vô tư trong khi làm nhiệm vụ.
 
-**Nhóm căn cứ riêng đối với Điều tra viên (Điều 51):**
+Nhóm căn cứ riêng đối với Điều tra viên (Điều 51):
 
 - Đã tiến hành tố tụng trong vụ án đó với tư cách là Kiểm sát viên, Kiểm tra viên, Thẩm phán, Hội thẩm, Thẩm tra viên hoặc Thư ký Tòa án.
 
@@ -171,7 +171,7 @@ Theo Điều 4 khoản 1 BLTTHS, người thân thích của người tham gia t
 4. Thông báo bằng văn bản cho người yêu cầu và Viện kiểm sát cùng cấp.
 5. Nếu chấp nhận: ra quyết định phân công Điều tra viên khác, bàn giao hồ sơ có biên bản.
 
-> **[CẢNH BÁO]** Điều tra viên tiếp tục tiến hành tố tụng khi đã có căn cứ phải từ chối là vi phạm nghiêm trọng thủ tục tố tụng theo Điều 4 khoản 1 BLTTHS, là căn cứ để Viện kiểm sát trả hồ sơ điều tra bổ sung hoặc Tòa án hủy bản án.
+> [CẢNH BÁO] Điều tra viên tiếp tục tiến hành tố tụng khi đã có căn cứ phải từ chối là vi phạm nghiêm trọng thủ tục tố tụng theo Điều 4 khoản 1 BLTTHS, là căn cứ để Viện kiểm sát trả hồ sơ điều tra bổ sung hoặc Tòa án hủy bản án.
 
 ---
 
@@ -181,7 +181,7 @@ Theo Điều 4 khoản 1 BLTTHS, người thân thích của người tham gia t
 
 Khoản 2 Điều 37 BLTTHS quy định: Điều tra viên phải chịu trách nhiệm trước pháp luật và trước Thủ trưởng, Phó Thủ trưởng Cơ quan điều tra về hành vi, quyết định của mình.
 
-Đây là trách nhiệm **cá nhân** và **trực tiếp**. Việc được phân công, được chỉ đạo không loại trừ trách nhiệm cá nhân của Điều tra viên khi thực hiện hành vi trái pháp luật.
+Đây là trách nhiệm cá nhân và trực tiếp; việc được phân công hoặc được chỉ đạo không loại trừ trách nhiệm của Điều tra viên khi thực hiện hành vi trái pháp luật.
 
 ### 2. Trách nhiệm hình sự
 
@@ -198,7 +198,7 @@ Các tội danh trong Bộ luật Hình sự mà Điều tra viên có nguy cơ 
 | Điều 382 | Tội cung cấp tài liệu sai sự thật hoặc khai báo gian dối | Trong trường hợp tham gia tố tụng với tư cách khác |
 | Điều 353, 354, 355, 356, 358 | Các tội phạm về chức vụ | Tham ô, nhận hối lộ, lạm dụng chức vụ quyền hạn chiếm đoạt tài sản, lợi dụng chức vụ quyền hạn trong khi thi hành công vụ, lợi dụng chức vụ quyền hạn gây ảnh hưởng đối với người khác để trục lợi |
 
-> **[MỚI 2025]** Luật số 86/2025/QH15 đã bỏ hình phạt tử hình đối với tội tham ô tài sản (Điều 353) và tội nhận hối lộ (Điều 354), đồng thời quy định cơ chế xét giảm án khi người phạm tội nộp lại ít nhất ba phần tư tài sản tham ô, nhận hối lộ. Điều này không làm giảm tính nghiêm trọng của hành vi, mức hình phạt cao nhất vẫn là tù chung thân.
+> [MỚI 2025] Luật số 86/2025/QH15 đã bỏ hình phạt tử hình đối với tội tham ô tài sản (Điều 353) và tội nhận hối lộ (Điều 354), đồng thời quy định cơ chế xét giảm án khi người phạm tội nộp lại ít nhất ba phần tư tài sản tham ô, nhận hối lộ. Mức hình phạt cao nhất đối với hai tội danh này hiện là tù chung thân.
 
 ### 3. Trách nhiệm bồi thường của Nhà nước
 
@@ -209,7 +209,7 @@ Theo Luật Trách nhiệm bồi thường của Nhà nước năm 2017, Nhà n�
 - Người bị khởi tố, tạm giam, truy tố, xét xử mà có bản án, quyết định xác định không thực hiện hành vi phạm tội.
 - Người bị tịch thu, kê biên, phong tỏa tài sản trái pháp luật.
 
-Sau khi Nhà nước bồi thường, **người thi hành công vụ có lỗi phải hoàn trả** cho ngân sách nhà nước. Mức hoàn trả được xác định theo mức độ lỗi:
+Sau khi Nhà nước bồi thường, người thi hành công vụ có lỗi phải hoàn trả cho ngân sách nhà nước. Mức hoàn trả được xác định theo mức độ lỗi:
 
 - Lỗi cố ý: mức hoàn trả cao, có thể đến toàn bộ số tiền Nhà nước đã bồi thường trong phạm vi luật định.
 - Lỗi vô ý: mức hoàn trả thấp hơn, tính theo số tháng lương.
@@ -220,24 +220,24 @@ Ngoài trách nhiệm hình sự và bồi thường, Điều tra viên còn ch�
 
 ### 5. Miễn nhiệm, cách chức Điều tra viên
 
-- **Đương nhiên mất chức danh**: khi bị kết tội bằng bản án của Tòa án đã có hiệu lực pháp luật hoặc bị kỷ luật bằng hình thức tước danh hiệu Công an nhân dân, tước quân hàm sĩ quan Quân đội nhân dân, buộc thôi việc.
-- **Có thể bị cách chức**: khi vi phạm trong công tác điều tra; vi phạm quy định về những việc Điều tra viên không được làm; vi phạm phẩm chất đạo đức; có hành vi vi phạm pháp luật khác.
-- **Miễn nhiệm**: khi không còn đủ tiêu chuẩn, vì lý do sức khỏe, hoàn cảnh gia đình hoặc vì lý do khác mà không thể bảo đảm hoàn thành nhiệm vụ.
+- Đương nhiên mất chức danh: khi bị kết tội bằng bản án của Tòa án đã có hiệu lực pháp luật hoặc bị kỷ luật bằng hình thức tước danh hiệu Công an nhân dân, tước quân hàm sĩ quan Quân đội nhân dân, buộc thôi việc.
+- Có thể bị cách chức: khi vi phạm trong công tác điều tra; vi phạm quy định về những việc Điều tra viên không được làm; vi phạm phẩm chất đạo đức; có hành vi vi phạm pháp luật khác.
+- Miễn nhiệm: khi không còn đủ tiêu chuẩn, vì lý do sức khỏe, hoàn cảnh gia đình hoặc vì lý do khác mà không thể bảo đảm hoàn thành nhiệm vụ.
 
 ---
 
 ## VII. MƯỜI NGUYÊN TẮC HÀNH NGHỀ CỐT LÕI
 
-1. **Chỉ làm những gì luật cho phép.** Trong tố tụng hình sự, cơ quan nhà nước chỉ được làm những gì pháp luật quy định, khác với công dân được làm những gì pháp luật không cấm.
-2. **Mọi hoạt động phải có căn cứ và được ghi nhận bằng văn bản.** Không có biên bản thì coi như hoạt động không tồn tại về mặt pháp lý.
-3. **Thu thập chứng cứ theo cả hai chiều.** Chứng cứ buộc tội và chứng cứ gỡ tội đều phải được thu thập đầy đủ (Điều 15 BLTTHS).
-4. **Không suy đoán bất lợi cho người bị buộc tội.** Mọi nghi ngờ chưa được làm sáng tỏ phải được giải thích theo hướng có lợi cho họ.
-5. **Tuyệt đối không dùng nhục hình, bức cung.** Lời khai thu được bằng các thủ đoạn này không có giá trị pháp lý và người thực hiện phải chịu trách nhiệm hình sự.
-6. **Tôn trọng quyền bào chữa.** Bảo đảm người bị buộc tội được biết quyền, được mời hoặc chỉ định người bào chữa, được gặp người bào chữa theo quy định.
-7. **Kiểm soát thời hạn hằng ngày.** Thời hạn là ràng buộc cứng, không có cơ chế khắc phục khi đã quá hạn.
-8. **Bảo mật thông tin vụ án.** Không tiết lộ nội dung điều tra cho người không có trách nhiệm; không đưa hồ sơ ra khỏi cơ quan trái quy định.
-9. **Giữ khoảng cách với đương sự.** Không tiếp xúc ngoài trụ sở, không nhận bất kỳ lợi ích nào dưới bất kỳ hình thức nào.
-10. **Báo cáo trung thực.** Báo cáo đúng tiến độ, đúng khó khăn, đúng kết quả; không che giấu sai sót, vì sai sót được phát hiện sớm luôn khắc phục được dễ hơn.
+1. Chỉ tiến hành những hoạt động pháp luật cho phép, vì trong tố tụng hình sự cơ quan nhà nước chỉ được làm những gì pháp luật quy định, trong khi công dân được làm những gì pháp luật không cấm.
+2. Tiến hành mọi hoạt động trên cơ sở có căn cứ và ghi nhận bằng văn bản, vì hoạt động không được lập biên bản thì không có giá trị chứng minh về mặt pháp lý.
+3. Thu thập đầy đủ cả chứng cứ buộc tội và chứng cứ gỡ tội theo Điều 15 BLTTHS.
+4. Không suy đoán bất lợi cho người bị buộc tội; mọi nghi ngờ chưa được làm sáng tỏ phải được giải thích theo hướng có lợi cho họ.
+5. Không sử dụng nhục hình, bức cung dưới bất kỳ hình thức nào; lời khai thu được bằng các thủ đoạn này không có giá trị pháp lý và người thực hiện phải chịu trách nhiệm hình sự.
+6. Bảo đảm quyền bào chữa, trong đó người bị buộc tội được giải thích quyền, được mời hoặc được chỉ định người bào chữa và được gặp người bào chữa theo quy định.
+7. Theo dõi thời hạn tố tụng hằng ngày, vì pháp luật không quy định cơ chế khắc phục đối với trường hợp đã để quá thời hạn.
+8. Bảo mật thông tin vụ án, không tiết lộ nội dung điều tra cho người không có trách nhiệm và không đưa hồ sơ ra khỏi cơ quan trái quy định.
+9. Giữ đúng quan hệ công tác với người tham gia tố tụng, không tiếp xúc ngoài trụ sở và không nhận lợi ích dưới bất kỳ hình thức nào.
+10. Báo cáo trung thực về tiến độ, khó khăn và kết quả điều tra, không che giấu sai sót để bảo đảm điều kiện khắc phục kịp thời.
 
 ---
 

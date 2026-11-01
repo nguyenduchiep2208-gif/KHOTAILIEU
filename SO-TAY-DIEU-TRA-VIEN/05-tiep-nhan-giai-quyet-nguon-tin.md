@@ -25,37 +25,37 @@ Theo Điều 4 khoản 1 BLTTHS, nguồn tin về tội phạm gồm:
 - Tin báo về tội phạm.
 - Kiến nghị khởi tố của cơ quan, tổ chức, cá nhân.
 - Lời khai của người phạm tội tự thú.
-- Thông tin về tội phạm do cơ quan có thẩm quyền tiến hành tố tụng **trực tiếp phát hiện**.
+- Thông tin về tội phạm do cơ quan có thẩm quyền tiến hành tố tụng trực tiếp phát hiện.
 
 ### 2. Phân biệt bốn loại nguồn tin (Điều 144 BLTTHS)
 
 | Loại | Định nghĩa | Chủ thể | Đặc điểm nhận biết |
 |---|---|---|---|
-| Tố giác về tội phạm | Việc cá nhân phát hiện và tố cáo hành vi có dấu hiệu tội phạm với cơ quan có thẩm quyền | **Cá nhân** | Người tố giác chỉ ra người thực hiện hành vi; có yếu tố quy kết |
+| Tố giác về tội phạm | Việc cá nhân phát hiện và tố cáo hành vi có dấu hiệu tội phạm với cơ quan có thẩm quyền | Cá nhân | Người tố giác chỉ ra người thực hiện hành vi; có yếu tố quy kết |
 | Tin báo về tội phạm | Thông tin về vụ việc có dấu hiệu tội phạm do cơ quan, tổ chức, cá nhân thông báo với cơ quan có thẩm quyền; hoặc thông tin về tội phạm trên phương tiện thông tin đại chúng | Cơ quan, tổ chức, cá nhân, báo chí | Thông báo về vụ việc, không nhất thiết chỉ ra người thực hiện |
-| Kiến nghị khởi tố | Việc cơ quan nhà nước có thẩm quyền kiến nghị bằng văn bản và gửi kèm theo chứng cứ, tài liệu liên quan cho Cơ quan điều tra, Viện kiểm sát có thẩm quyền xem xét, xử lý vụ việc có dấu hiệu tội phạm | **Cơ quan nhà nước có thẩm quyền** | Bằng văn bản, có kèm chứng cứ, tài liệu |
+| Kiến nghị khởi tố | Việc cơ quan nhà nước có thẩm quyền kiến nghị bằng văn bản và gửi kèm theo chứng cứ, tài liệu liên quan cho Cơ quan điều tra, Viện kiểm sát có thẩm quyền xem xét, xử lý vụ việc có dấu hiệu tội phạm | Cơ quan nhà nước có thẩm quyền | Bằng văn bản, có kèm chứng cứ, tài liệu |
 | Người phạm tội tự thú | Người thực hiện hành vi phạm tội tự mình khai báo với cơ quan có thẩm quyền | Chính người phạm tội | Phải lập biên bản tự thú riêng |
 
 ### 3. Ý nghĩa thực tiễn của việc phân loại đúng
 
 Phân loại đúng quyết định:
 
-- **Mẫu biên bản** phải sử dụng.
-- **Nghĩa vụ thông báo kết quả** cho người tố giác, cơ quan kiến nghị.
-- **Cơ chế bảo vệ** đối với người tố giác (Chương XXXIV BLTTHS).
-- **Việc xem xét trách nhiệm** đối với trường hợp tố giác sai sự thật (Điều 156 BLHS, tội vu khống).
+- Mẫu biên bản phải sử dụng.
+- Nghĩa vụ thông báo kết quả cho người tố giác, cơ quan kiến nghị.
+- Cơ chế bảo vệ đối với người tố giác (Chương XXXIV BLTTHS).
+- Việc xem xét trách nhiệm đối với trường hợp tố giác sai sự thật (Điều 156 BLHS, tội vu khống).
 
-> **[CẢNH BÁO]** Sai sót phổ biến là ghi nhận đơn tố giác của cá nhân vào sổ tiếp nhận "tin báo", dẫn đến không thực hiện nghĩa vụ thông báo kết quả cho người tố giác và không áp dụng biện pháp bảo vệ khi cần.
+> [CẢNH BÁO] Sai sót phổ biến là ghi nhận đơn tố giác của cá nhân vào sổ tiếp nhận "tin báo", dẫn đến không thực hiện nghĩa vụ thông báo kết quả cho người tố giác và không áp dụng biện pháp bảo vệ khi cần.
 
 ---
 
 ## III. TRÁCH NHIỆM TIẾP NHẬN VÀ THẨM QUYỀN GIẢI QUYẾT (ĐIỀU 145 BLTTHS)
 
-### 1. Nguyên tắc tuyệt đối
+### 1. Nguyên tắc bắt buộc
 
-> **[BẮT BUỘC]** Mọi tố giác, tin báo về tội phạm, kiến nghị khởi tố **phải được tiếp nhận đầy đủ, giải quyết kịp thời**. Cơ quan, tổ chức có trách nhiệm tiếp nhận **không được từ chối tiếp nhận** tố giác, tin báo về tội phạm, kiến nghị khởi tố.
+> [BẮT BUỘC] Mọi tố giác, tin báo về tội phạm, kiến nghị khởi tố phải được tiếp nhận đầy đủ, giải quyết kịp thời. Cơ quan, tổ chức có trách nhiệm tiếp nhận không được từ chối tiếp nhận tố giác, tin báo về tội phạm, kiến nghị khởi tố.
 
-Lý do "không thuộc thẩm quyền", "chưa đủ căn cứ", "đề nghị gửi cơ quan khác" đều **không phải** là lý do để từ chối tiếp nhận. Phải tiếp nhận, lập biên bản, sau đó chuyển cho cơ quan có thẩm quyền.
+Lý do "không thuộc thẩm quyền", "chưa đủ căn cứ", "đề nghị gửi cơ quan khác" đều không phải là lý do để từ chối tiếp nhận. Phải tiếp nhận, lập biên bản, sau đó chuyển cho cơ quan có thẩm quyền.
 
 ### 2. Thẩm quyền tiếp nhận
 
@@ -78,13 +78,13 @@ Theo Điều 146 BLTTHS và các văn bản hướng dẫn sau khi không tổ c
 
 - Tiếp nhận tố giác, tin báo về tội phạm.
 - Lập biên bản tiếp nhận.
-- **Lấy lời khai ban đầu**.
+- Lấy lời khai ban đầu.
 - Tiến hành kiểm tra, xác minh sơ bộ.
 - Chuyển ngay tố giác, tin báo về tội phạm kèm theo tài liệu, đồ vật có liên quan cho Cơ quan điều tra có thẩm quyền.
 
 Trường hợp Trưởng, Phó Trưởng Công an cấp xã là Điều tra viên trung cấp hoặc cao cấp được Thủ trưởng Cơ quan điều tra cấp tỉnh phân công, thì được trực tiếp tổ chức, chỉ đạo việc thụ lý, giải quyết nguồn tin về tội phạm thuộc phạm vi quy định tại khoản 1a Điều 37 BLTTHS.
 
-> **[CẦN ĐỐI CHIẾU]** Nội dung chi tiết về trách nhiệm và thời hạn phân loại của Công an cấp xã phải tra tại Điều 146 BLTTHS hiện hành, Thông tư liên tịch số 02/2025/TTLT và Thông tư liên tịch số 04/2025/TTLT.
+> [CẦN ĐỐI CHIẾU] Nội dung chi tiết về trách nhiệm và thời hạn phân loại của Công an cấp xã phải tra tại Điều 146 BLTTHS hiện hành, Thông tư liên tịch số 02/2025/TTLT và Thông tư liên tịch số 04/2025/TTLT.
 
 ---
 
@@ -92,19 +92,19 @@ Trường hợp Trưởng, Phó Trưởng Công an cấp xã là Điều tra vi�
 
 ### 1. Trường hợp tố giác, báo tin trực tiếp
 
-**Các bước bắt buộc:**
+Các bước bắt buộc:
 
-1. **Lập biên bản tiếp nhận** theo mẫu. Nội dung biên bản phải có:
+1. Lập biên bản tiếp nhận theo mẫu. Nội dung biên bản phải có:
    - Thời gian, địa điểm tiếp nhận; họ tên, chức vụ người tiếp nhận.
    - Họ tên, năm sinh, nơi cư trú, số giấy tờ tùy thân, số điện thoại của người tố giác, báo tin.
    - Nội dung tố giác, tin báo: thời gian, địa điểm xảy ra; diễn biến hành vi; người thực hiện; thiệt hại; người biết việc.
    - Tài liệu, đồ vật kèm theo (nếu có), mô tả cụ thể số lượng, đặc điểm.
    - Lời cam đoan của người tố giác về tính trung thực của nội dung tố giác.
    - Chữ ký của người tố giác và người tiếp nhận.
-2. **Ghi vào sổ tiếp nhận** nguồn tin về tội phạm. Số thứ tự trong sổ là căn cứ tính thời hạn.
-3. **Có thể ghi âm hoặc ghi hình có âm thanh** việc tiếp nhận. Khuyến nghị thực hiện đối với các vụ việc phức tạp hoặc có dấu hiệu tố giác không trung thực.
-4. **Giải thích** cho người tố giác về quyền, nghĩa vụ và trách nhiệm pháp lý nếu tố giác sai sự thật.
-5. **Cấp giấy xác nhận** đã tiếp nhận cho người tố giác khi họ có yêu cầu.
+2. Ghi vào sổ tiếp nhận nguồn tin về tội phạm. Số thứ tự trong sổ là căn cứ tính thời hạn.
+3. Có thể ghi âm hoặc ghi hình có âm thanh việc tiếp nhận. Khuyến nghị thực hiện đối với các vụ việc phức tạp hoặc có dấu hiệu tố giác không trung thực.
+4. Giải thích cho người tố giác về quyền, nghĩa vụ và trách nhiệm pháp lý nếu tố giác sai sự thật.
+5. Cấp giấy xác nhận đã tiếp nhận cho người tố giác khi họ có yêu cầu.
 
 ### 2. Trường hợp nhận qua bưu chính, điện thoại, phương tiện thông tin khác
 
@@ -115,7 +115,7 @@ Trường hợp Trưởng, Phó Trưởng Công an cấp xã là Điều tra vi�
 
 ### 3. Trường hợp không thuộc thẩm quyền giải quyết
 
-> **[BẮT BUỘC]** Phải **chuyển ngay** tố giác, tin báo về tội phạm, kiến nghị khởi tố kèm theo tài liệu có liên quan đã tiếp nhận cho Cơ quan điều tra có thẩm quyền. Trước khi chuyển, vẫn phải thực hiện các biện pháp cấp bách: bảo vệ hiện trường, cấp cứu người bị nạn, ngăn chặn hành vi phạm tội, thu giữ, bảo quản dấu vết, vật chứng dễ bị mất mát hoặc thay đổi.
+> [BẮT BUỘC] Phải chuyển ngay tố giác, tin báo về tội phạm, kiến nghị khởi tố kèm theo tài liệu có liên quan đã tiếp nhận cho Cơ quan điều tra có thẩm quyền. Trước khi chuyển, vẫn phải thực hiện các biện pháp cấp bách: bảo vệ hiện trường, cấp cứu người bị nạn, ngăn chặn hành vi phạm tội, thu giữ, bảo quản dấu vết, vật chứng dễ bị mất mát hoặc thay đổi.
 
 Hồ sơ chuyển phải có:
 
@@ -126,9 +126,9 @@ Hồ sơ chuyển phải có:
 
 ### 4. Thông báo cho Viện kiểm sát [BẮT BUỘC]
 
-**Trong thời hạn 03 ngày** kể từ ngày tiếp nhận tố giác, tin báo về tội phạm, kiến nghị khởi tố, Cơ quan điều tra, cơ quan được giao nhiệm vụ tiến hành một số hoạt động điều tra có trách nhiệm **thông báo bằng văn bản** về việc tiếp nhận đó cho Viện kiểm sát cùng cấp hoặc Viện kiểm sát có thẩm quyền.
+Trong thời hạn 03 ngày kể từ ngày tiếp nhận tố giác, tin báo về tội phạm, kiến nghị khởi tố, Cơ quan điều tra, cơ quan được giao nhiệm vụ tiến hành một số hoạt động điều tra có trách nhiệm thông báo bằng văn bản về việc tiếp nhận đó cho Viện kiểm sát cùng cấp hoặc Viện kiểm sát có thẩm quyền.
 
-> **[CẢNH BÁO]** Đây là thời hạn bị vi phạm nhiều nhất và là nội dung Viện kiểm sát kiểm tra thường xuyên nhất. Phải có sổ theo dõi riêng, đối chiếu hằng tuần giữa sổ tiếp nhận và sổ thông báo cho Viện kiểm sát.
+> [CẢNH BÁO] Đây là thời hạn bị vi phạm nhiều nhất và là nội dung Viện kiểm sát kiểm tra thường xuyên nhất. Phải có sổ theo dõi riêng, đối chiếu hằng tuần giữa sổ tiếp nhận và sổ thông báo cho Viện kiểm sát.
 
 ---
 
@@ -166,7 +166,7 @@ Chuyển ngay cho Cơ quan điều tra có thẩm quyền theo mục IV.3.
 | Thời hiệu | Thời hiệu truy cứu trách nhiệm hình sự theo Điều 27 BLHS đã hết chưa |
 | Căn cứ không khởi tố | Có thuộc trường hợp nào tại Điều 157 BLTTHS không |
 
-> **[CẢNH BÁO]** Trong án kinh tế, việc xác định định lượng thiệt hại thường phải chờ kết quả giám định hoặc định giá. Không được lấy lý do "chưa xác định được thiệt hại" để không thụ lý; phải thụ lý, trưng cầu giám định, và nếu hết thời hạn mà chưa có kết quả thì tạm đình chỉ theo Điều 148 BLTTHS.
+> [CẢNH BÁO] Trong án kinh tế, việc xác định định lượng thiệt hại thường phải chờ kết quả giám định hoặc định giá. Không được lấy lý do "chưa xác định được thiệt hại" để không thụ lý; phải thụ lý, trưng cầu giám định, và nếu hết thời hạn mà chưa có kết quả thì tạm đình chỉ theo Điều 148 BLTTHS.
 
 ---
 
@@ -176,34 +176,34 @@ Chuyển ngay cho Cơ quan điều tra có thẩm quyền theo mục IV.3.
 
 | Mốc | Thời hạn | Điều kiện |
 |---|---|---|
-| Thời hạn cơ bản | **20 ngày** kể từ ngày nhận được tố giác, tin báo về tội phạm, kiến nghị khởi tố | Áp dụng cho mọi trường hợp |
-| Thời hạn kéo dài | **không quá 02 tháng** | Vụ việc có nhiều tình tiết phức tạp hoặc phải kiểm tra, xác minh tại nhiều địa điểm |
-| Gia hạn | Viện trưởng Viện kiểm sát cùng cấp hoặc Viện kiểm sát có thẩm quyền gia hạn **một lần, không quá 02 tháng** | Chưa thể kết thúc việc kiểm tra, xác minh trong thời hạn kéo dài |
-| **Tổng tối đa** | **04 tháng** | |
-| Thời điểm đề nghị gia hạn | **Chậm nhất 05 ngày trước khi hết thời hạn** | Phải có văn bản đề nghị gửi Viện kiểm sát |
+| Thời hạn cơ bản | 20 ngày kể từ ngày nhận được tố giác, tin báo về tội phạm, kiến nghị khởi tố | Áp dụng cho mọi trường hợp |
+| Thời hạn kéo dài | không quá 02 tháng | Vụ việc có nhiều tình tiết phức tạp hoặc phải kiểm tra, xác minh tại nhiều địa điểm |
+| Gia hạn | Viện trưởng Viện kiểm sát cùng cấp hoặc Viện kiểm sát có thẩm quyền gia hạn một lần, không quá 02 tháng | Chưa thể kết thúc việc kiểm tra, xác minh trong thời hạn kéo dài |
+| Tổng tối đa | 04 tháng | |
+| Thời điểm đề nghị gia hạn | Chậm nhất 05 ngày trước khi hết thời hạn | Phải có văn bản đề nghị gửi Viện kiểm sát |
 
 ### 2. Ba quyết định có thể ra khi hết thời hạn
 
-Khi kết thúc việc kiểm tra, xác minh, phải ra **một trong ba quyết định**:
+Khi kết thúc việc kiểm tra, xác minh, phải ra một trong ba quyết định:
 
-1. **Quyết định khởi tố vụ án hình sự** (nếu có dấu hiệu tội phạm).
-2. **Quyết định không khởi tố vụ án hình sự** (nếu có căn cứ tại Điều 157 BLTTHS).
-3. **Quyết định tạm đình chỉ việc giải quyết** tố giác, tin báo về tội phạm, kiến nghị khởi tố (nếu thuộc trường hợp tại Điều 148 BLTTHS).
+1. Quyết định khởi tố vụ án hình sự (nếu có dấu hiệu tội phạm).
+2. Quyết định không khởi tố vụ án hình sự (nếu có căn cứ tại Điều 157 BLTTHS).
+3. Quyết định tạm đình chỉ việc giải quyết tố giác, tin báo về tội phạm, kiến nghị khởi tố (nếu thuộc trường hợp tại Điều 148 BLTTHS).
 
-> **[BẮT BUỘC]** Không có "hướng thứ tư". Để quá thời hạn mà không ra quyết định nào là vi phạm nghiêm trọng, là căn cứ để Viện kiểm sát ra văn bản yêu cầu khắc phục và xem xét trách nhiệm.
+> [BẮT BUỘC] Không có "hướng thứ tư". Để quá thời hạn mà không ra quyết định nào là vi phạm nghiêm trọng, là căn cứ để Viện kiểm sát ra văn bản yêu cầu khắc phục và xem xét trách nhiệm.
 
 ### 3. Các hoạt động được tiến hành trong giai đoạn giải quyết nguồn tin
 
 Theo Điều 147 khoản 3 BLTTHS, khi giải quyết nguồn tin về tội phạm, cơ quan có thẩm quyền có quyền tiến hành:
 
-- **Thu thập thông tin, tài liệu, đồ vật** từ cơ quan, tổ chức, cá nhân có liên quan để kiểm tra, xác minh nguồn tin.
-- **Khám nghiệm hiện trường**.
-- **Khám nghiệm tử thi**.
-- **Trưng cầu giám định, yêu cầu định giá tài sản**.
+- Thu thập thông tin, tài liệu, đồ vật từ cơ quan, tổ chức, cá nhân có liên quan để kiểm tra, xác minh nguồn tin.
+- Khám nghiệm hiện trường.
+- Khám nghiệm tử thi.
+- Trưng cầu giám định, yêu cầu định giá tài sản.
 
 ### 4. Những hoạt động KHÔNG được tiến hành trước khi khởi tố vụ án
 
-> **[BẮT BUỘC]** Đây là giới hạn tuyệt đối. Các hoạt động sau **chỉ được tiến hành sau khi đã khởi tố vụ án hình sự**:
+> [BẮT BUỘC] Đây là giới hạn không được vượt qua trong mọi trường hợp. Các hoạt động sau chỉ được tiến hành sau khi đã khởi tố vụ án hình sự:
 
 - Hỏi cung bị can (chưa có bị can thì không thể hỏi cung).
 - Khám xét người, chỗ ở, nơi làm việc, địa điểm, phương tiện (trừ trường hợp khám người khi bắt, giữ người theo Điều 194 BLTTHS).
@@ -216,20 +216,20 @@ Theo Điều 147 khoản 3 BLTTHS, khi giải quyết nguồn tin về tội ph�
 
 Trong giai đoạn này chỉ được: lấy lời khai, thu thập tài liệu theo yêu cầu, khám nghiệm hiện trường, khám nghiệm tử thi, trưng cầu giám định, yêu cầu định giá, giữ người trong trường hợp khẩn cấp và tạm giữ theo đúng căn cứ luật định.
 
-> **[CẢNH BÁO]** Khám xét trước khi khởi tố vụ án là một trong những vi phạm nghiêm trọng nhất. Toàn bộ vật chứng, tài liệu thu được sẽ bị loại trừ theo Điều 87 khoản 2 BLTTHS, dù nội dung có đúng sự thật.
+> [CẢNH BÁO] Khám xét trước khi khởi tố vụ án là một trong những vi phạm nghiêm trọng nhất. Toàn bộ vật chứng, tài liệu thu được sẽ bị loại trừ theo Điều 87 khoản 2 BLTTHS, dù nội dung có đúng sự thật.
 
 ### 5. Kỹ thuật thu thập tài liệu trong giai đoạn xác minh
 
-Công cụ chính là **văn bản yêu cầu cung cấp thông tin, tài liệu, đồ vật**. Kỹ năng soạn văn bản yêu cầu:
+Công cụ chính là văn bản yêu cầu cung cấp thông tin, tài liệu, đồ vật. Kỹ năng soạn văn bản yêu cầu:
 
 - Nêu căn cứ pháp lý: Điều 147 khoản 3 điểm a BLTTHS, Điều 168 BLTTHS về trách nhiệm của cơ quan, tổ chức, cá nhân.
 - Nêu rõ lý do yêu cầu, gắn với vụ việc đang xác minh (không tiết lộ nội dung bí mật điều tra).
-- Liệt kê **cụ thể từng loại tài liệu**: tên tài liệu, thời kỳ, số hiệu nếu biết.
+- Liệt kê cụ thể từng loại tài liệu: tên tài liệu, thời kỳ, số hiệu nếu biết.
 - Nêu hình thức cung cấp: bản chính, bản sao có chứng thực, bản sao có xác nhận của cơ quan cung cấp, dữ liệu điện tử kèm biên bản.
 - Nêu thời hạn cung cấp cụ thể.
 - Nêu hậu quả pháp lý khi không cung cấp.
 
-**Danh mục tài liệu thường yêu cầu trong án kinh tế:**
+Danh mục tài liệu thường yêu cầu trong án kinh tế:
 
 | Nguồn | Tài liệu |
 |---|---|
@@ -247,15 +247,15 @@ Công cụ chính là **văn bản yêu cầu cung cấp thông tin, tài liệu
 
 ### 1. Ba căn cứ tạm đình chỉ
 
-Hết thời hạn quy định tại Điều 147 BLTTHS mà chưa thể kết thúc việc kiểm tra, xác minh, cơ quan có thẩm quyền ra quyết định tạm đình chỉ khi thuộc **một trong các trường hợp**:
+Hết thời hạn quy định tại Điều 147 BLTTHS mà chưa thể kết thúc việc kiểm tra, xác minh, cơ quan có thẩm quyền ra quyết định tạm đình chỉ khi thuộc một trong các trường hợp:
 
-1. **Đã trưng cầu giám định, yêu cầu định giá tài sản, yêu cầu nước ngoài tương trợ tư pháp nhưng chưa có kết quả.**
-2. **Đã yêu cầu cơ quan, tổ chức, cá nhân cung cấp tài liệu, đồ vật quan trọng có ý nghĩa quyết định đối với việc khởi tố hoặc không khởi tố vụ án nhưng chưa có kết quả.**
-3. **Không thể kết thúc việc kiểm tra, xác minh để quyết định khởi tố hoặc không khởi tố vụ án vì lý do bất khả kháng do thiên tai, dịch bệnh.**
+1. Đã trưng cầu giám định, yêu cầu định giá tài sản, yêu cầu nước ngoài tương trợ tư pháp nhưng chưa có kết quả.
+2. Đã yêu cầu cơ quan, tổ chức, cá nhân cung cấp tài liệu, đồ vật quan trọng có ý nghĩa quyết định đối với việc khởi tố hoặc không khởi tố vụ án nhưng chưa có kết quả.
+3. Không thể kết thúc việc kiểm tra, xác minh để quyết định khởi tố hoặc không khởi tố vụ án vì lý do bất khả kháng do thiên tai, dịch bệnh.
 
 ### 2. Điều kiện bắt buộc để tạm đình chỉ hợp pháp
 
-> **[BẮT BUỘC]** Hồ sơ phải chứng minh được rằng việc trưng cầu giám định, yêu cầu định giá, yêu cầu cung cấp tài liệu đã được thực hiện **trong thời hạn** giải quyết, không phải thực hiện vào ngày cuối cùng để tạo căn cứ tạm đình chỉ.
+> [BẮT BUỘC] Hồ sơ phải chứng minh được rằng việc trưng cầu giám định, yêu cầu định giá, yêu cầu cung cấp tài liệu đã được thực hiện trong thời hạn giải quyết, không phải thực hiện vào ngày cuối cùng để tạo căn cứ tạm đình chỉ.
 
 Hồ sơ tạm đình chỉ phải có:
 
@@ -266,18 +266,18 @@ Hồ sơ tạm đình chỉ phải có:
 
 ### 3. Thủ tục
 
-**Trong thời hạn 24 giờ** kể từ khi ra quyết định tạm đình chỉ việc giải quyết nguồn tin về tội phạm, cơ quan có thẩm quyền phải gửi quyết định tạm đình chỉ kèm theo tài liệu liên quan cho:
+Trong thời hạn 24 giờ kể từ khi ra quyết định tạm đình chỉ việc giải quyết nguồn tin về tội phạm, cơ quan có thẩm quyền phải gửi quyết định tạm đình chỉ kèm theo tài liệu liên quan cho:
 
 - Viện kiểm sát cùng cấp hoặc Viện kiểm sát có thẩm quyền để kiểm sát.
 - Cơ quan, tổ chức, cá nhân đã tố giác, báo tin về tội phạm, kiến nghị khởi tố.
 
 ### 4. Phục hồi giải quyết nguồn tin (Điều 149 BLTTHS)
 
-Khi lý do tạm đình chỉ không còn, cơ quan có thẩm quyền ra **quyết định phục hồi** giải quyết tố giác, tin báo về tội phạm, kiến nghị khởi tố. Thời hạn giải quyết tiếp **không quá 01 tháng** kể từ ngày ra quyết định phục hồi.
+Khi lý do tạm đình chỉ không còn, cơ quan có thẩm quyền ra quyết định phục hồi giải quyết tố giác, tin báo về tội phạm, kiến nghị khởi tố. Thời hạn giải quyết tiếp không quá 01 tháng kể từ ngày ra quyết định phục hồi.
 
 Trong thời hạn 03 ngày kể từ ngày ra quyết định phục hồi, phải gửi quyết định cho Viện kiểm sát và cơ quan, tổ chức, cá nhân đã tố giác, báo tin, kiến nghị khởi tố.
 
-> **[CẢNH BÁO]** Lỗi thường gặp: nhận được kết quả giám định nhưng không ra quyết định phục hồi ngay, để tồn đọng. Thời hạn 01 tháng sau phục hồi là rất ngắn, phải chuẩn bị sẵn phương án xử lý trước khi ra quyết định phục hồi.
+> [CẢNH BÁO] Lỗi thường gặp: nhận được kết quả giám định nhưng không ra quyết định phục hồi ngay, để tồn đọng. Thời hạn 01 tháng sau khi phục hồi không đủ để tiến hành khối lượng lớn công việc, do đó phải chuẩn bị phương án xử lý trước khi ra quyết định phục hồi.
 
 ---
 
@@ -352,7 +352,7 @@ Lập danh mục từng vấn đề gắn với dấu hiệu cấu thành tội 
 - Ngày phải gửi văn bản đề nghị gia hạn (chậm nhất 05 ngày trước khi hết hạn).
 - Ngày hết thời hạn gia hạn.
 
-> **[BẮT BUỘC]** Bảng kiểm soát thời hạn phải được dán ở bìa trong hồ sơ và cập nhật ngay khi có thay đổi.
+> [BẮT BUỘC] Bảng kiểm soát thời hạn phải được dán ở bìa trong hồ sơ và cập nhật ngay khi có thay đổi.
 
 ---
 

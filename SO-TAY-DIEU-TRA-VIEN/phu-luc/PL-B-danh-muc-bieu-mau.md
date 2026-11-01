@@ -8,20 +8,20 @@
 
 ### 1. Văn bản quy định hệ thống biểu mẫu
 
-- **Thông tư số 119/2021/TT-BCA ngày 08/12/2021** của Bộ trưởng Bộ Công an quy định về biểu mẫu, giấy tờ, sổ sách về điều tra hình sự. Hiệu lực từ ngày **22/01/2022**, thay thế Thông tư số 61/2017/TT-BCA. Ban hành **299 biểu mẫu, giấy tờ, sổ sách**.
-- **Thông tư số 128/2025/TT-BCA ngày 19/12/2025** sửa đổi, bổ sung Thông tư số 119/2021/TT-BCA. Danh mục được nâng lên **315 biểu mẫu**, bổ sung:
-  + Biểu mẫu về **biện pháp xử lý chuyển hướng** đối với người chưa thành niên (theo Luật Tư pháp người chưa thành niên năm 2024).
-  + Hệ thống biểu mẫu phục vụ việc **truy cứu trách nhiệm hình sự đối với pháp nhân**.
+- Thông tư số 119/2021/TT-BCA ngày 08/12/2021 của Bộ trưởng Bộ Công an quy định về biểu mẫu, giấy tờ, sổ sách về điều tra hình sự. Hiệu lực từ ngày 22/01/2022, thay thế Thông tư số 61/2017/TT-BCA. Ban hành 299 biểu mẫu, giấy tờ, sổ sách.
+- Thông tư số 128/2025/TT-BCA ngày 19/12/2025 sửa đổi, bổ sung Thông tư số 119/2021/TT-BCA. Danh mục được nâng lên 315 biểu mẫu, bổ sung:
+  + Biểu mẫu về biện pháp xử lý chuyển hướng đối với người chưa thành niên (theo Luật Tư pháp người chưa thành niên năm 2024).
+  + Hệ thống biểu mẫu phục vụ việc truy cứu trách nhiệm hình sự đối với pháp nhân.
 
-> **[CẦN ĐỐI CHIẾU]** Số hiệu, ngày ban hành và phạm vi sửa đổi của Thông tư số 128/2025/TT-BCA được xác định từ nguồn tra cứu thứ cấp tại thời điểm biên soạn. **Bắt buộc** đối chiếu với văn bản gốc trên Công báo hoặc Cơ sở dữ liệu quốc gia về pháp luật, và kiểm tra có văn bản nào mới hơn thay thế hay không.
+> [CẦN ĐỐI CHIẾU] Số hiệu, ngày ban hành và phạm vi sửa đổi của Thông tư số 128/2025/TT-BCA được xác định từ nguồn tra cứu thứ cấp tại thời điểm biên soạn. Bắt buộc đối chiếu với văn bản gốc trên Công báo hoặc Cơ sở dữ liệu quốc gia về pháp luật, và kiểm tra có văn bản nào mới hơn thay thế hay không.
 
 ### 2. Cách sử dụng Phụ lục này
 
-> **[BẮT BUỘC]** Phụ lục này là **danh mục chức năng**, liệt kê các loại biểu mẫu theo từng giai đoạn tố tụng và từng tình huống, nhằm giúp Điều tra viên **kiểm tra tính đầy đủ** của hồ sơ. Phụ lục **không ghi số hiệu mẫu**, vì số hiệu mẫu thay đổi theo từng lần sửa đổi thông tư và việc ghi số hiệu không chính xác sẽ dẫn đến sử dụng sai mẫu.
+> [BẮT BUỘC] Phụ lục này là danh mục chức năng, liệt kê các loại biểu mẫu theo từng giai đoạn tố tụng và từng tình huống, nhằm giúp Điều tra viên kiểm tra tính đầy đủ của hồ sơ. Phụ lục không ghi số hiệu mẫu, vì số hiệu mẫu thay đổi theo từng lần sửa đổi thông tư và việc ghi số hiệu không chính xác sẽ dẫn đến sử dụng sai mẫu.
 
-**Cách làm đúng:**
+Cách làm đúng:
 
-1. Tra danh mục biểu mẫu tại **Phụ lục của Thông tư số 119/2021/TT-BCA** và **Thông tư số 128/2025/TT-BCA** đang có hiệu lực.
+1. Tra danh mục biểu mẫu tại Phụ lục của Thông tư số 119/2021/TT-BCA và Thông tư số 128/2025/TT-BCA đang có hiệu lực.
 2. Ghi số hiệu mẫu vào cột trống trong các bảng dưới đây để tạo thành bảng tra cứu riêng của đơn vị.
 3. Rà soát lại bảng mỗi khi có thông tư sửa đổi, bổ sung.
 4. Tải bộ biểu mẫu từ nguồn chính thức của ngành, không sử dụng bản sao lưu hành không rõ nguồn.
@@ -30,9 +30,9 @@
 
 | Nguyên tắc | Nội dung |
 |---|---|
-| **Đúng mẫu đang có hiệu lực** | Không sử dụng mẫu của Thông tư số 61/2017/TT-BCA hoặc mẫu đã bị thay thế |
-| **Không thay đổi kết cấu mẫu** | Không tự ý bỏ mục, thêm mục, đổi thứ tự, đổi tiêu đề của biểu mẫu |
-| **Điền đủ mọi mục** | Mục không có nội dung thì ghi "không có" hoặc gạch chéo, không để trống |
+| Đúng mẫu đang có hiệu lực | Không sử dụng mẫu của Thông tư số 61/2017/TT-BCA hoặc mẫu đã bị thay thế |
+| Không thay đổi kết cấu mẫu | Không tự ý bỏ mục, thêm mục, đổi thứ tự, đổi tiêu đề của biểu mẫu |
+| Điền đủ mọi mục | Mục không có nội dung thì ghi "không có" hoặc gạch chéo, không để trống |
 
 ---
 
@@ -130,7 +130,7 @@
 | 67 | Quyết định hủy bỏ biện pháp phong tỏa tài khoản | |
 | 68 | Thông báo về việc kê biên tài sản, phong tỏa tài khoản (gửi Viện kiểm sát) | |
 
-**Biện pháp cưỡng chế đối với pháp nhân** [MỚI 2025]
+Biện pháp cưỡng chế đối với pháp nhân [MỚI 2025]
 
 | STT | Loại biểu mẫu | Số mẫu |
 |---|---|---|
@@ -297,7 +297,7 @@
 | 173 | Văn bản đề nghị dẫn độ | |
 | 174 | Văn bản trao đổi thông tin qua kênh hợp tác quốc tế | |
 
-> **[CẦN ĐỐI CHIẾU]** Từ ngày 01/7/2026, mẫu văn bản yêu cầu tương trợ tư pháp về hình sự, yêu cầu dẫn độ thực hiện theo **Luật Tương trợ tư pháp về hình sự số 103/2025/QH15**, **Luật Dẫn độ số 100/2025/QH15** và văn bản hướng dẫn, không theo mẫu của Luật Tương trợ tư pháp năm 2007.
+> [CẦN ĐỐI CHIẾU] Từ ngày 01/7/2026, mẫu văn bản yêu cầu tương trợ tư pháp về hình sự, yêu cầu dẫn độ thực hiện theo Luật Tương trợ tư pháp về hình sự số 103/2025/QH15, Luật Dẫn độ số 100/2025/QH15 và văn bản hướng dẫn, không theo mẫu của Luật Tương trợ tư pháp năm 2007.
 
 ---
 

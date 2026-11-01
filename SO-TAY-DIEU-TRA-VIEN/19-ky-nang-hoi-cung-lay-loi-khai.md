@@ -4,43 +4,43 @@
 
 ---
 
-## I. GIỚI HẠN PHÁP LÝ: ĐỌC TRƯỚC KHI ĐỌC PHẦN CÒN LẠI
+## I. GIỚI HẠN PHÁP LÝ CỦA HOẠT ĐỘNG HỎI CUNG, LẤY LỜI KHAI
 
-Toàn bộ nội dung Phần này chỉ được áp dụng trong khuôn khổ các giới hạn sau. Không có kỹ thuật nghiệp vụ nào được phép vượt qua các giới hạn này.
+Toàn bộ nội dung Phần này chỉ được áp dụng trong khuôn khổ các giới hạn pháp lý dưới đây; mọi biện pháp nghiệp vụ vượt quá các giới hạn này đều là vi phạm pháp luật tố tụng hình sự.
 
 | Giới hạn | Căn cứ |
 |---|---|
-| **Nghiêm cấm tra tấn, bức cung, dùng nhục hình hay bất kỳ hình thức đối xử nào khác xâm phạm thân thể, tính mạng, sức khỏe của con người** | Điều 10 BLTTHS |
-| **Bị can không buộc phải đưa ra lời khai chống lại chính mình hoặc buộc phải nhận mình có tội** | Điều 58, Điều 59, Điều 60 BLTTHS |
-| **Lời nhận tội của bị can chỉ có thể được coi là chứng cứ nếu phù hợp với những chứng cứ khác của vụ án. Không được dùng lời nhận tội làm chứng cứ duy nhất để buộc tội, kết tội** | Điều 98 khoản 2 BLTTHS |
-| **Không hỏi cung bị can vào ban đêm**, trừ trường hợp không thể trì hoãn được nhưng phải ghi rõ lý do vào biên bản | Điều 183 khoản 3 BLTTHS |
-| **Việc hỏi cung tại cơ sở giam giữ hoặc tại trụ sở Cơ quan điều tra phải được ghi âm hoặc ghi hình có âm thanh** | Điều 183 khoản 6 BLTTHS |
-| **Phải giải thích quyền và nghĩa vụ trước khi hỏi cung lần đầu và ghi vào biên bản** | Điều 183 khoản 2 BLTTHS |
-| **Phải thông báo cho Kiểm sát viên và người bào chữa về thời gian, địa điểm hỏi cung** | Điều 183 khoản 1 BLTTHS |
-| **Điều tra viên, Cán bộ điều tra bức cung, dùng nhục hình đối với bị can thì phải chịu trách nhiệm hình sự** | Điều 183 khoản 5 BLTTHS; Điều 373, Điều 374 BLHS |
+| Nghiêm cấm tra tấn, bức cung, dùng nhục hình hay bất kỳ hình thức đối xử nào khác xâm phạm thân thể, tính mạng, sức khỏe của con người | Điều 10 BLTTHS |
+| Bị can không buộc phải đưa ra lời khai chống lại chính mình hoặc buộc phải nhận mình có tội | Điều 58, Điều 59, Điều 60 BLTTHS |
+| Lời nhận tội của bị can chỉ có thể được coi là chứng cứ nếu phù hợp với những chứng cứ khác của vụ án. Không được dùng lời nhận tội làm chứng cứ duy nhất để buộc tội, kết tội | Điều 98 khoản 2 BLTTHS |
+| Không hỏi cung bị can vào ban đêm, trừ trường hợp không thể trì hoãn được nhưng phải ghi rõ lý do vào biên bản | Điều 183 khoản 3 BLTTHS |
+| Việc hỏi cung tại cơ sở giam giữ hoặc tại trụ sở Cơ quan điều tra phải được ghi âm hoặc ghi hình có âm thanh | Điều 183 khoản 6 BLTTHS |
+| Phải giải thích quyền và nghĩa vụ trước khi hỏi cung lần đầu và ghi vào biên bản | Điều 183 khoản 2 BLTTHS |
+| Phải thông báo cho Kiểm sát viên và người bào chữa về thời gian, địa điểm hỏi cung | Điều 183 khoản 1 BLTTHS |
+| Điều tra viên, Cán bộ điều tra bức cung, dùng nhục hình đối với bị can thì phải chịu trách nhiệm hình sự | Điều 183 khoản 5 BLTTHS; Điều 373, Điều 374 BLHS |
 
-### Danh mục hành vi bị cấm tuyệt đối
+### Danh mục hành vi bị nghiêm cấm
 
 - Dùng vũ lực, đe dọa dùng vũ lực dưới mọi hình thức, kể cả gián tiếp.
 - Hỏi cung liên tục kéo dài, không cho nghỉ ngơi, ăn uống, ngủ, vệ sinh.
 - Để người bị hỏi cung ở tư thế khó chịu, trong điều kiện nhiệt độ, ánh sáng, tiếng ồn gây khổ chế.
 - Đe dọa áp dụng biện pháp ngăn chặn đối với người thân thích của bị can.
 - Hứa hẹn những điều mà pháp luật không cho phép hoặc Điều tra viên không có thẩm quyền quyết định: mức hình phạt, việc được tại ngoại, việc không khởi tố người khác.
-- **Mớm cung**: gợi ý nội dung trả lời, cung cấp chi tiết mà bị can chưa biết để họ nhắc lại.
+- Mớm cung: gợi ý nội dung trả lời, cung cấp chi tiết mà bị can chưa biết để họ nhắc lại.
 - Ghi vào biên bản nội dung mà người bị hỏi không khai.
 - Đọc cho người này nghe lời khai của người khác trước khi họ khai xong.
 - Lợi dụng tình trạng mệt mỏi, bệnh tật, tác động của chất gây nghiện, tình trạng tâm lý bất thường để lấy lời khai.
 - Thuyết phục từ chối người bào chữa.
 
-> **[BẮT BUỘC]** Nếu bị can **kêu oan hoặc khiếu nại về hoạt động điều tra**, Điều tra viên **không được tự xử lý**. Phải báo cáo Thủ trưởng Cơ quan điều tra và thông báo cho Viện kiểm sát. Theo Điều 183 khoản 4 BLTTHS, Kiểm sát viên hỏi cung bị can trong trường hợp bị can kêu oan, khiếu nại hoạt động điều tra hoặc có căn cứ xác định việc điều tra vi phạm pháp luật.
+> [BẮT BUỘC] Nếu bị can kêu oan hoặc khiếu nại về hoạt động điều tra, Điều tra viên không được tự xử lý. Phải báo cáo Thủ trưởng Cơ quan điều tra và thông báo cho Viện kiểm sát. Theo Điều 183 khoản 4 BLTTHS, Kiểm sát viên hỏi cung bị can trong trường hợp bị can kêu oan, khiếu nại hoạt động điều tra hoặc có căn cứ xác định việc điều tra vi phạm pháp luật.
 
 ---
 
 ## II. CHUẨN BỊ HỎI CUNG
 
-### 1. Nguyên tắc: tám mươi phần trăm kết quả quyết định ở khâu chuẩn bị
+### 1. Yêu cầu đối với công tác chuẩn bị
 
-Cuộc hỏi cung không có chuẩn bị là cuộc hỏi cung mà Điều tra viên để người bị hỏi dẫn dắt. Chuẩn bị gồm bốn khối công việc.
+Kết quả hỏi cung phụ thuộc chủ yếu vào chất lượng chuẩn bị; trường hợp không chuẩn bị, Điều tra viên không kiểm soát được nội dung và trình tự các vấn đề cần làm rõ. Công tác chuẩn bị gồm bốn khối công việc.
 
 ### 2. Khối 1. Nghiên cứu hồ sơ
 
@@ -67,7 +67,7 @@ Cuộc hỏi cung không có chuẩn bị là cuộc hỏi cung mà Điều tra 
 
 ### 4. Khối 3. Xây dựng kế hoạch hỏi cung
 
-> **[BẮT BUỘC]** Kế hoạch hỏi cung phải được lập bằng văn bản đối với vụ án phức tạp và được Thủ trưởng hoặc Phó Thủ trưởng Cơ quan điều tra thông qua theo quy định của ngành.
+> [BẮT BUỘC] Kế hoạch hỏi cung phải được lập bằng văn bản đối với vụ án phức tạp và được Thủ trưởng hoặc Phó Thủ trưởng Cơ quan điều tra thông qua theo quy định của ngành.
 
 Cấu trúc kế hoạch:
 
@@ -118,11 +118,11 @@ Cấu trúc kế hoạch:
 
 ### Giai đoạn 1. Thủ tục mở đầu
 
-> **[BẮT BUỘC]** Các việc phải làm và ghi vào biên bản:
+> [BẮT BUỘC] Các việc phải làm và ghi vào biên bản:
 > - Ghi giờ bắt đầu.
 > - Kiểm tra danh tính người bị hỏi cung bằng giấy tờ hoặc theo hồ sơ của cơ sở giam giữ.
 > - Giới thiệu họ tên, chức vụ của những người có mặt.
-> - **Giải thích quyền và nghĩa vụ** (bắt buộc trước lần hỏi cung đầu tiên).
+> - Giải thích quyền và nghĩa vụ (bắt buộc trước lần hỏi cung đầu tiên).
 > - Thông báo việc ghi âm, ghi hình có âm thanh.
 > - Hỏi về tình trạng sức khỏe, có đủ điều kiện làm việc không.
 
@@ -131,7 +131,7 @@ Việc hỏi về tình trạng sức khỏe là nội dung quan trọng, bảo 
 ### Giai đoạn 2. Trình bày tự do
 
 - Đặt câu hỏi mở rộng: "Đề nghị anh trình bày toàn bộ sự việc theo cách anh biết."
-- **Không ngắt lời**, để người bị hỏi nói hết.
+- Không ngắt lời, để người bị hỏi nói hết.
 - Ghi chép nhanh những điểm cần làm rõ, không hỏi ngay.
 - Quan sát: thứ tự trình bày, chi tiết nào được nhấn, chi tiết nào bị bỏ qua.
 
@@ -142,22 +142,22 @@ Giá trị của giai đoạn này: lời trình bày tự do khó dàn dựng h
 - Đi theo trình tự thời gian hoặc theo từng sự việc.
 - Dùng câu hỏi mở trước, câu hỏi đóng sau.
 - Với mỗi tình tiết quan trọng, làm rõ: ai, khi nào, ở đâu, với ai, bằng cách nào, vì sao, có ai biết, có tài liệu gì.
-- **Hỏi về nguồn nhận thức**: trực tiếp thấy, trực tiếp nghe, hay được kể lại; khoảng cách, điều kiện quan sát, thời lượng.
-- Hỏi về những chi tiết **có thể kiểm chứng độc lập**: số điện thoại đã gọi, địa điểm cụ thể, biển số xe, tên người thứ ba, chứng từ đã lập.
+- Hỏi về nguồn nhận thức: trực tiếp thấy, trực tiếp nghe, hay được kể lại; khoảng cách, điều kiện quan sát, thời lượng.
+- Hỏi về những chi tiết có thể kiểm chứng độc lập: số điện thoại đã gọi, địa điểm cụ thể, biển số xe, tên người thứ ba, chứng từ đã lập.
 
 ### Giai đoạn 4. Kiểm tra và đối chiếu chứng cứ
 
 - Công bố chứng cứ theo trình tự đã hoạch định, từ chứng cứ ít quan trọng đến chứng cứ then chốt.
 - Sau mỗi lần công bố, cho người bị hỏi trình bày ý kiến và ghi đầy đủ vào biên bản.
-- **Không công bố toàn bộ chứng cứ**: giữ lại chứng cứ then chốt để kiểm tra tính trung thực của lời khai sau này.
+- Không công bố toàn bộ chứng cứ: giữ lại chứng cứ then chốt để kiểm tra tính trung thực của lời khai sau này.
 - Khi lời khai trái với chứng cứ: nêu cụ thể điểm trái, đề nghị giải thích, ghi nguyên văn lời giải thích.
 
 ### Giai đoạn 5. Kết thúc
 
-> **[BẮT BUỘC]**
+> [BẮT BUỘC]
 > - Hỏi người bị hỏi cung có nội dung nào muốn trình bày thêm, muốn bổ sung, muốn đề nghị.
 > - Hỏi lại tình trạng sức khỏe.
-> - **Đọc lại hoặc đưa cho họ đọc biên bản.**
+> - Đọc lại hoặc đưa cho họ đọc biên bản.
 > - Ghi nhận yêu cầu sửa, bổ sung của họ vào biên bản.
 > - Ký vào từng trang biên bản.
 > - Ghi giờ kết thúc.
@@ -171,21 +171,21 @@ Giá trị của giai đoạn này: lời trình bày tự do khó dàn dựng h
 
 | Loại | Ví dụ | Khi nào dùng | Khi nào tránh |
 |---|---|---|---|
-| **Câu hỏi mở** | "Anh hãy kể lại buổi họp ngày 15/3." | Đầu cuộc hỏi cung; khi cần thông tin mới | Khi cần xác nhận một chi tiết cụ thể |
-| **Câu hỏi làm rõ** | "Anh nói có ba người dự họp, cụ thể là những ai?" | Sau khi đã có lời trình bày tự do | Khi chưa để người bị hỏi trình bày hết |
-| **Câu hỏi đóng** | "Anh có ký vào văn bản này không?" | Khi cần xác nhận dứt khoát một tình tiết | Ở đầu cuộc hỏi cung |
-| **Câu hỏi kiểm tra** | "Anh nói không biết việc này, vậy giải thích thế nào về bút phê của anh trên báo cáo ngày 12/3?" | Giai đoạn đối chiếu chứng cứ | Khi chưa có chứng cứ vững để đối chiếu |
+| Câu hỏi mở | "Anh hãy kể lại buổi họp ngày 15/3." | Đầu cuộc hỏi cung; khi cần thông tin mới | Khi cần xác nhận một chi tiết cụ thể |
+| Câu hỏi làm rõ | "Anh nói có ba người dự họp, cụ thể là những ai?" | Sau khi đã có lời trình bày tự do | Khi chưa để người bị hỏi trình bày hết |
+| Câu hỏi đóng | "Anh có ký vào văn bản này không?" | Khi cần xác nhận dứt khoát một tình tiết | Ở đầu cuộc hỏi cung |
+| Câu hỏi kiểm tra | "Anh nói không biết việc này, vậy giải thích thế nào về bút phê của anh trên báo cáo ngày 12/3?" | Giai đoạn đối chiếu chứng cứ | Khi chưa có chứng cứ vững để đối chiếu |
 
 ### 2. Các loại câu hỏi phải tránh
 
 | Loại | Ví dụ | Vì sao sai |
 |---|---|---|
-| **Câu hỏi gợi ý** | "Lúc đó anh đang ở nhà ông A phải không?" | Mớm cung; lời khai mất giá trị |
-| **Câu hỏi hai nội dung** | "Anh có biết và có đồng ý không?" | Không xác định được câu trả lời ứng với nội dung nào |
-| **Câu hỏi mang tính quy kết** | "Tại sao anh lại chiếm đoạt số tiền đó?" | Giả định sẵn kết luận; vi phạm nguyên tắc suy đoán vô tội |
-| **Câu hỏi mang tính đe dọa** | "Anh không khai thì sẽ còn nhiều người liên quan bị xử lý." | Thủ đoạn trái pháp luật |
-| **Câu hỏi hứa hẹn** | "Anh khai thì sẽ được xem xét cho tại ngoại." | Hứa hẹn ngoài thẩm quyền; có thể bị xem là thủ đoạn trái pháp luật |
-| **Câu hỏi dùng thuật ngữ pháp lý phức tạp** | "Anh có nhận thức được tính trái pháp luật của hành vi không?" | Người bị hỏi không hiểu đúng; câu trả lời không có giá trị |
+| Câu hỏi gợi ý | "Lúc đó anh đang ở nhà ông A phải không?" | Mớm cung; lời khai mất giá trị |
+| Câu hỏi hai nội dung | "Anh có biết và có đồng ý không?" | Không xác định được câu trả lời ứng với nội dung nào |
+| Câu hỏi mang tính quy kết | "Tại sao anh lại chiếm đoạt số tiền đó?" | Giả định sẵn kết luận; vi phạm nguyên tắc suy đoán vô tội |
+| Câu hỏi mang tính đe dọa | "Anh không khai thì sẽ còn nhiều người liên quan bị xử lý." | Thủ đoạn trái pháp luật |
+| Câu hỏi hứa hẹn | "Anh khai thì sẽ được xem xét cho tại ngoại." | Hứa hẹn ngoài thẩm quyền; có thể bị xem là thủ đoạn trái pháp luật |
+| Câu hỏi dùng thuật ngữ pháp lý phức tạp | "Anh có nhận thức được tính trái pháp luật của hành vi không?" | Người bị hỏi không hiểu đúng; câu trả lời không có giá trị |
 
 ### 3. Kỹ thuật làm rõ mâu thuẫn
 
@@ -202,23 +202,23 @@ BƯỚC 7. KHÔNG tranh luận, KHÔNG bình luận, KHÔNG kết luận trong
         biên bản. Việc đánh giá thuộc giai đoạn sau
 ```
 
-> **[BẮT BUỘC]** Điều tra viên **không được ghi nhận định của mình vào biên bản hỏi cung**. Biên bản chỉ ghi câu hỏi và câu trả lời. Các câu như "bị can khai báo không thành khẩn", "lời khai của bị can là bịa đặt" không được xuất hiện trong biên bản.
+> [BẮT BUỘC] Điều tra viên không được ghi nhận định của mình vào biên bản hỏi cung. Biên bản chỉ ghi câu hỏi và câu trả lời. Các câu như "bị can khai báo không thành khẩn", "lời khai của bị can là bịa đặt" không được xuất hiện trong biên bản.
 
 ### 4. Xử lý tình huống thường gặp
 
 | Tình huống | Cách xử lý |
 |---|---|
-| **Bị can im lặng, không trả lời** | Ghi vào biên bản việc đã đặt câu hỏi và việc bị can không trả lời. Giải thích quyền của họ và hậu quả pháp lý theo đúng quy định. Không gây áp lực. Tiếp tục các nội dung khác. Thu thập chứng cứ độc lập. |
-| **Bị can khai "không nhớ"** | Hỗ trợ nhớ lại bằng mốc thời gian, sự kiện liên quan, tài liệu. Nếu vẫn không nhớ, ghi vào biên bản. Không được coi "không nhớ" là thừa nhận. |
-| **Bị can thay đổi lời khai** | Ghi nhận lời khai mới đầy đủ. Hỏi lý do thay đổi và ghi nguyên văn. Không xóa, không sửa lời khai cũ. Kiểm tra lời khai nào phù hợp chứng cứ khác. |
-| **Bị can tố cáo bị bức cung ở lần trước** | Ghi nhận đầy đủ nội dung tố cáo. Báo cáo ngay Thủ trưởng Cơ quan điều tra. Thông báo cho Viện kiểm sát. Không tự giải quyết, không thuyết phục bị can rút tố cáo. |
-| **Bị can khai về tội phạm khác, người khác** | Ghi nhận đầy đủ. Báo cáo để xử lý theo thủ tục (mở rộng điều tra, kiến nghị khởi tố, tách vụ việc). |
-| **Bị can yêu cầu có người bào chữa mới khai** | Dừng hỏi cung, bảo đảm quyền bào chữa, bố trí lại thời gian. Ghi rõ vào biên bản. |
-| **Bị can có biểu hiện bệnh lý, tâm thần bất thường** | Dừng hỏi cung. Yêu cầu khám sức khỏe. Xem xét trưng cầu giám định pháp y tâm thần theo Điều 206 khoản 1 BLTTHS. |
-| **Bị can nhận tội ngay, nhận hết** | **Thận trọng đặc biệt.** Kiểm tra: có đúng là người thực hiện không; có nhận tội thay người khác không; có bị tác động không. Yêu cầu khai chi tiết những tình tiết chỉ người thực hiện mới biết, rồi kiểm chứng độc lập. |
-| **Bị can khai đồng phạm là người có chức vụ cao** | Ghi nhận đầy đủ, không bỏ sót. Báo cáo theo quy định. Thu thập chứng cứ độc lập trước khi mở rộng. |
-| **Bị can khóc, kích động, đòi tự sát** | Dừng hỏi cung. Bảo đảm an toàn. Thông báo cơ sở giam giữ. Ghi rõ vào biên bản. |
-| **Người bào chữa can thiệp liên tục, ngăn bị can trả lời** | Ghi nhận ý kiến của người bào chữa vào biên bản. Giải thích phạm vi quyền của người bào chữa theo Điều 73 BLTTHS. Nếu tiếp tục cản trở thì ghi rõ và báo cáo. Không được tự ý mời người bào chữa ra khỏi phòng. |
+| Bị can im lặng, không trả lời | Ghi vào biên bản việc đã đặt câu hỏi và việc bị can không trả lời. Giải thích quyền của họ và hậu quả pháp lý theo đúng quy định. Không gây áp lực. Tiếp tục các nội dung khác. Thu thập chứng cứ độc lập. |
+| Bị can khai "không nhớ" | Hỗ trợ nhớ lại bằng mốc thời gian, sự kiện liên quan, tài liệu. Nếu vẫn không nhớ, ghi vào biên bản. Không được coi "không nhớ" là thừa nhận. |
+| Bị can thay đổi lời khai | Ghi nhận lời khai mới đầy đủ. Hỏi lý do thay đổi và ghi nguyên văn. Không xóa, không sửa lời khai cũ. Kiểm tra lời khai nào phù hợp chứng cứ khác. |
+| Bị can tố cáo bị bức cung ở lần trước | Ghi nhận đầy đủ nội dung tố cáo. Báo cáo ngay Thủ trưởng Cơ quan điều tra. Thông báo cho Viện kiểm sát. Không tự giải quyết, không thuyết phục bị can rút tố cáo. |
+| Bị can khai về tội phạm khác, người khác | Ghi nhận đầy đủ. Báo cáo để xử lý theo thủ tục (mở rộng điều tra, kiến nghị khởi tố, tách vụ việc). |
+| Bị can yêu cầu có người bào chữa mới khai | Dừng hỏi cung, bảo đảm quyền bào chữa, bố trí lại thời gian. Ghi rõ vào biên bản. |
+| Bị can có biểu hiện bệnh lý, tâm thần bất thường | Dừng hỏi cung. Yêu cầu khám sức khỏe. Xem xét trưng cầu giám định pháp y tâm thần theo Điều 206 khoản 1 BLTTHS. |
+| Bị can nhận tội ngay, nhận hết | Thận trọng đặc biệt. Kiểm tra: có đúng là người thực hiện không; có nhận tội thay người khác không; có bị tác động không. Yêu cầu khai chi tiết những tình tiết chỉ người thực hiện mới biết, rồi kiểm chứng độc lập. |
+| Bị can khai đồng phạm là người có chức vụ cao | Ghi nhận đầy đủ, không bỏ sót. Báo cáo theo quy định. Thu thập chứng cứ độc lập trước khi mở rộng. |
+| Bị can khóc, kích động, đòi tự sát | Dừng hỏi cung. Bảo đảm an toàn. Thông báo cơ sở giam giữ. Ghi rõ vào biên bản. |
+| Người bào chữa can thiệp liên tục, ngăn bị can trả lời | Ghi nhận ý kiến của người bào chữa vào biên bản. Giải thích phạm vi quyền của người bào chữa theo Điều 73 BLTTHS. Nếu tiếp tục cản trở thì ghi rõ và báo cáo. Không được tự ý mời người bào chữa ra khỏi phòng. |
 
 ---
 
@@ -234,9 +234,9 @@ BƯỚC 7. KHÔNG tranh luận, KHÔNG bình luận, KHÔNG kết luận trong
 | Nội dung phức tạp, nhiều thuật ngữ, nhiều con số | Câu hỏi phải cụ thể, kèm tài liệu để đối chiếu |
 | Chuỗi hành vi kéo dài nhiều năm | Hỏi theo trục thời gian; dùng bảng mốc sự kiện |
 
-### 2. Ba nhóm câu hỏi cốt lõi
+### 2. Ba nhóm câu hỏi cơ bản
 
-**Nhóm A. Làm rõ thẩm quyền và nhiệm vụ**
+Nhóm A. Làm rõ thẩm quyền và nhiệm vụ
 
 - Chức vụ, nhiệm vụ cụ thể của anh tại thời điểm đó là gì?
 - Văn bản nào quy định nhiệm vụ đó?
@@ -244,7 +244,7 @@ BƯỚC 7. KHÔNG tranh luận, KHÔNG bình luận, KHÔNG kết luận trong
 - Ai là người thẩm định, ai tham mưu, ai quyết định?
 - Anh có quyền quyết định nội dung nào, phải báo cáo nội dung nào?
 
-**Nhóm B. Làm rõ nhận thức (yếu tố quyết định về lỗi)**
+Nhóm B. Làm rõ nhận thức (yếu tố quyết định về lỗi)
 
 - Trước khi ký văn bản này, anh đã đọc những tài liệu nào?
 - Anh đã nhận được báo cáo số ... ngày ... chưa? (đưa tài liệu có dấu đến)
@@ -255,7 +255,7 @@ BƯỚC 7. KHÔNG tranh luận, KHÔNG bình luận, KHÔNG kết luận trong
 - Trước đó đã có cảnh báo nào từ cơ quan kiểm tra, thanh tra chưa?
 - Anh đã chỉ đạo cấp dưới làm thế nào? (đưa thư điện tử, tin nhắn)
 
-**Nhóm C. Làm rõ lợi ích và dòng tiền**
+Nhóm C. Làm rõ lợi ích và dòng tiền
 
 - Khoản tiền chuyển vào tài khoản ngày ... là khoản gì? (đưa sao kê)
 - Tài sản này hình thành từ nguồn nào? Thu nhập của anh trong thời kỳ đó là bao nhiêu?
@@ -267,13 +267,13 @@ BƯỚC 7. KHÔNG tranh luận, KHÔNG bình luận, KHÔNG kết luận trong
 
 | Kỹ thuật | Cách làm |
 |---|---|
-| **Cho nhận dạng chữ ký, bút phê** | Đưa tài liệu, hỏi có phải chữ ký, chữ viết của họ không; ghi câu trả lời; nếu phủ nhận thì thu mẫu so sánh và trưng cầu giám định |
-| **Đối chiếu từng con số** | Đưa bảng số liệu, hỏi từng dòng; ghi rõ câu hỏi theo dòng nào của tài liệu nào, bút lục bao nhiêu |
-| **Dùng trục thời gian** | Đưa bảng mốc sự kiện, hỏi theo từng mốc |
-| **Dùng sơ đồ dòng tiền** | Đưa sơ đồ, đề nghị giải thích từng giao dịch |
-| **Dùng chính tài liệu do bị can lập** | Đối chiếu lời khai hiện tại với văn bản do chính họ ký trước đây |
+| Cho nhận dạng chữ ký, bút phê | Đưa tài liệu, hỏi có phải chữ ký, chữ viết của họ không; ghi câu trả lời; nếu phủ nhận thì thu mẫu so sánh và trưng cầu giám định |
+| Đối chiếu từng con số | Đưa bảng số liệu, hỏi từng dòng; ghi rõ câu hỏi theo dòng nào của tài liệu nào, bút lục bao nhiêu |
+| Dùng trục thời gian | Đưa bảng mốc sự kiện, hỏi theo từng mốc |
+| Dùng sơ đồ dòng tiền | Đưa sơ đồ, đề nghị giải thích từng giao dịch |
+| Dùng chính tài liệu do bị can lập | Đối chiếu lời khai hiện tại với văn bản do chính họ ký trước đây |
 
-> **[BẮT BUỘC]** Mỗi tài liệu công bố trong hỏi cung phải được **ghi rõ vào biên bản**: tên tài liệu, số hiệu, ngày, bút lục. Biên bản chỉ ghi "Điều tra viên công bố một số tài liệu" là không xác định được đã công bố gì, làm mất giá trị của phần hỏi đáp đó.
+> [BẮT BUỘC] Mỗi tài liệu công bố trong hỏi cung phải được ghi rõ vào biên bản: tên tài liệu, số hiệu, ngày, bút lục. Biên bản chỉ ghi "Điều tra viên công bố một số tài liệu" là không xác định được đã công bố gì, làm mất giá trị của phần hỏi đáp đó.
 
 ---
 
@@ -283,8 +283,8 @@ BƯỚC 7. KHÔNG tranh luận, KHÔNG bình luận, KHÔNG kết luận trong
 
 | Tiêu chí | Hỏi cung bị can | Lấy lời khai người làm chứng, bị hại |
 |---|---|---|
-| Nghĩa vụ khai báo | **Không buộc** phải khai chống lại mình | **Có nghĩa vụ khai báo trung thực**; từ chối khai báo, khai báo gian dối thì chịu trách nhiệm hình sự |
-| Nội dung giải thích bắt buộc | Quyền và nghĩa vụ theo Điều 60 BLTTHS | Quyền, nghĩa vụ và **trách nhiệm hình sự khi từ chối khai báo, khai báo gian dối** |
+| Nghĩa vụ khai báo | Không buộc phải khai chống lại mình | Có nghĩa vụ khai báo trung thực; từ chối khai báo, khai báo gian dối thì chịu trách nhiệm hình sự |
+| Nội dung giải thích bắt buộc | Quyền và nghĩa vụ theo Điều 60 BLTTHS | Quyền, nghĩa vụ và trách nhiệm hình sự khi từ chối khai báo, khai báo gian dối |
 | Trọng tâm | Làm rõ hành vi và lỗi | Làm rõ sự việc đã quan sát được và nguồn nhận thức |
 | Rủi ro chính | Bức cung, mớm cung | Mớm cung, nhiễu ký ức, bị tác động từ bên ngoài |
 
@@ -292,27 +292,27 @@ BƯỚC 7. KHÔNG tranh luận, KHÔNG bình luận, KHÔNG kết luận trong
 
 | Kỹ thuật | Nội dung |
 |---|---|
-| **Lấy lời khai sớm** | Càng sớm càng ít bị tác động và ít quên chi tiết |
-| **Cách ly** | Lấy riêng từng người; không để ngồi chờ cùng nhau; không để trao đổi |
-| **Trình bày tự do trước** | Để họ kể hết theo cách của họ trước khi đặt câu hỏi |
-| **Ghi nguyên văn** | Ghi đúng từ ngữ họ dùng, kể cả khi không chính xác về pháp lý |
-| **Làm rõ nguồn nhận thức** | Trực tiếp thấy, nghe, hay được kể lại; khoảng cách, góc nhìn, ánh sáng, thời lượng, có bị che chắn không |
-| **Kiểm tra khả năng quan sát** | Thị lực, thính lực; có đeo kính không; có uống rượu không |
-| **Không đọc lời khai người khác** | Tuyệt đối không cho biết người khác đã khai gì |
-| **Không đưa ảnh trước khi nhận dạng** | Để không làm nhiễu kết quả nhận dạng sau này |
-| **Ghi âm, ghi hình** | Khi lời khai có ý nghĩa quyết định |
-| **Hỏi về quan hệ** | Quan hệ với bị can, bị hại, người làm chứng khác; có mâu thuẫn, có lợi ích gì |
+| Lấy lời khai sớm | Càng sớm càng ít bị tác động và ít quên chi tiết |
+| Cách ly | Lấy riêng từng người; không để ngồi chờ cùng nhau; không để trao đổi |
+| Trình bày tự do trước | Để họ kể hết theo cách của họ trước khi đặt câu hỏi |
+| Ghi nguyên văn | Ghi đúng từ ngữ họ dùng, kể cả khi không chính xác về pháp lý |
+| Làm rõ nguồn nhận thức | Trực tiếp thấy, nghe, hay được kể lại; khoảng cách, góc nhìn, ánh sáng, thời lượng, có bị che chắn không |
+| Kiểm tra khả năng quan sát | Thị lực, thính lực; có đeo kính không; có uống rượu không |
+| Không đọc lời khai người khác | Không cho biết nội dung lời khai của người khác |
+| Không đưa ảnh trước khi nhận dạng | Để không làm nhiễu kết quả nhận dạng sau này |
+| Ghi âm, ghi hình | Khi lời khai là chứng cứ chủ yếu của vụ án |
+| Hỏi về quan hệ | Quan hệ với bị can, bị hại, người làm chứng khác; có mâu thuẫn, có lợi ích gì |
 
 ### 3. Lấy lời khai bị hại trong vụ án đặc thù
 
 | Loại vụ án | Yêu cầu riêng |
 |---|---|
-| **Xâm hại tình dục** | Người cùng giới lấy lời khai nếu có thể; lấy một lần đầy đủ, có ghi hình; phòng thân thiện; có thể mời chuyên gia tâm lý; bảo mật tuyệt đối; không đối chất trực tiếp với bị can |
-| **Bị hại là người chưa thành niên** | Bắt buộc có người đại diện; xem Phần 17 |
-| **Bị hại có nhược điểm về tâm thần, thể chất** | Có người đại diện; xem xét trưng cầu giám định về khả năng nhận thức, khai báo theo Điều 206 khoản 1 BLTTHS |
-| **Bị hại trong án kinh tế là nhà đầu tư, người gửi tiền** | Dùng biểu mẫu thống nhất; làm rõ số tiền, thời điểm, chứng từ, yêu cầu bồi thường; có thể ủy thác điều tra |
-| **Bị hại là pháp nhân** | Lấy lời khai người đại diện theo pháp luật; kèm văn bản chứng minh thẩm quyền đại diện |
-| **Bị hại là người nước ngoài** | Bắt buộc có người phiên dịch; lưu ý thủ tục thông báo cho cơ quan ngoại giao |
+| Xâm hại tình dục | Người cùng giới lấy lời khai nếu có thể; lấy một lần đầy đủ, có ghi hình; phòng thân thiện; có thể mời chuyên gia tâm lý; bảo đảm bí mật thông tin; không đối chất trực tiếp với bị can |
+| Bị hại là người chưa thành niên | Bắt buộc có người đại diện; xem Phần 17 |
+| Bị hại có nhược điểm về tâm thần, thể chất | Có người đại diện; xem xét trưng cầu giám định về khả năng nhận thức, khai báo theo Điều 206 khoản 1 BLTTHS |
+| Bị hại trong án kinh tế là nhà đầu tư, người gửi tiền | Dùng biểu mẫu thống nhất; làm rõ số tiền, thời điểm, chứng từ, yêu cầu bồi thường; có thể ủy thác điều tra |
+| Bị hại là pháp nhân | Lấy lời khai người đại diện theo pháp luật; kèm văn bản chứng minh thẩm quyền đại diện |
+| Bị hại là người nước ngoài | Bắt buộc có người phiên dịch; lưu ý thủ tục thông báo cho cơ quan ngoại giao |
 
 ---
 
@@ -320,13 +320,13 @@ BƯỚC 7. KHÔNG tranh luận, KHÔNG bình luận, KHÔNG kết luận trong
 
 ### 1. Điều kiện và thủ tục
 
-Xem **Phần 09 mục V**. Các điểm then chốt:
+Xem Phần 09 mục V. Các điểm then chốt:
 
-- Chỉ đối chất khi **đã tiến hành các biện pháp điều tra khác mà chưa giải quyết được mâu thuẫn**.
-- Phải **thông báo trước cho Viện kiểm sát** để cử Kiểm sát viên; Kiểm sát viên phải có mặt, nếu vắng thì ghi rõ vào biên bản.
-- Phải **giải thích trách nhiệm hình sự** cho người làm chứng, bị hại tham gia đối chất.
-- Bắt đầu bằng việc **hỏi về mối quan hệ** giữa những người tham gia.
-- **Chỉ sau khi những người tham gia đối chất đã khai xong mới được nhắc lại lời khai trước đó của họ.**
+- Chỉ đối chất khi đã tiến hành các biện pháp điều tra khác mà chưa giải quyết được mâu thuẫn.
+- Phải thông báo trước cho Viện kiểm sát để cử Kiểm sát viên; Kiểm sát viên phải có mặt, nếu vắng thì ghi rõ vào biên bản.
+- Phải giải thích trách nhiệm hình sự cho người làm chứng, bị hại tham gia đối chất.
+- Bắt đầu bằng việc hỏi về mối quan hệ giữa những người tham gia.
+- Chỉ sau khi những người tham gia đối chất đã khai xong mới được nhắc lại lời khai trước đó của họ.
 
 ### 2. Kỹ thuật tiến hành
 
@@ -358,7 +358,7 @@ BƯỚC 10. Đọc biên bản, ký từng trang, ghi giờ kết thúc
 | Gây tổn thương cho bị hại | Bị hại là người chưa thành niên, bị hại trong án xâm hại tình dục | Không đối chất; dùng biện pháp khác |
 | Tiết lộ chứng cứ cho bên kia | Công bố chứng cứ trong đối chất là cho cả hai bên biết | Chỉ công bố chứng cứ đã cân nhắc kỹ |
 
-> **[BẮT BUỘC]** Phải có **báo cáo đề xuất đối chất** nêu rõ các biện pháp đã tiến hành, mâu thuẫn còn lại, đánh giá rủi ro, được Thủ trưởng hoặc Phó Thủ trưởng Cơ quan điều tra thông qua trước khi tiến hành.
+> [BẮT BUỘC] Phải có báo cáo đề xuất đối chất nêu rõ các biện pháp đã tiến hành, mâu thuẫn còn lại, đánh giá rủi ro, được Thủ trưởng hoặc Phó Thủ trưởng Cơ quan điều tra thông qua trước khi tiến hành.
 
 ---
 
@@ -366,16 +366,16 @@ BƯỚC 10. Đọc biên bản, ký từng trang, ghi giờ kết thúc
 
 ### 1. Mười quy tắc ghi biên bản hỏi cung, lấy lời khai
 
-1. Ghi **giờ bắt đầu và giờ kết thúc**; nếu có nghỉ giữa giờ thì ghi cả thời gian nghỉ.
-2. Ghi đầy đủ **họ tên, chức vụ, giấy tờ** của mọi người có mặt.
-3. Ghi **nội dung giải thích quyền, nghĩa vụ** và việc người được hỏi đã hiểu.
-4. Ghi **từng câu hỏi và từng câu trả lời**, không tóm lược làm mất ý.
-5. Ghi **nguyên văn** từ ngữ người được hỏi sử dụng.
-6. Ghi rõ **tài liệu nào được công bố**, số hiệu, ngày, bút lục.
-7. Ghi **ý kiến, khiếu nại** của người được hỏi và của người bào chữa; không được từ chối ghi.
-8. **Không ghi nhận định, đánh giá** của Điều tra viên.
-9. **Không tẩy xóa**; sửa bằng cách gạch một đường, ghi nội dung đúng bên cạnh, có chữ ký xác nhận tại chỗ sửa.
-10. **Ký vào từng trang**; ghi tổng số trang ở cuối.
+1. Ghi giờ bắt đầu và giờ kết thúc; nếu có nghỉ giữa giờ thì ghi cả thời gian nghỉ.
+2. Ghi đầy đủ họ tên, chức vụ, giấy tờ của mọi người có mặt.
+3. Ghi nội dung giải thích quyền, nghĩa vụ và việc người được hỏi đã hiểu.
+4. Ghi từng câu hỏi và từng câu trả lời, không tóm lược làm mất ý.
+5. Ghi nguyên văn từ ngữ người được hỏi sử dụng.
+6. Ghi rõ tài liệu nào được công bố, số hiệu, ngày, bút lục.
+7. Ghi ý kiến, khiếu nại của người được hỏi và của người bào chữa; không được từ chối ghi.
+8. Không ghi nhận định, đánh giá của Điều tra viên.
+9. Không tẩy xóa; sửa bằng cách gạch một đường, ghi nội dung đúng bên cạnh, có chữ ký xác nhận tại chỗ sửa.
+10. Ký vào từng trang; ghi tổng số trang ở cuối.
 
 ### 2. Xử lý khi người được hỏi không ký
 
@@ -396,7 +396,7 @@ BƯỚC 10. Đọc biên bản, ký từng trang, ghi giờ kết thúc
 | Bảo quản | Như vật chứng; có sổ theo dõi; mỗi lần sử dụng lập biên bản |
 | Sự thống nhất với biên bản | Nội dung biên bản phải thống nhất với dữ liệu ghi âm, ghi hình |
 
-> **[CẢNH BÁO]** Khi dữ liệu ghi âm, ghi hình **không khớp với biên bản**, dữ liệu được tin cậy hơn và biên bản bị mất giá trị. Trong trường hợp nghiêm trọng có thể bị xem xét là hành vi làm sai lệch hồ sơ vụ án. Vì vậy phải ghi biên bản trung thực, đầy đủ, không được "làm gọn" nội dung.
+> [CẢNH BÁO] Khi dữ liệu ghi âm, ghi hình không khớp với biên bản, dữ liệu được tin cậy hơn và biên bản bị mất giá trị. Trong trường hợp nghiêm trọng có thể bị xem xét là hành vi làm sai lệch hồ sơ vụ án. Vì vậy phải ghi biên bản trung thực, đầy đủ, không được "làm gọn" nội dung.
 
 ---
 
@@ -417,7 +417,7 @@ BƯỚC 10. Đọc biên bản, ký từng trang, ghi giờ kết thúc
 | Dùng lời nhận tội làm chứng cứ duy nhất | Tòa án tuyên không có tội | Thu thập chứng cứ độc lập kiểm chứng |
 | Không ghi nhận đơn kêu oan, khiếu nại của bị can | Vi phạm nghiêm trọng; có thể bị xem xét trách nhiệm | Ghi nhận đầy đủ, báo cáo ngay, thông báo Viện kiểm sát |
 | Lấy lời khai nhiều người cùng lúc, không cách ly | Lời khai bị nhiễu, mất giá trị độc lập | Lấy riêng từng người |
-| Đọc lời khai người khác cho người đang được hỏi | Mớm cung | Tuyệt đối không thực hiện |
+| Đọc lời khai người khác cho người đang được hỏi | Mớm cung | Không thực hiện trong mọi trường hợp |
 | Đối chất khi chưa dùng hết các biện pháp khác | Vi phạm Điều 189 BLTTHS; có thể gây tác dụng ngược | Lập báo cáo đề xuất, nêu các biện pháp đã tiến hành |
 | Nhắc lại lời khai trước ngay khi bắt đầu đối chất | Mớm cung; mất giá trị đối chất | Tuân thủ đúng thứ tự tại Điều 189 BLTTHS |
 | Để bị hại là người chưa thành niên đối chất trực tiếp với bị can | Gây tổn thương; vi phạm nguyên tắc bảo vệ | Dùng biện pháp ngăn cách hoặc biện pháp khác |

@@ -13,16 +13,16 @@ Thư mục này chứa bản dùng để in của Sổ tay Điều tra viên, tr
 |---|---|
 | Khổ giấy | A4 (210 mm × 297 mm) |
 | Lề trang | Trái 3 cm, phải 2 cm, trên 2 cm, dưới 2 cm |
-| Phông chữ | Times New Roman, cỡ 14 cho phần nội dung |
+| Phông chữ | Times New Roman, cỡ 14 thống nhất cho nội dung, bảng biểu, mục lục và số trang |
 | Giãn dòng | 1,15 dòng |
 | Lùi đầu dòng | 1 cm |
 | Căn lề | Đều hai bên |
 | Số trang | Đặt giữa theo chiều ngang, trên lề trên, không hiển thị ở trang đầu |
-| Tiêu đề phần | In đậm, màu đen, mỗi phần bắt đầu ở một trang mới |
-| Bảng biểu | Có đường kẻ đầy đủ, chữ cỡ 11, dòng tiêu đề in đậm và lặp lại khi bảng sang trang |
-| Sơ đồ | Phông Courier New cỡ 9 để giữ đúng khung và đường nối |
-| Tổng số trang | 384 trang |
-| Mục lục | 328 dòng, có số trang thật |
+| Tiêu đề phần | In đậm, màu đen, mỗi phần bắt đầu ở một trang mới; thân bài không dùng in đậm, in nghiêng |
+| Bảng biểu | Có đường kẻ đầy đủ, chữ cỡ 14, dòng tiêu đề in đậm và lặp lại khi bảng sang trang |
+| Sơ đồ | Phụ lục F có hai hình thức: bản mô tả bằng lời cỡ 14 và bản sơ đồ khối bằng phông Courier New cỡ 9 để giữ đúng khung và đường nối |
+| Tổng số trang | 471 trang |
+| Mục lục | 337 dòng, có số trang thật |
 
 ## Lưu ý khi in
 

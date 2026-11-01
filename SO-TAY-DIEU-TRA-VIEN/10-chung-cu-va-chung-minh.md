@@ -21,41 +21,41 @@ Khi điều tra, truy tố và xét xử vụ án hình sự, cơ quan có thẩ
 
 | Nhóm | Nội dung phải chứng minh |
 |---|---|
-| **1** | **Có hành vi phạm tội xảy ra hay không**, thời gian, địa điểm và những tình tiết khác của hành vi phạm tội |
-| **2** | **Ai là người thực hiện hành vi phạm tội**; có lỗi hay không có lỗi, do cố ý hay vô ý; có năng lực trách nhiệm hình sự hay không; mục đích, động cơ phạm tội |
-| **3** | Những **tình tiết giảm nhẹ, tăng nặng** trách nhiệm hình sự của bị can, bị cáo và **đặc điểm về nhân thân** của bị can, bị cáo |
-| **4** | **Tính chất và mức độ thiệt hại** do hành vi phạm tội gây ra |
-| **5** | **Nguyên nhân và điều kiện phạm tội** |
-| **6** | Những tình tiết khác liên quan đến việc **loại trừ trách nhiệm hình sự, miễn trách nhiệm hình sự, miễn hình phạt** |
+| 1 | Có hành vi phạm tội xảy ra hay không, thời gian, địa điểm và những tình tiết khác của hành vi phạm tội |
+| 2 | Ai là người thực hiện hành vi phạm tội; có lỗi hay không có lỗi, do cố ý hay vô ý; có năng lực trách nhiệm hình sự hay không; mục đích, động cơ phạm tội |
+| 3 | Những tình tiết giảm nhẹ, tăng nặng trách nhiệm hình sự của bị can, bị cáo và đặc điểm về nhân thân của bị can, bị cáo |
+| 4 | Tính chất và mức độ thiệt hại do hành vi phạm tội gây ra |
+| 5 | Nguyên nhân và điều kiện phạm tội |
+| 6 | Những tình tiết khác liên quan đến việc loại trừ trách nhiệm hình sự, miễn trách nhiệm hình sự, miễn hình phạt |
 
 ### 2. Bảng chuyển hóa sáu nhóm vấn đề thành việc cần làm
 
 | Nhóm | Câu hỏi cụ thể | Nguồn chứng cứ thường dùng |
 |---|---|---|
-| 1 | Hành vi gì? Xảy ra khi nào, ở đâu? Thực hiện bằng cách nào, công cụ gì? Diễn biến từng bước? | Khám nghiệm hiện trường, vật chứng, dữ liệu điện tử, lời khai, tài liệu, camera |
-| 2 | Ai thực hiện? Ai chủ mưu, ai thực hành, ai giúp sức, ai xúi giục? Biết gì tại thời điểm thực hiện? Mong muốn điều gì? Có bị bệnh tâm thần không? | Lời khai, dữ liệu liên lạc, tài liệu thể hiện nhận thức, giám định tâm thần, hồ sơ cán bộ |
-| 3 | Nhân thân thế nào? Tiền án, tiền sự? Thành khẩn khai báo? Đã bồi thường? Hoàn cảnh gia đình? Có thành tích, khen thưởng? | Phiếu tra cứu tiền án tiền sự, lý lịch, xác nhận của chính quyền, cơ quan, tài liệu bồi thường |
-| 4 | Thiệt hại cụ thể bao nhiêu? Ai bị thiệt hại? Phương pháp tính thiệt hại? | Kết luận giám định, kết luận định giá, tài liệu kế toán, chứng từ, hợp đồng |
-| 5 | Vì sao hành vi xảy ra được? Lỗ hổng quản lý nào? Ai có trách nhiệm quản lý mà buông lỏng? | Quy chế nội bộ, biên bản kiểm tra, kết luận thanh tra, lời khai |
-| 6 | Có phòng vệ chính đáng, tình thế cấp thiết, sự kiện bất ngờ? Có thuộc trường hợp miễn trách nhiệm hình sự? | Toàn bộ chứng cứ, đặc biệt là chứng cứ do bị can, người bào chữa cung cấp |
+| 1 | Hành vi phạm tội; thời gian, địa điểm xảy ra; phương thức, thủ đoạn và công cụ, phương tiện sử dụng; diễn biến từng bước | Khám nghiệm hiện trường, vật chứng, dữ liệu điện tử, lời khai, tài liệu, camera |
+| 2 | Người thực hiện hành vi; vai trò chủ mưu, thực hành, giúp sức, xúi giục của từng người; nhận thức của họ tại thời điểm thực hiện; mục đích, động cơ; năng lực trách nhiệm hình sự | Lời khai, dữ liệu liên lạc, tài liệu thể hiện nhận thức, giám định tâm thần, hồ sơ cán bộ |
+| 3 | Nhân thân người phạm tội; tiền án, tiền sự; thái độ khai báo; việc bồi thường thiệt hại; hoàn cảnh gia đình; thành tích, khen thưởng | Phiếu tra cứu tiền án tiền sự, lý lịch, xác nhận của chính quyền, cơ quan, tài liệu bồi thường |
+| 4 | Mức thiệt hại cụ thể; người bị thiệt hại; phương pháp xác định thiệt hại | Kết luận giám định, kết luận định giá, tài liệu kế toán, chứng từ, hợp đồng |
+| 5 | Nguyên nhân và điều kiện phát sinh hành vi phạm tội; sơ hở, thiếu sót trong công tác quản lý; trách nhiệm của người được giao quản lý | Quy chế nội bộ, biên bản kiểm tra, kết luận thanh tra, lời khai |
+| 6 | Các tình tiết loại trừ tính chất nguy hiểm cho xã hội của hành vi gồm phòng vệ chính đáng, tình thế cấp thiết, sự kiện bất ngờ; căn cứ miễn trách nhiệm hình sự | Toàn bộ chứng cứ, đặc biệt là chứng cứ do bị can, người bào chữa cung cấp |
 
-> **[CẢNH BÁO]** Nhóm 5 (nguyên nhân và điều kiện phạm tội) là nhóm bị bỏ qua nhiều nhất trong thực tiễn, nhưng lại là cơ sở để kiến nghị khắc phục và là nội dung Viện kiểm sát thường yêu cầu bổ sung trong án kinh tế, tham nhũng.
+> [CẢNH BÁO] Nhóm 5 (nguyên nhân và điều kiện phạm tội) là nhóm bị bỏ qua nhiều nhất trong thực tiễn, nhưng lại là cơ sở để kiến nghị khắc phục và là nội dung Viện kiểm sát thường yêu cầu bổ sung trong án kinh tế, tham nhũng.
 
 ### 3. Những vấn đề phải chứng minh đối với pháp nhân (Điều 441 BLTTHS)
 
 Khi tiến hành tố tụng đối với pháp nhân bị buộc tội, ngoài những vấn đề chung, phải chứng minh:
 
-1. **Có hành vi phạm tội xảy ra hay không**, thời gian, địa điểm và những tình tiết khác của hành vi phạm tội thuộc trách nhiệm hình sự của pháp nhân theo quy định của Bộ luật Hình sự.
-2. **Lỗi của pháp nhân, lỗi của cá nhân là thành viên của pháp nhân.**
-3. **Tính chất và mức độ thiệt hại** do hành vi phạm tội của pháp nhân gây ra.
-4. Những **tình tiết giảm nhẹ, tăng nặng** trách nhiệm hình sự và tình tiết khác liên quan đến miễn hình phạt.
-5. **Nguyên nhân và điều kiện phạm tội.**
+1. Có hành vi phạm tội xảy ra hay không, thời gian, địa điểm và những tình tiết khác của hành vi phạm tội thuộc trách nhiệm hình sự của pháp nhân theo quy định của Bộ luật Hình sự.
+2. Lỗi của pháp nhân, lỗi của cá nhân là thành viên của pháp nhân.
+3. Tính chất và mức độ thiệt hại do hành vi phạm tội của pháp nhân gây ra.
+4. Những tình tiết giảm nhẹ, tăng nặng trách nhiệm hình sự và tình tiết khác liên quan đến miễn hình phạt.
+5. Nguyên nhân và điều kiện phạm tội.
 
 Chi tiết xem Phần 16.
 
 ### 4. Bảng đối chiếu cấu thành tội phạm với chứng cứ
 
-Đây là công cụ quan trọng nhất của Điều tra viên. Phải lập ngay sau khi khởi tố và cập nhật liên tục.
+Bảng này là công cụ theo dõi cơ bản của Điều tra viên, được lập ngay sau khi khởi tố vụ án và cập nhật thường xuyên trong suốt quá trình điều tra.
 
 | Dấu hiệu cấu thành theo điều luật | Nội dung cần chứng minh | Chứng cứ đã có (bút lục) | Chứng cứ còn thiếu | Biện pháp thu thập |
 |---|---|---|---|---|
@@ -76,25 +76,25 @@ Chi tiết xem Phần 16.
 
 ### 1. Định nghĩa (Điều 86 BLTTHS)
 
-> **Chứng cứ là những gì có thật, được thu thập theo trình tự, thủ tục do Bộ luật này quy định, được dùng làm căn cứ để xác định có hay không có hành vi phạm tội, người thực hiện hành vi phạm tội và những tình tiết khác có ý nghĩa trong việc giải quyết vụ án.**
+> Chứng cứ là những gì có thật, được thu thập theo trình tự, thủ tục do Bộ luật này quy định, được dùng làm căn cứ để xác định có hay không có hành vi phạm tội, người thực hiện hành vi phạm tội và những tình tiết khác có ý nghĩa trong việc giải quyết vụ án.
 
 ### 2. Ba thuộc tính
 
 | Thuộc tính | Nội dung | Câu hỏi kiểm tra | Hệ quả khi thiếu |
 |---|---|---|---|
-| **Tính khách quan** (có thật) | Tồn tại độc lập với ý thức của người thu thập; không phải suy đoán, nhận định, giả thuyết | Đây là sự việc thực tế hay là suy luận của Điều tra viên? | Không phải chứng cứ |
-| **Tính hợp pháp** | Được thu thập theo đúng trình tự, thủ tục do BLTTHS quy định; từ nguồn luật định; do người có thẩm quyền thu thập | Ai thu thập? Theo trình tự nào? Có biên bản đúng mẫu, đủ thành phần không? | **Không có giá trị pháp lý**, bị loại trừ |
-| **Tính liên quan** | Có mối liên hệ với vấn đề phải chứng minh trong vụ án | Chứng cứ này chứng minh điều gì trong sáu nhóm vấn đề tại Điều 85? | Không được dùng, làm rối hồ sơ |
+| Tính khách quan (có thật) | Tồn tại độc lập với ý thức của người thu thập; không phải suy đoán, nhận định, giả thuyết | Phân định giữa sự việc thực tế và suy luận của Điều tra viên | Không phải chứng cứ |
+| Tính hợp pháp | Được thu thập theo đúng trình tự, thủ tục do BLTTHS quy định; từ nguồn luật định; do người có thẩm quyền thu thập | Chủ thể thu thập; trình tự, thủ tục đã áp dụng; biên bản đúng mẫu và đủ thành phần | Không có giá trị pháp lý, bị loại trừ |
+| Tính liên quan | Có mối liên hệ với vấn đề phải chứng minh trong vụ án | Nội dung mà chứng cứ chứng minh trong sáu nhóm vấn đề tại Điều 85 | Không được dùng, làm rối hồ sơ |
 
 ### 3. Nguyên tắc loại trừ chứng cứ (Điều 87 khoản 2 BLTTHS)
 
-> **[BẮT BUỘC]** **Những gì có thật nhưng không được thu thập theo trình tự, thủ tục do Bộ luật này quy định thì không có giá trị pháp lý và không được dùng làm căn cứ để giải quyết vụ án hình sự.**
+> [BẮT BUỘC] Những gì có thật nhưng không được thu thập theo trình tự, thủ tục do Bộ luật này quy định thì không có giá trị pháp lý và không được dùng làm căn cứ để giải quyết vụ án hình sự.
 
-Đây là quy định quan trọng nhất về chứng cứ. Ý nghĩa thực tiễn:
+Quy định này ràng buộc toàn bộ hoạt động thu thập chứng cứ, với các hệ quả thực tiễn sau:
 
-- **Sự thật không cứu được thủ tục sai.** Một gói ma túy thật, một bộ sổ sách thật, một đoạn ghi âm thật, nếu thu thập sai thủ tục thì vẫn bị loại trừ.
-- **Không có cơ chế khắc phục ngược.** Không thể lập lại biên bản, bổ sung chữ ký, mời người chứng kiến ký sau. Hành vi đó là làm sai lệch hồ sơ vụ án.
-- **Hướng xử lý khi phát hiện chứng cứ bị thu thập sai thủ tục:** thu thập lại bằng cách hợp pháp nếu còn có thể (khám xét lại với lệnh hợp lệ, lấy lời khai lại với đủ thành phần), hoặc tìm chứng cứ độc lập khác chứng minh cùng nội dung.
+- Tính xác thực của tài liệu, đồ vật không khắc phục được vi phạm về thủ tục thu thập; vật chứng, tài liệu có thật nhưng được thu thập không đúng trình tự, thủ tục luật định vẫn bị loại trừ khỏi hệ thống chứng cứ.
+- Pháp luật không quy định cơ chế khắc phục sau đối với vi phạm thủ tục thu thập chứng cứ; việc lập lại biên bản, bổ sung chữ ký hoặc mời người chứng kiến ký sau thời điểm tiến hành hoạt động điều tra cấu thành hành vi làm sai lệch hồ sơ vụ án.
+- Hướng xử lý khi phát hiện chứng cứ bị thu thập sai thủ tục: thu thập lại bằng cách hợp pháp nếu còn có thể (khám xét lại với lệnh hợp lệ, lấy lời khai lại với đủ thành phần), hoặc tìm chứng cứ độc lập khác chứng minh cùng nội dung.
 
 ### 4. Danh mục các vi phạm thường dẫn đến loại trừ chứng cứ
 
@@ -119,19 +119,19 @@ Chi tiết xem Phần 16.
 
 | STT | Nguồn | Điều luật chi tiết |
 |---|---|---|
-| 1 | **Vật chứng** | Điều 89, Điều 90, Điều 106 |
-| 2 | **Lời khai, lời trình bày** | Điều 91 đến Điều 98 |
-| 3 | **Dữ liệu điện tử** | Điều 99 |
-| 4 | **Kết luận giám định, định giá tài sản** | Điều 100, Điều 101 |
-| 5 | **Biên bản trong hoạt động khởi tố, điều tra, truy tố, xét xử, thi hành án** | Điều 102 |
-| 6 | **Kết quả thực hiện ủy thác tư pháp và hợp tác quốc tế khác** | Điều 103 |
-| 7 | **Các tài liệu, đồ vật khác** | Điều 104 |
+| 1 | Vật chứng | Điều 89, Điều 90, Điều 106 |
+| 2 | Lời khai, lời trình bày | Điều 91 đến Điều 98 |
+| 3 | Dữ liệu điện tử | Điều 99 |
+| 4 | Kết luận giám định, định giá tài sản | Điều 100, Điều 101 |
+| 5 | Biên bản trong hoạt động khởi tố, điều tra, truy tố, xét xử, thi hành án | Điều 102 |
+| 6 | Kết quả thực hiện ủy thác tư pháp và hợp tác quốc tế khác | Điều 103 |
+| 7 | Các tài liệu, đồ vật khác | Điều 104 |
 
-> **[CẢNH BÁO]** Danh mục bảy nguồn là **danh mục đóng**. Thông tin không thuộc bảy nguồn này không phải chứng cứ. Ví dụ: báo cáo tổng hợp của Điều tra viên, bản nhận định của chuyên gia không qua trình tự trưng cầu giám định, thông tin từ mạng xã hội chưa được thu thập theo thủ tục về dữ liệu điện tử.
+> [CẢNH BÁO] Danh mục bảy nguồn là danh mục đóng. Thông tin không thuộc bảy nguồn này không phải chứng cứ. Ví dụ: báo cáo tổng hợp của Điều tra viên, bản nhận định của chuyên gia không qua trình tự trưng cầu giám định, thông tin từ mạng xã hội chưa được thu thập theo thủ tục về dữ liệu điện tử.
 
 ### 1. Vật chứng (Điều 89 BLTTHS)
 
-> **Vật chứng là vật được dùng làm công cụ, phương tiện phạm tội; vật mang dấu vết tội phạm; vật là đối tượng của tội phạm; tiền hoặc vật khác có giá trị chứng minh tội phạm và người phạm tội hoặc có ý nghĩa trong việc giải quyết vụ án.**
+> Vật chứng là vật được dùng làm công cụ, phương tiện phạm tội; vật mang dấu vết tội phạm; vật là đối tượng của tội phạm; tiền hoặc vật khác có giá trị chứng minh tội phạm và người phạm tội hoặc có ý nghĩa trong việc giải quyết vụ án.
 
 Năm loại vật chứng:
 
@@ -156,42 +156,42 @@ Năm loại vật chứng:
 | Người chứng kiến | Điều 97 | Trình bày những tình tiết mà họ đã chứng kiến trong hoạt động tố tụng |
 | Bị can, bị cáo | Điều 98 | Trình bày những tình tiết của vụ án |
 
-**Quy tắc đặc biệt về lời nhận tội (Điều 98 khoản 2 BLTTHS):**
+Quy tắc đặc biệt về lời nhận tội (Điều 98 khoản 2 BLTTHS):
 
-> **[BẮT BUỘC]** **Lời nhận tội của bị can, bị cáo chỉ có thể được coi là chứng cứ nếu phù hợp với những chứng cứ khác của vụ án. Không được dùng lời nhận tội của bị can, bị cáo làm chứng cứ duy nhất để buộc tội, kết tội.**
+> [BẮT BUỘC] Lời nhận tội của bị can, bị cáo chỉ có thể được coi là chứng cứ nếu phù hợp với những chứng cứ khác của vụ án. Không được dùng lời nhận tội của bị can, bị cáo làm chứng cứ duy nhất để buộc tội, kết tội.
 
-Hệ quả thực tiễn: dù bị can nhận tội hoàn toàn, vẫn phải thu thập chứng cứ độc lập. Hồ sơ chỉ có lời nhận tội và các biên bản thủ tục là hồ sơ không đủ căn cứ buộc tội.
+Hệ quả thực tiễn là ngay cả khi bị can nhận tội đầy đủ, Cơ quan điều tra vẫn phải thu thập chứng cứ độc lập để kiểm chứng; hồ sơ chỉ gồm lời nhận tội và các biên bản thủ tục là hồ sơ không đủ căn cứ buộc tội.
 
 ### 3. Dữ liệu điện tử (Điều 99 BLTTHS)
 
-**Khái niệm:** Dữ liệu điện tử là **ký hiệu, chữ viết, chữ số, hình ảnh, âm thanh hoặc dạng tương tự được tạo ra, lưu trữ, truyền đi hoặc nhận được bởi phương tiện điện tử**.
+Khái niệm: Dữ liệu điện tử là ký hiệu, chữ viết, chữ số, hình ảnh, âm thanh hoặc dạng tương tự được tạo ra, lưu trữ, truyền đi hoặc nhận được bởi phương tiện điện tử.
 
-**Nguồn thu thập:** Phương tiện điện tử, mạng máy tính, mạng viễn thông, trên đường truyền và các nguồn điện tử khác.
+Nguồn thu thập: Phương tiện điện tử, mạng máy tính, mạng viễn thông, trên đường truyền và các nguồn điện tử khác.
 
-**Bốn yếu tố xác định giá trị chứng cứ:**
+Bốn yếu tố xác định giá trị chứng cứ:
 
-1. **Cách thức khởi tạo, lưu trữ hoặc truyền gửi** dữ liệu điện tử.
-2. **Cách thức bảo đảm và duy trì tính toàn vẹn** của dữ liệu điện tử.
-3. **Cách thức xác định người khởi tạo.**
-4. **Các yếu tố phù hợp khác.**
+1. Cách thức khởi tạo, lưu trữ hoặc truyền gửi dữ liệu điện tử.
+2. Cách thức bảo đảm và duy trì tính toàn vẹn của dữ liệu điện tử.
+3. Cách thức xác định người khởi tạo.
+4. Các yếu tố phù hợp khác.
 
-Chi tiết kỹ thuật thu thập, bảo quản, đánh giá dữ liệu điện tử xem **Phần 15**.
+Chi tiết kỹ thuật thu thập, bảo quản, đánh giá dữ liệu điện tử xem Phần 15.
 
 ### 4. Kết luận giám định, kết luận định giá tài sản (Điều 100, Điều 101 BLTTHS)
 
-Xem **Phần 11**.
+Xem Phần 11.
 
 ### 5. Biên bản trong hoạt động tố tụng (Điều 102 BLTTHS)
 
-Những tình tiết được ghi trong biên bản bắt người, khám xét, khám nghiệm hiện trường, khám nghiệm tử thi, đối chất, nhận dạng, nhận biết giọng nói, thực nghiệm điều tra, biên bản phiên tòa và biên bản về các hoạt động tố tụng khác tiến hành theo quy định của Bộ luật này **có thể được coi là chứng cứ**.
+Những tình tiết được ghi trong biên bản bắt người, khám xét, khám nghiệm hiện trường, khám nghiệm tử thi, đối chất, nhận dạng, nhận biết giọng nói, thực nghiệm điều tra, biên bản phiên tòa và biên bản về các hoạt động tố tụng khác tiến hành theo quy định của Bộ luật này có thể được coi là chứng cứ.
 
 ### 6. Kết quả thực hiện ủy thác tư pháp và hợp tác quốc tế khác (Điều 103 BLTTHS)
 
-Kết quả thực hiện ủy thác tư pháp và hợp tác quốc tế khác do cơ quan có thẩm quyền của nước ngoài cung cấp **có thể được coi là chứng cứ** nếu phù hợp với chứng cứ khác của vụ án. Chi tiết xem **Phần 18**.
+Kết quả thực hiện ủy thác tư pháp và hợp tác quốc tế khác do cơ quan có thẩm quyền của nước ngoài cung cấp có thể được coi là chứng cứ nếu phù hợp với chứng cứ khác của vụ án. Chi tiết xem Phần 18.
 
 ### 7. Các tài liệu, đồ vật khác (Điều 104 BLTTHS)
 
-Những tình tiết liên quan đến vụ án ghi trong tài liệu, đồ vật do cơ quan, tổ chức, cá nhân cung cấp **có thể được coi là chứng cứ**. Trường hợp tài liệu, đồ vật này có đặc điểm quy định tại Điều 89 BLTTHS thì được coi là vật chứng.
+Những tình tiết liên quan đến vụ án ghi trong tài liệu, đồ vật do cơ quan, tổ chức, cá nhân cung cấp có thể được coi là chứng cứ. Trường hợp tài liệu, đồ vật này có đặc điểm quy định tại Điều 89 BLTTHS thì được coi là vật chứng.
 
 ---
 
@@ -199,7 +199,7 @@ Những tình tiết liên quan đến vụ án ghi trong tài liệu, đồ v�
 
 ### 1. Thẩm quyền và phương thức
 
-**Cơ quan có thẩm quyền tiến hành tố tụng** thu thập chứng cứ bằng cách:
+Cơ quan có thẩm quyền tiến hành tố tụng thu thập chứng cứ bằng cách:
 
 - Triệu tập, hỏi cung, lấy lời khai.
 - Trưng cầu giám định, yêu cầu định giá tài sản.
@@ -210,21 +210,21 @@ Những tình tiết liên quan đến vụ án ghi trong tài liệu, đồ v�
 
 ### 2. Chứng cứ do người bào chữa, người tham gia tố tụng cung cấp
 
-> **[BẮT BUỘC]** Người bào chữa, bị can, bị cáo, bị hại, người tham gia tố tụng khác, cơ quan, tổ chức hoặc bất cứ cá nhân nào đều có thể **đưa ra chứng cứ, tài liệu, đồ vật, dữ liệu điện tử và trình bày những vấn đề có liên quan** đến vụ án.
+> [BẮT BUỘC] Người bào chữa, bị can, bị cáo, bị hại, người tham gia tố tụng khác, cơ quan, tổ chức hoặc bất cứ cá nhân nào đều có thể đưa ra chứng cứ, tài liệu, đồ vật, dữ liệu điện tử và trình bày những vấn đề có liên quan đến vụ án.
 
-**Nghĩa vụ của Cơ quan điều tra:**
+Nghĩa vụ của Cơ quan điều tra:
 
-- **Tiếp nhận** chứng cứ, tài liệu, đồ vật, dữ liệu điện tử do người bào chữa và người tham gia tố tụng cung cấp.
-- **Lập biên bản giao nhận** và **kiểm tra, đánh giá** theo quy định.
-- Trường hợp không chấp nhận thì phải **có văn bản nêu rõ lý do**.
+- Tiếp nhận chứng cứ, tài liệu, đồ vật, dữ liệu điện tử do người bào chữa và người tham gia tố tụng cung cấp.
+- Lập biên bản giao nhận và kiểm tra, đánh giá theo quy định.
+- Trường hợp không chấp nhận thì phải có văn bản nêu rõ lý do.
 
-> **[CẢNH BÁO]** Từ chối tiếp nhận hoặc tiếp nhận mà không lập biên bản giao nhận tài liệu do người bào chữa cung cấp là vi phạm quyền bào chữa, là nguồn khiếu nại và kiến nghị thường gặp. Phải lập biên bản giao nhận, đánh bút lục và đưa vào hồ sơ dù đánh giá tài liệu đó không có giá trị.
+> [CẢNH BÁO] Từ chối tiếp nhận hoặc tiếp nhận mà không lập biên bản giao nhận tài liệu do người bào chữa cung cấp là vi phạm quyền bào chữa, là nguồn khiếu nại và kiến nghị thường gặp. Phải lập biên bản giao nhận, đánh bút lục và đưa vào hồ sơ dù đánh giá tài liệu đó không có giá trị.
 
 ### 3. Yêu cầu cơ quan, tổ chức, cá nhân cung cấp tài liệu
 
 Theo Điều 168 BLTTHS, cơ quan, tổ chức, cá nhân có trách nhiệm thực hiện yêu cầu, quyết định của Cơ quan điều tra, Viện kiểm sát. Trường hợp không thực hiện, tùy tính chất, mức độ có thể bị xử lý theo quy định của pháp luật, trong đó có thể xem xét dấu hiệu tội từ chối khai báo, từ chối cung cấp tài liệu hoặc tội không thi hành án, tội che giấu tội phạm tùy từng trường hợp cụ thể.
 
-Kỹ năng soạn văn bản yêu cầu xem **Phần 05 mục VI.5**.
+Kỹ năng soạn văn bản yêu cầu xem Phần 05 mục VI.5.
 
 ---
 
@@ -232,8 +232,8 @@ Kỹ năng soạn văn bản yêu cầu xem **Phần 05 mục VI.5**.
 
 ### 1. Quy định
 
-- **Mỗi chứng cứ** phải được kiểm tra, đánh giá để xác định **tính hợp pháp, xác thực và liên quan** đến vụ án. Việc xác định những chứng cứ thu thập được phải **bảo đảm đủ để giải quyết vụ án hình sự**.
-- Người có thẩm quyền tiến hành tố tụng trong phạm vi nhiệm vụ, quyền hạn của mình phải kiểm tra, đánh giá **đầy đủ, khách quan, toàn diện** mọi chứng cứ đã thu thập được về vụ án.
+- Mỗi chứng cứ phải được kiểm tra, đánh giá để xác định tính hợp pháp, xác thực và liên quan đến vụ án. Việc xác định những chứng cứ thu thập được phải bảo đảm đủ để giải quyết vụ án hình sự.
+- Người có thẩm quyền tiến hành tố tụng trong phạm vi nhiệm vụ, quyền hạn của mình phải kiểm tra, đánh giá đầy đủ, khách quan, toàn diện mọi chứng cứ đã thu thập được về vụ án.
 
 ### 2. Quy trình đánh giá từng chứng cứ
 
@@ -268,26 +268,26 @@ BƯỚC 4. ĐÁNH GIÁ TRONG TỔNG THỂ
 
 | Phân loại | Định nghĩa | Lưu ý sử dụng |
 |---|---|---|
-| **Chứng cứ buộc tội** | Chứng minh có tội phạm, có người thực hiện, tình tiết tăng nặng | Phải được kiểm tra nghiêm ngặt nhất |
-| **Chứng cứ gỡ tội** | Chứng minh không có tội phạm, không phải người đó thực hiện, tình tiết giảm nhẹ | **Bắt buộc phải thu thập**, không được bỏ qua |
-| **Chứng cứ trực tiếp** | Tự mình chứng minh được vấn đề cần chứng minh | Ví dụ: camera ghi lại hành vi; lời khai người chứng kiến trực tiếp |
-| **Chứng cứ gián tiếp** | Chỉ chứng minh được tình tiết trung gian, phải kết hợp mới suy ra kết luận | Phải có hệ thống nhiều chứng cứ gián tiếp liên kết chặt chẽ, không có mắt đứt đoạn |
-| **Chứng cứ gốc** | Thu được từ nguồn đầu tiên | Ưu tiên thu thập |
-| **Chứng cứ sao** | Qua trung gian | Phải xác định nguồn gốc, đối chiếu với bản gốc |
+| Chứng cứ buộc tội | Chứng minh có tội phạm, có người thực hiện, tình tiết tăng nặng | Phải được kiểm tra nghiêm ngặt nhất |
+| Chứng cứ gỡ tội | Chứng minh không có tội phạm, không phải người đó thực hiện, tình tiết giảm nhẹ | Bắt buộc phải thu thập, không được bỏ qua |
+| Chứng cứ trực tiếp | Tự mình chứng minh được vấn đề cần chứng minh | Ví dụ: camera ghi lại hành vi; lời khai người chứng kiến trực tiếp |
+| Chứng cứ gián tiếp | Chỉ chứng minh được tình tiết trung gian, phải kết hợp mới suy ra kết luận | Phải có hệ thống nhiều chứng cứ gián tiếp liên kết chặt chẽ, không có mắt đứt đoạn |
+| Chứng cứ gốc | Thu được từ nguồn đầu tiên | Ưu tiên thu thập |
+| Chứng cứ sao | Qua trung gian | Phải xác định nguồn gốc, đối chiếu với bản gốc |
 
 ### 4. Nguyên tắc đánh giá hệ thống chứng cứ gián tiếp
 
-Trong án kinh tế, tham nhũng, chứng cứ trực tiếp rất hiếm. Việc kết tội thường dựa trên hệ thống chứng cứ gián tiếp. Nguyên tắc:
+Trong án kinh tế, tham nhũng, chứng cứ trực tiếp chiếm tỷ lệ thấp, việc chứng minh chủ yếu dựa trên hệ thống chứng cứ gián tiếp theo các nguyên tắc sau:
 
 | Nguyên tắc | Nội dung |
 |---|---|
-| **Tính đầy đủ** | Hệ thống chứng cứ phải loại trừ được mọi giả thuyết hợp lý khác ngoài giả thuyết buộc tội |
-| **Tính liên kết** | Các chứng cứ phải liên kết thành chuỗi không có mắt đứt đoạn |
-| **Tính nhất quán** | Không có chứng cứ nào mâu thuẫn mà chưa giải thích được |
-| **Tính độc lập của nguồn** | Các chứng cứ nên đến từ nhiều nguồn độc lập, không cùng xuất phát từ một lời khai |
-| **Loại trừ cách giải thích khác** | Phải chủ động đặt ra và loại trừ các cách giải thích vô tội cho từng tình tiết |
+| Tính đầy đủ | Hệ thống chứng cứ phải loại trừ được mọi giả thuyết hợp lý khác ngoài giả thuyết buộc tội |
+| Tính liên kết | Các chứng cứ phải liên kết thành chuỗi không có mắt đứt đoạn |
+| Tính nhất quán | Không có chứng cứ nào mâu thuẫn mà chưa giải thích được |
+| Tính độc lập của nguồn | Các chứng cứ nên đến từ nhiều nguồn độc lập, không cùng xuất phát từ một lời khai |
+| Loại trừ cách giải thích khác | Phải chủ động đặt ra và loại trừ các cách giải thích vô tội cho từng tình tiết |
 
-> **[BẮT BUỘC]** Phương pháp kiểm tra bắt buộc: tự mình đặt câu hỏi **"nếu tôi là người bào chữa, tôi sẽ tấn công điểm nào"** và viết ra tất cả các điểm yếu. Sau đó khắc phục từng điểm trước khi kết thúc điều tra.
+> [BẮT BUỘC] Trước khi kết thúc điều tra, Điều tra viên phải tự rà soát hồ sơ theo hướng xác định những nội dung mà người bào chữa có căn cứ để phản bác, lập danh mục các điểm yếu của hệ thống chứng cứ và khắc phục từng điểm.
 
 ### 5. Xử lý mâu thuẫn trong chứng cứ
 
@@ -299,7 +299,7 @@ Trong án kinh tế, tham nhũng, chứng cứ trực tiếp rất hiếm. Việ
 | Mâu thuẫn giữa tài liệu kế toán và thực tế | Tổ chức kiểm kê thực tế, đối chiếu với chứng từ gốc, trưng cầu giám định |
 | Mâu thuẫn giữa lời khai bị can và lời nhận tội trước đó | Làm rõ hoàn cảnh của lần khai trước; kiểm tra dữ liệu ghi âm, ghi hình; nếu có dấu hiệu bức cung phải báo cáo ngay |
 
-> **[BẮT BUỘC]** **Mọi mâu thuẫn phải được giải quyết hoặc được giải thích trong kết luận điều tra.** Mâu thuẫn bị bỏ qua là lý do trả hồ sơ, và khi bị người bào chữa nêu tại phiên tòa sẽ gây ấn tượng rất xấu về chất lượng điều tra.
+> [BẮT BUỘC] Mọi mâu thuẫn phải được giải quyết hoặc được giải thích trong kết luận điều tra. Mâu thuẫn không được giải quyết là căn cứ để Viện kiểm sát trả hồ sơ điều tra bổ sung và làm giảm giá trị chứng minh của hồ sơ khi được người bào chữa nêu tại phiên tòa.
 
 ---
 
@@ -309,35 +309,35 @@ Trong án kinh tế, tham nhũng, chứng cứ trực tiếp rất hiếm. Việ
 
 | Giai đoạn vụ án | Người quyết định |
 |---|---|
-| Vụ án được đình chỉ ở giai đoạn **điều tra** | Cơ quan điều tra, cơ quan được giao nhiệm vụ tiến hành một số hoạt động điều tra |
-| Vụ án được đình chỉ ở giai đoạn **truy tố** | Viện kiểm sát |
-| Vụ án được đình chỉ ở giai đoạn **chuẩn bị xét xử** | Chánh án Tòa án |
-| Vụ án **đã đưa ra xét xử** | Hội đồng xét xử |
+| Vụ án được đình chỉ ở giai đoạn điều tra | Cơ quan điều tra, cơ quan được giao nhiệm vụ tiến hành một số hoạt động điều tra |
+| Vụ án được đình chỉ ở giai đoạn truy tố | Viện kiểm sát |
+| Vụ án được đình chỉ ở giai đoạn chuẩn bị xét xử | Chánh án Tòa án |
+| Vụ án đã đưa ra xét xử | Hội đồng xét xử |
 
-Việc thi hành quyết định về xử lý vật chứng phải được **ghi vào biên bản**.
+Việc thi hành quyết định về xử lý vật chứng phải được ghi vào biên bản.
 
 ### 2. Ba hướng xử lý vật chứng
 
 | Loại vật chứng | Cách xử lý |
 |---|---|
-| Công cụ, phương tiện phạm tội; vật cấm tàng trữ, lưu hành | **Tịch thu, nộp ngân sách nhà nước hoặc tiêu hủy** |
-| Tiền bạc hoặc tài sản **do phạm tội mà có** | **Tịch thu, nộp ngân sách nhà nước** |
-| Vật chứng **không có giá trị hoặc không sử dụng được** | **Tịch thu và tiêu hủy** |
+| Công cụ, phương tiện phạm tội; vật cấm tàng trữ, lưu hành | Tịch thu, nộp ngân sách nhà nước hoặc tiêu hủy |
+| Tiền bạc hoặc tài sản do phạm tội mà có | Tịch thu, nộp ngân sách nhà nước |
+| Vật chứng không có giá trị hoặc không sử dụng được | Tịch thu và tiêu hủy |
 
 ### 3. Bốn quyền trong quá trình điều tra, truy tố, xét xử
 
 Trong quá trình điều tra, truy tố, xét xử, cơ quan, người có thẩm quyền có quyền:
 
-1. **Trả lại ngay tài sản** đã thu giữ, tạm giữ **nhưng không phải là vật chứng** cho chủ sở hữu hoặc người quản lý hợp pháp.
-2. **Trả lại ngay vật chứng** cho chủ sở hữu hoặc người quản lý hợp pháp nếu xét thấy **không ảnh hưởng đến việc xử lý vụ án và thi hành án**.
-3. Vật chứng thuộc loại **mau hỏng hoặc khó bảo quản** thì có thể được **bán** theo quy định của pháp luật; trường hợp không bán được thì **tiêu hủy**.
-4. Vật chứng là **động vật hoang dã và thực vật ngoại lai** thì **ngay sau khi có kết luận giám định phải giao cho cơ quan quản lý chuyên ngành** có thẩm quyền xử lý theo quy định.
+1. Trả lại ngay tài sản đã thu giữ, tạm giữ nhưng không phải là vật chứng cho chủ sở hữu hoặc người quản lý hợp pháp.
+2. Trả lại ngay vật chứng cho chủ sở hữu hoặc người quản lý hợp pháp nếu xét thấy không ảnh hưởng đến việc xử lý vụ án và thi hành án.
+3. Vật chứng thuộc loại mau hỏng hoặc khó bảo quản thì có thể được bán theo quy định của pháp luật; trường hợp không bán được thì tiêu hủy.
+4. Vật chứng là động vật hoang dã và thực vật ngoại lai thì ngay sau khi có kết luận giám định phải giao cho cơ quan quản lý chuyên ngành có thẩm quyền xử lý theo quy định.
 
 ### 4. Tranh chấp về quyền sở hữu vật chứng
 
-Trường hợp có tranh chấp về quyền sở hữu đối với vật chứng thì **giải quyết theo quy định của pháp luật về tố tụng dân sự**.
+Trường hợp có tranh chấp về quyền sở hữu đối với vật chứng thì giải quyết theo quy định của pháp luật về tố tụng dân sự.
 
-> **[CẢNH BÁO]** Đây là tình huống phổ biến trong án kinh tế: nhiều người cùng đòi quyền đối với tài sản đang bị thu giữ. Điều tra viên **không có thẩm quyền giải quyết tranh chấp sở hữu**. Hướng xử lý: tiếp tục quản lý tài sản, ghi nhận đầy đủ yêu cầu của các bên vào hồ sơ, và nêu rõ trong kết luận điều tra để Tòa án xem xét.
+> [CẢNH BÁO] Đây là tình huống phổ biến trong án kinh tế: nhiều người cùng đòi quyền đối với tài sản đang bị thu giữ. Điều tra viên không có thẩm quyền giải quyết tranh chấp sở hữu. Hướng xử lý: tiếp tục quản lý tài sản, ghi nhận đầy đủ yêu cầu của các bên vào hồ sơ, và nêu rõ trong kết luận điều tra để Tòa án xem xét.
 
 ### 5. Danh mục kiểm tra việc quản lý vật chứng của vụ án
 
@@ -360,11 +360,21 @@ Trường hợp có tranh chấp về quyền sở hữu đối với vật ch�
 
 ### 1. Bảng tổng hợp chứng cứ của vụ án
 
-Đây là tài liệu nội bộ quan trọng nhất của Điều tra viên, là cơ sở để viết kết luận điều tra.
+Đây là tài liệu nội bộ cơ bản của Điều tra viên và là cơ sở để xây dựng bản kết luận điều tra.
 
-| STT | Chứng cứ | Nguồn (Điều 87) | Bút lục | Chứng minh vấn đề gì | Đánh giá hợp pháp | Đánh giá xác thực | Mâu thuẫn với chứng cứ nào | Ghi chú |
-|---|---|---|---|---|---|---|---|---|
-| | | | | | | | | |
+Bảng được lập theo chiều dọc để in vừa khổ A4. Mỗi chứng cứ lập thành một khối gồm chín nội dung sau:
+
+| Cột | Nội dung ghi |
+|---|---|
+| 1. STT | |
+| 2. Chứng cứ | |
+| 3. Nguồn (Điều 87) | |
+| 4. Bút lục | |
+| 5. Chứng minh vấn đề gì | |
+| 6. Đánh giá hợp pháp | |
+| 7. Đánh giá xác thực | |
+| 8. Mâu thuẫn với chứng cứ nào | |
+| 9. Ghi chú | |
 
 ### 2. Bảng chứng cứ theo từng bị can
 

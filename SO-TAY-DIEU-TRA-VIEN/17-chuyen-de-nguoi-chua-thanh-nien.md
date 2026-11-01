@@ -6,13 +6,13 @@
 
 ## I. CĂN CỨ PHÁP LÝ
 
-- **Luật Tư pháp người chưa thành niên số 59/2024/QH15**, được Quốc hội thông qua ngày 30/11/2024, gồm **10 chương, 179 điều**, **có hiệu lực từ ngày 01/01/2026**; riêng Điều 139 và khoản 1, khoản 2 Điều 162 có hiệu lực từ ngày 01/01/2028. [MỚI 2026]
-- Bộ luật Hình sự năm 2015: Điều 12 về tuổi chịu trách nhiệm hình sự; **Chương XII, Điều 90 đến Điều 107** về những quy định đối với người dưới 18 tuổi phạm tội.
-- Bộ luật Tố tụng hình sự năm 2015: **Chương XXVIII, Điều 413 đến Điều 430** về thủ tục tố tụng đối với người dưới 18 tuổi.
+- Luật Tư pháp người chưa thành niên số 59/2024/QH15, được Quốc hội thông qua ngày 30/11/2024, gồm 10 chương, 179 điều, có hiệu lực từ ngày 01/01/2026; riêng Điều 139 và khoản 1, khoản 2 Điều 162 có hiệu lực từ ngày 01/01/2028. [MỚI 2026]
+- Bộ luật Hình sự năm 2015: Điều 12 về tuổi chịu trách nhiệm hình sự; Chương XII, Điều 90 đến Điều 107 về những quy định đối với người dưới 18 tuổi phạm tội.
+- Bộ luật Tố tụng hình sự năm 2015: Chương XXVIII, Điều 413 đến Điều 430 về thủ tục tố tụng đối với người dưới 18 tuổi.
 - Luật Trẻ em năm 2016.
 - Công ước của Liên hợp quốc về quyền trẻ em.
 
-> **[CẦN ĐỐI CHIẾU]** Luật Tư pháp người chưa thành niên năm 2024 là **luật chuyên biệt**, thiết lập hệ thống tư pháp riêng cho người chưa thành niên và thay thế, điều chỉnh nhiều nội dung trước đây quy định tại Chương XXVIII BLTTHS và Chương XII BLHS. Đây là văn bản mới, mới có hiệu lực từ ngày 01/01/2026, thực tiễn áp dụng còn nhiều vướng mắc. **Bắt buộc** phải tra toàn văn Luật số 59/2024/QH15 và các văn bản hướng dẫn trước khi thực hiện bất kỳ thủ tục nào đối với người chưa thành niên. Nội dung Phần này chỉ mang tính định hướng nhận biết và không thay thế việc tra cứu văn bản gốc.
+> [CẦN ĐỐI CHIẾU] Luật Tư pháp người chưa thành niên năm 2024 là luật chuyên biệt, thiết lập hệ thống tư pháp riêng cho người chưa thành niên và thay thế, điều chỉnh nhiều nội dung trước đây quy định tại Chương XXVIII BLTTHS và Chương XII BLHS. Đây là văn bản mới, mới có hiệu lực từ ngày 01/01/2026, thực tiễn áp dụng còn nhiều vướng mắc. Bắt buộc phải tra toàn văn Luật số 59/2024/QH15 và các văn bản hướng dẫn trước khi thực hiện bất kỳ thủ tục nào đối với người chưa thành niên. Nội dung Phần này chỉ mang tính định hướng nhận biết và không thay thế việc tra cứu văn bản gốc.
 
 ---
 
@@ -22,19 +22,19 @@
 
 | Nguyên tắc | Nội dung |
 |---|---|
-| **Bảo đảm lợi ích tốt nhất của người chưa thành niên** | Mọi quyết định, hoạt động tố tụng phải xem xét trước hết lợi ích tốt nhất của người chưa thành niên |
-| **Ưu tiên xử lý chuyển hướng** | Khi có đủ điều kiện, ưu tiên áp dụng biện pháp xử lý chuyển hướng thay cho việc xử lý theo thủ tục hình sự thông thường |
-| **Hạn chế tối đa việc tước tự do** | Giữ người, bắt, tạm giữ, tạm giam là biện pháp **cuối cùng**, chỉ áp dụng khi không còn biện pháp nào khác phù hợp |
-| **Bảo đảm thủ tục thân thiện** | Môi trường, cách thức, ngôn ngữ tiến hành tố tụng phải phù hợp với lứa tuổi, mức độ phát triển |
-| **Bảo đảm bí mật cá nhân** | Giữ bí mật thông tin về người chưa thành niên; hạn chế việc công khai |
+| Bảo đảm lợi ích tốt nhất của người chưa thành niên | Mọi quyết định, hoạt động tố tụng phải xem xét trước hết lợi ích tốt nhất của người chưa thành niên |
+| Ưu tiên xử lý chuyển hướng | Khi có đủ điều kiện, ưu tiên áp dụng biện pháp xử lý chuyển hướng thay cho việc xử lý theo thủ tục hình sự thông thường |
+| Hạn chế tối đa việc tước tự do | Giữ người, bắt, tạm giữ, tạm giam là biện pháp cuối cùng, chỉ áp dụng khi không còn biện pháp nào khác phù hợp |
+| Bảo đảm thủ tục thân thiện | Môi trường, cách thức, ngôn ngữ tiến hành tố tụng phải phù hợp với lứa tuổi, mức độ phát triển |
+| Bảo đảm bí mật cá nhân | Giữ bí mật thông tin về người chưa thành niên; hạn chế việc công khai |
 
 ### 2. Nguyên tắc xử lý đối với người dưới 18 tuổi phạm tội (Điều 91 BLHS)
 
-- Việc xử lý người dưới 18 tuổi phạm tội phải bảo đảm **lợi ích tốt nhất** của họ và chủ yếu nhằm **mục đích giáo dục, giúp đỡ họ sửa chữa sai lầm, phát triển lành mạnh, trở thành người có ích cho xã hội**.
-- Việc truy cứu trách nhiệm hình sự người dưới 18 tuổi phạm tội **chỉ trong trường hợp cần thiết** và phải căn cứ vào những đặc điểm về nhân thân của họ, tính chất nguy hiểm cho xã hội của hành vi phạm tội và yêu cầu của việc phòng ngừa tội phạm.
-- **Không xử phạt tù chung thân hoặc tử hình** đối với người dưới 18 tuổi phạm tội.
-- Tòa án **chỉ áp dụng hình phạt tù có thời hạn** đối với người dưới 18 tuổi phạm tội **khi xét thấy các hình phạt và biện pháp giáo dục khác không có tác dụng răn đe, phòng ngừa**.
-- **Án đã tuyên đối với người chưa đủ 16 tuổi phạm tội thì không tính để xác định tái phạm hoặc tái phạm nguy hiểm.**
+- Việc xử lý người dưới 18 tuổi phạm tội phải bảo đảm lợi ích tốt nhất của họ và chủ yếu nhằm mục đích giáo dục, giúp đỡ họ sửa chữa sai lầm, phát triển lành mạnh, trở thành người có ích cho xã hội.
+- Việc truy cứu trách nhiệm hình sự người dưới 18 tuổi phạm tội chỉ trong trường hợp cần thiết và phải căn cứ vào những đặc điểm về nhân thân của họ, tính chất nguy hiểm cho xã hội của hành vi phạm tội và yêu cầu của việc phòng ngừa tội phạm.
+- Không xử phạt tù chung thân hoặc tử hình đối với người dưới 18 tuổi phạm tội.
+- Tòa án chỉ áp dụng hình phạt tù có thời hạn đối với người dưới 18 tuổi phạm tội khi xét thấy các hình phạt và biện pháp giáo dục khác không có tác dụng răn đe, phòng ngừa.
+- Án đã tuyên đối với người chưa đủ 16 tuổi phạm tội thì không tính để xác định tái phạm hoặc tái phạm nguy hiểm.
 
 ---
 
@@ -44,13 +44,13 @@
 
 | Tuổi | Phạm vi chịu trách nhiệm hình sự |
 |---|---|
-| **Từ đủ 16 tuổi trở lên** | Phải chịu trách nhiệm hình sự về **mọi tội phạm**, trừ những tội phạm mà Bộ luật Hình sự có quy định khác |
-| **Từ đủ 14 tuổi đến dưới 16 tuổi** | Chỉ phải chịu trách nhiệm hình sự về **tội phạm rất nghiêm trọng, tội phạm đặc biệt nghiêm trọng** quy định tại một trong các điều thuộc danh mục luật định |
-| **Dưới 14 tuổi** | **Không phải chịu trách nhiệm hình sự** |
+| Từ đủ 16 tuổi trở lên | Phải chịu trách nhiệm hình sự về mọi tội phạm, trừ những tội phạm mà Bộ luật Hình sự có quy định khác |
+| Từ đủ 14 tuổi đến dưới 16 tuổi | Chỉ phải chịu trách nhiệm hình sự về tội phạm rất nghiêm trọng, tội phạm đặc biệt nghiêm trọng quy định tại một trong các điều thuộc danh mục luật định |
+| Dưới 14 tuổi | Không phải chịu trách nhiệm hình sự |
 
 ### 2. Danh mục tội danh áp dụng với người từ đủ 14 tuổi đến dưới 16 tuổi
 
-Theo Điều 12 khoản 2 BLHS, gồm các điều: **123, 134, 141, 142, 143, 144, 150, 151, 168, 169, 170, 171, 173, 178, 248, 249, 250, 251, 252, 265, 266, 286, 287, 289, 290, 299, 303 và 304**.
+Theo Điều 12 khoản 2 BLHS, gồm các điều: 123, 134, 141, 142, 143, 144, 150, 151, 168, 169, 170, 171, 173, 178, 248, 249, 250, 251, 252, 265, 266, 286, 287, 289, 290, 299, 303 và 304.
 
 | Điều | Tội danh |
 |---|---|
@@ -83,24 +83,24 @@ Theo Điều 12 khoản 2 BLHS, gồm các điều: **123, 134, 141, 142, 143, 1
 | 303 | Phá hủy công trình, cơ sở, phương tiện quan trọng về an ninh quốc gia |
 | 304 | Chế tạo, tàng trữ, vận chuyển, sử dụng, mua bán trái phép hoặc chiếm giữ vũ khí quân dụng, phương tiện kỹ thuật quân sự |
 
-> **[CẦN ĐỐI CHIẾU]** Danh mục này có thể đã được điều chỉnh bởi Luật số 12/2017/QH14 và Luật số 86/2025/QH15. Tra bản hợp nhất hiện hành trước khi áp dụng.
+> [CẦN ĐỐI CHIẾU] Danh mục này có thể đã được điều chỉnh bởi Luật số 12/2017/QH14 và Luật số 86/2025/QH15. Tra bản hợp nhất hiện hành trước khi áp dụng.
 
 ### 3. Xác định tuổi: việc đầu tiên phải làm
 
-> **[BẮT BUỘC]** Việc xác định chính xác **ngày, tháng, năm sinh** là việc **đầu tiên và bắt buộc** khi có dấu hiệu người thực hiện hành vi là người chưa thành niên. Xác định sai tuổi dẫn đến hai hậu quả nghiêm trọng trái ngược: truy cứu trách nhiệm hình sự người chưa đến tuổi, hoặc bỏ lọt tội phạm.
+> [BẮT BUỘC] Việc xác định chính xác ngày, tháng, năm sinh là việc đầu tiên và bắt buộc khi có dấu hiệu người thực hiện hành vi là người chưa thành niên. Xác định sai tuổi dẫn đến hai hậu quả nghiêm trọng trái ngược: truy cứu trách nhiệm hình sự người chưa đến tuổi, hoặc bỏ lọt tội phạm.
 
-**Thứ tự nguồn xác định tuổi:**
+Thứ tự nguồn xác định tuổi:
 
 1. Giấy khai sinh (bản chính hoặc bản sao hợp pháp).
 2. Sổ đăng ký khai sinh tại cơ quan đăng ký hộ tịch.
 3. Dữ liệu trong Cơ sở dữ liệu quốc gia về dân cư; thẻ căn cước.
 4. Sổ hộ khẩu, giấy tờ hộ tịch khác, hồ sơ học sinh.
 5. Lời khai của cha, mẹ, người thân thích, người biết việc; tài liệu của cơ sở y tế nơi sinh.
-6. **Trưng cầu giám định** để xác định tuổi, theo Điều 206 khoản 2 BLTTHS. Đây là **trường hợp bắt buộc phải trưng cầu giám định** khi không có tài liệu để xác định chính xác tuổi hoặc có nghi ngờ về tính xác thực của những tài liệu đó.
+6. Trưng cầu giám định để xác định tuổi, theo Điều 206 khoản 2 BLTTHS. Đây là trường hợp bắt buộc phải trưng cầu giám định khi không có tài liệu để xác định chính xác tuổi hoặc có nghi ngờ về tính xác thực của những tài liệu đó.
 
-**Nguyên tắc khi không xác định được chính xác tuổi:** áp dụng theo hướng **có lợi cho người bị buộc tội**, tức là xác định ở mức tuổi thấp nhất trong khoảng có thể.
+Nguyên tắc khi không xác định được chính xác tuổi: áp dụng theo hướng có lợi cho người bị buộc tội, tức là xác định ở mức tuổi thấp nhất trong khoảng có thể.
 
-> **[BẮT BUỘC]** Phải lưu **bản sao hợp pháp giấy khai sinh hoặc tài liệu hộ tịch tương đương** trong hồ sơ vụ án. Chỉ căn cứ lời khai về tuổi là thiếu sót nghiêm trọng.
+> [BẮT BUỘC] Phải lưu bản sao hợp pháp giấy khai sinh hoặc tài liệu hộ tịch tương đương trong hồ sơ vụ án. Chỉ căn cứ lời khai về tuổi là thiếu sót nghiêm trọng.
 
 ---
 
@@ -108,43 +108,43 @@ Theo Điều 12 khoản 2 BLHS, gồm các điều: **123, 134, 141, 142, 143, 1
 
 ### 1. Bản chất
 
-**Xử lý chuyển hướng** là cơ chế cho phép cơ quan có thẩm quyền **không áp dụng hoặc chấm dứt việc xử lý theo thủ tục hình sự thông thường** đối với người chưa thành niên phạm tội, thay bằng các biện pháp giáo dục, giám sát, hỗ trợ nhằm giúp họ sửa chữa sai lầm và tái hòa nhập cộng đồng.
+Xử lý chuyển hướng là cơ chế cho phép cơ quan có thẩm quyền không áp dụng hoặc chấm dứt việc xử lý theo thủ tục hình sự thông thường đối với người chưa thành niên phạm tội, thay bằng các biện pháp giáo dục, giám sát, hỗ trợ nhằm giúp họ sửa chữa sai lầm và tái hòa nhập cộng đồng.
 
-Đây là **điểm mới quan trọng nhất** của Luật Tư pháp người chưa thành niên năm 2024.
+Đây là nội dung sửa đổi cơ bản của Luật Tư pháp người chưa thành niên năm 2024.
 
 ### 2. Mười hai biện pháp xử lý chuyển hướng (Điều 36 Luật số 59/2024/QH15)
 
 | Khoản | Biện pháp | Nhóm |
 |---|---|---|
-| 1 | **Khiển trách** | Nhóm nền (khoản 1 đến khoản 5) |
-| 2 | **Xin lỗi bị hại** | Nhóm nền |
-| 3 | **Bồi thường thiệt hại** | Nhóm nền |
-| 4 | **Giáo dục tại xã, phường, đặc khu** | Nhóm nền |
-| 5 | **Quản thúc tại gia đình** | Nhóm nền |
-| 6 | **Hạn chế khung giờ đi lại** | Nhóm bổ trợ (khoản 6 đến khoản 11) |
-| 7 | **Cấm tiếp xúc với người có nguy cơ dẫn đến người chưa thành niên phạm tội mới** | Nhóm bổ trợ |
-| 8 | **Cấm đến địa điểm có nguy cơ dẫn đến người chưa thành niên phạm tội mới** | Nhóm bổ trợ |
-| 9 | **Tham gia chương trình học tập, dạy nghề** | Nhóm bổ trợ |
-| 10 | **Tham gia điều trị hoặc tư vấn tâm lý** | Nhóm bổ trợ |
-| 11 | **Thực hiện công việc phục vụ cộng đồng** | Nhóm bổ trợ |
-| 12 | **Giáo dục tại trường giáo dưỡng** | Nhóm riêng |
+| 1 | Khiển trách | Nhóm nền (khoản 1 đến khoản 5) |
+| 2 | Xin lỗi bị hại | Nhóm nền |
+| 3 | Bồi thường thiệt hại | Nhóm nền |
+| 4 | Giáo dục tại xã, phường, đặc khu | Nhóm nền |
+| 5 | Quản thúc tại gia đình | Nhóm nền |
+| 6 | Hạn chế khung giờ đi lại | Nhóm bổ trợ (khoản 6 đến khoản 11) |
+| 7 | Cấm tiếp xúc với người có nguy cơ dẫn đến người chưa thành niên phạm tội mới | Nhóm bổ trợ |
+| 8 | Cấm đến địa điểm có nguy cơ dẫn đến người chưa thành niên phạm tội mới | Nhóm bổ trợ |
+| 9 | Tham gia chương trình học tập, dạy nghề | Nhóm bổ trợ |
+| 10 | Tham gia điều trị hoặc tư vấn tâm lý | Nhóm bổ trợ |
+| 11 | Thực hiện công việc phục vụ cộng đồng | Nhóm bổ trợ |
+| 12 | Giáo dục tại trường giáo dưỡng | Nhóm riêng |
 
 ### 3. Ba quy tắc kết hợp biện pháp
 
-> **[BẮT BUỘC]**
-> **Quy tắc 1:** Biện pháp xử lý chuyển hướng quy định tại các **khoản 6, 7, 8, 9, 10 và 11** Điều 36 **phải áp dụng đồng thời với một hoặc nhiều biện pháp** quy định tại các **khoản 1, 2, 3, 4 và 5**. Nghĩa là không được áp dụng biện pháp nhóm bổ trợ một cách độc lập.
+> [BẮT BUỘC]
+> Quy tắc 1: Biện pháp xử lý chuyển hướng quy định tại các khoản 6, 7, 8, 9, 10 và 11 Điều 36 phải áp dụng đồng thời với một hoặc nhiều biện pháp quy định tại các khoản 1, 2, 3, 4 và 5. Nghĩa là không được áp dụng biện pháp nhóm bổ trợ một cách độc lập.
 >
-> **Quy tắc 2:** **Không áp dụng biện pháp giáo dục tại trường giáo dưỡng (khoản 12) đồng thời với các biện pháp xử lý chuyển hướng tại cộng đồng.**
+> Quy tắc 2: Không áp dụng biện pháp giáo dục tại trường giáo dưỡng (khoản 12) đồng thời với các biện pháp xử lý chuyển hướng tại cộng đồng.
 >
-> **Quy tắc 3:** **Không áp dụng biện pháp xử lý chuyển hướng nếu tại thời điểm xem xét, người thực hiện hành vi phạm tội đã đủ 18 tuổi.**
+> Quy tắc 3: Không áp dụng biện pháp xử lý chuyển hướng nếu tại thời điểm xem xét, người thực hiện hành vi phạm tội đã đủ 18 tuổi.
 
 ### 4. Điều kiện áp dụng
 
 Việc áp dụng biện pháp xử lý chuyển hướng phụ thuộc vào: độ tuổi của người chưa thành niên; tính chất, mức độ của hành vi; nhân thân; thái độ; sự đồng ý của người chưa thành niên và người đại diện; ý kiến của bị hại; và các điều kiện khác theo quy định của Luật.
 
-Đối với người từ đủ 16 tuổi đến dưới 18 tuổi, Luật quy định một số trường hợp **không được áp dụng** biện pháp xử lý chuyển hướng.
+Đối với người từ đủ 16 tuổi đến dưới 18 tuổi, Luật quy định một số trường hợp không được áp dụng biện pháp xử lý chuyển hướng.
 
-> **[CẦN ĐỐI CHIẾU]** Điều kiện áp dụng, các trường hợp loại trừ, thẩm quyền quyết định và trình tự, thủ tục áp dụng từng biện pháp được quy định chi tiết tại các chương tương ứng của Luật số 59/2024/QH15. **Bắt buộc** tra toàn văn Luật trước khi lập hồ sơ xử lý chuyển hướng. Nội dung tại mục này chỉ nêu danh mục biện pháp và quy tắc kết hợp.
+> [CẦN ĐỐI CHIẾU] Điều kiện áp dụng, các trường hợp loại trừ, thẩm quyền quyết định và trình tự, thủ tục áp dụng từng biện pháp được quy định chi tiết tại các chương tương ứng của Luật số 59/2024/QH15. Bắt buộc tra toàn văn Luật trước khi lập hồ sơ xử lý chuyển hướng. Nội dung tại mục này chỉ nêu danh mục biện pháp và quy tắc kết hợp.
 
 ### 5. Việc Điều tra viên phải làm
 
@@ -162,22 +162,22 @@ Việc áp dụng biện pháp xử lý chuyển hướng phụ thuộc vào: đ
 
 ## V. TÁCH VỤ ÁN BẮT BUỘC [MỚI 2026]
 
-> **[BẮT BUỘC]** Trong vụ án có **cả bị can là người chưa thành niên và bị can là người đã thành niên**, Cơ quan điều tra **phải tách vụ án** để giải quyết **độc lập** đối với bị can là người chưa thành niên.
+> [BẮT BUỘC] Trong vụ án có cả bị can là người chưa thành niên và bị can là người đã thành niên, Cơ quan điều tra phải tách vụ án để giải quyết độc lập đối với bị can là người chưa thành niên.
 
-**Hai nội dung quan trọng:**
+Hai nội dung quan trọng:
 
-1. Việc tách vụ án là **bắt buộc**, không phụ thuộc đánh giá về tính phức tạp.
-2. **Tài liệu, chứng cứ thu thập được vẫn được sử dụng chung** cho các vụ án đã tách. Nghĩa là không phải thu thập lại chứng cứ cho vụ án tách ra.
+1. Việc tách vụ án là bắt buộc, không phụ thuộc đánh giá về tính phức tạp.
+2. Tài liệu, chứng cứ thu thập được vẫn được sử dụng chung cho các vụ án đã tách. Nghĩa là không phải thu thập lại chứng cứ cho vụ án tách ra.
 
-**Quy trình:**
+Quy trình:
 
-1. Xác định tuổi của toàn bộ bị can **ngay tại thời điểm khởi tố bị can**.
-2. Nếu có bị can chưa thành niên: ra **quyết định tách vụ án**.
+1. Xác định tuổi của toàn bộ bị can ngay tại thời điểm khởi tố bị can.
+2. Nếu có bị can chưa thành niên: ra quyết định tách vụ án.
 3. Gửi quyết định tách vụ án cho Viện kiểm sát cùng cấp trong thời hạn 24 giờ.
 4. Lập hồ sơ riêng cho vụ án đối với bị can chưa thành niên, có bản sao các tài liệu, chứng cứ chung, ghi rõ bút lục của bản gốc.
 5. Áp dụng thủ tục riêng theo Luật Tư pháp người chưa thành niên cho vụ án đã tách.
 
-> **[CẢNH BÁO]** Không tách vụ án là vi phạm quy định của Luật Tư pháp người chưa thành niên, dẫn tới trả hồ sơ. Đây là lỗi mới xuất hiện từ năm 2026 và đang phổ biến do chưa quen với quy định mới.
+> [CẢNH BÁO] Không tách vụ án là vi phạm quy định của Luật Tư pháp người chưa thành niên, dẫn tới trả hồ sơ. Đây là lỗi mới xuất hiện từ năm 2026 và đang phổ biến do chưa quen với quy định mới.
 
 ---
 
@@ -185,7 +185,7 @@ Việc áp dụng biện pháp xử lý chuyển hướng phụ thuộc vào: đ
 
 ### 1. Người tiến hành tố tụng
 
-> **[BẮT BUỘC]** Người tiến hành tố tụng đối với người chưa thành niên phải là người **đã được đào tạo hoặc có kinh nghiệm điều tra, truy tố, xét xử vụ án liên quan đến người chưa thành niên**, có **hiểu biết cần thiết về tâm lý học, khoa học giáo dục** đối với người chưa thành niên.
+> [BẮT BUỘC] Người tiến hành tố tụng đối với người chưa thành niên phải là người đã được đào tạo hoặc có kinh nghiệm điều tra, truy tố, xét xử vụ án liên quan đến người chưa thành niên, có hiểu biết cần thiết về tâm lý học, khoa học giáo dục đối với người chưa thành niên.
 
 Phân công Điều tra viên không đáp ứng điều kiện này là vi phạm. Phải có tài liệu chứng minh trong hồ sơ (chứng chỉ đào tạo, văn bản xác nhận kinh nghiệm).
 
@@ -193,43 +193,43 @@ Phân công Điều tra viên không đáp ứng điều kiện này là vi ph�
 
 | Nội dung | Yêu cầu |
 |---|---|
-| **Người đại diện** | **Bắt buộc** phải có người đại diện tham gia tố tụng. Thông thường là cha, mẹ hoặc người giám hộ. Nếu không có hoặc người đại diện không thể tham gia thì cơ quan tiến hành tố tụng xử lý theo quy định |
-| **Người bào chữa** | **Bắt buộc chỉ định người bào chữa** nếu người chưa thành niên, người đại diện hoặc người thân thích của họ không mời (Điều 76 BLTTHS) |
-| **Nhà trường, tổ chức** | Có thể mời đại diện của nhà trường, Đoàn Thanh niên, tổ chức khác nơi người chưa thành niên học tập, sinh hoạt tham gia khi cần |
+| Người đại diện | Bắt buộc phải có người đại diện tham gia tố tụng. Thông thường là cha, mẹ hoặc người giám hộ. Nếu không có hoặc người đại diện không thể tham gia thì cơ quan tiến hành tố tụng xử lý theo quy định |
+| Người bào chữa | Bắt buộc chỉ định người bào chữa nếu người chưa thành niên, người đại diện hoặc người thân thích của họ không mời (Điều 76 BLTTHS) |
+| Nhà trường, tổ chức | Có thể mời đại diện của nhà trường, Đoàn Thanh niên, tổ chức khác nơi người chưa thành niên học tập, sinh hoạt tham gia khi cần |
 
-> **[BẮT BUỘC]** Việc **từ chối người bào chữa** đối với người chưa thành niên phải có sự đồng ý của người đại diện và phải được cơ quan tiến hành tố tụng chấp nhận theo quy định. Không được chỉ căn cứ ý chí của người chưa thành niên.
+> [BẮT BUỘC] Việc từ chối người bào chữa đối với người chưa thành niên phải có sự đồng ý của người đại diện và phải được cơ quan tiến hành tố tụng chấp nhận theo quy định. Không được chỉ căn cứ ý chí của người chưa thành niên.
 
 ### 3. Lấy lời khai, hỏi cung
 
 | Nội dung | Yêu cầu |
 |---|---|
-| **Thành phần bắt buộc** | Người đại diện, người bào chữa phải có mặt |
-| **Thời lượng** | Mỗi lần không quá thời lượng luật định; phải có thời gian nghỉ phù hợp. **[CẦN ĐỐI CHIẾU]** thời lượng cụ thể tại Luật số 59/2024/QH15 |
-| **Thời điểm** | **Không hỏi cung, lấy lời khai vào ban đêm** |
-| **Địa điểm** | Phòng thân thiện, không sử dụng phòng hỏi cung thông thường nếu có điều kiện |
-| **Ngôn ngữ** | Đơn giản, phù hợp lứa tuổi; giải thích rõ từng câu hỏi; không dùng thuật ngữ pháp lý phức tạp |
-| **Cách thức** | Không dùng giọng điệu đe dọa; không gây áp lực; không đặt câu hỏi mang tính quy kết |
-| **Ghi âm, ghi hình** | Thực hiện theo quy định, khuyến nghị ghi âm hoặc ghi hình có âm thanh trong mọi trường hợp |
-| **Giải thích quyền** | Giải thích quyền và nghĩa vụ cho cả người chưa thành niên và người đại diện; ghi vào biên bản |
+| Thành phần bắt buộc | Người đại diện, người bào chữa phải có mặt |
+| Thời lượng | Mỗi lần không quá thời lượng luật định; phải có thời gian nghỉ phù hợp. [CẦN ĐỐI CHIẾU] thời lượng cụ thể tại Luật số 59/2024/QH15 |
+| Thời điểm | Không hỏi cung, lấy lời khai vào ban đêm |
+| Địa điểm | Phòng thân thiện, không sử dụng phòng hỏi cung thông thường nếu có điều kiện |
+| Ngôn ngữ | Đơn giản, phù hợp lứa tuổi; giải thích rõ từng câu hỏi; không dùng thuật ngữ pháp lý phức tạp |
+| Cách thức | Không dùng giọng điệu đe dọa; không gây áp lực; không đặt câu hỏi mang tính quy kết |
+| Ghi âm, ghi hình | Thực hiện theo quy định, khuyến nghị ghi âm hoặc ghi hình có âm thanh trong mọi trường hợp |
+| Giải thích quyền | Giải thích quyền và nghĩa vụ cho cả người chưa thành niên và người đại diện; ghi vào biên bản |
 
 ### 4. Biện pháp ngăn chặn
 
-> **[BẮT BUỘC]** Đối với người chưa thành niên, việc **giữ người trong trường hợp khẩn cấp, bắt, tạm giữ, tạm giam** là **biện pháp cuối cùng**, chỉ áp dụng khi:
+> [BẮT BUỘC] Đối với người chưa thành niên, việc giữ người trong trường hợp khẩn cấp, bắt, tạm giữ, tạm giam là biện pháp cuối cùng, chỉ áp dụng khi:
 > - Có căn cứ theo quy định của Bộ luật Tố tụng hình sự, và
-> - **Không còn biện pháp nào khác phù hợp**, và
+> - Không còn biện pháp nào khác phù hợp, và
 > - Thuộc các trường hợp mà Luật Tư pháp người chưa thành niên cho phép.
 
-**Ưu tiên áp dụng:** biện pháp giám sát bởi người đại diện, gia đình; biện pháp ngăn chặn không tước tự do.
+Ưu tiên áp dụng: biện pháp giám sát bởi người đại diện, gia đình; biện pháp ngăn chặn không tước tự do.
 
-**Nghĩa vụ thông báo:** Khi giữ, bắt, tạm giữ, tạm giam người chưa thành niên, phải **thông báo ngay** cho người đại diện của họ.
+Nghĩa vụ thông báo: Khi giữ, bắt, tạm giữ, tạm giam người chưa thành niên, phải thông báo ngay cho người đại diện của họ.
 
-**Chế độ giam giữ:** Người chưa thành niên bị tạm giữ, tạm giam phải được **giam giữ riêng**, không giam giữ cùng người đã thành niên; được bảo đảm chế độ học tập, sinh hoạt phù hợp.
+Chế độ giam giữ: Người chưa thành niên bị tạm giữ, tạm giam phải được giam giữ riêng, không giam giữ cùng người đã thành niên; được bảo đảm chế độ học tập, sinh hoạt phù hợp.
 
-> **[CẦN ĐỐI CHIẾU]** Thời hạn tạm giữ, tạm giam đối với người chưa thành niên được quy định ngắn hơn so với người đã thành niên. **Bắt buộc** tra Luật số 59/2024/QH15 để xác định thời hạn cụ thể, không áp dụng cơ học thời hạn tại Điều 118 và Điều 173 BLTTHS.
+> [CẦN ĐỐI CHIẾU] Thời hạn tạm giữ, tạm giam đối với người chưa thành niên được quy định ngắn hơn so với người đã thành niên. Bắt buộc tra Luật số 59/2024/QH15 để xác định thời hạn cụ thể, không áp dụng cơ học thời hạn tại Điều 118 và Điều 173 BLTTHS.
 
 ### 5. Bảo mật thông tin
 
-> **[BẮT BUỘC]** Phải giữ bí mật thông tin về người chưa thành niên:
+> [BẮT BUỘC] Phải giữ bí mật thông tin về người chưa thành niên:
 > - Không công khai họ tên, hình ảnh, địa chỉ, nơi học tập.
 > - Không cung cấp thông tin cho báo chí theo cách cho phép nhận dạng.
 > - Hạn chế số người biết thông tin trong nội bộ.
@@ -241,33 +241,33 @@ Phân công Điều tra viên không đáp ứng điều kiện này là vi ph�
 
 ### 1. Nguyên tắc
 
-Luật Tư pháp người chưa thành niên không chỉ áp dụng đối với người chưa thành niên phạm tội mà còn quy định về **bảo vệ người chưa thành niên là bị hại, người làm chứng**.
+Luật Tư pháp người chưa thành niên không chỉ áp dụng đối với người chưa thành niên phạm tội mà còn quy định về bảo vệ người chưa thành niên là bị hại, người làm chứng.
 
 ### 2. Yêu cầu nghiệp vụ
 
 | Nội dung | Yêu cầu |
 |---|---|
-| **Người đại diện** | Bắt buộc có mặt khi lấy lời khai |
-| **Hạn chế số lần lấy lời khai** | Lấy lời khai một lần với nội dung đầy đủ; **không lấy lời khai nhiều lần về cùng một nội dung** gây tổn thương lặp lại |
-| **Địa điểm** | Phòng thân thiện; có thể lấy lời khai tại nơi ở, nơi học tập nếu phù hợp |
-| **Người lấy lời khai** | Người cùng giới trong vụ án xâm hại tình dục nếu có thể |
-| **Hỗ trợ chuyên môn** | Có thể mời chuyên gia tâm lý, nhân viên công tác xã hội tham gia hỗ trợ |
-| **Ghi hình** | Ghi hình có âm thanh để hạn chế việc phải lấy lời khai lại và phục vụ việc xét xử |
-| **Đối chất, nhận dạng** | **Hạn chế tối đa** việc để người chưa thành niên là bị hại đối chất, nhận dạng trực tiếp với bị can; sử dụng biện pháp ngăn cách nếu buộc phải tiến hành |
-| **Bảo vệ** | Áp dụng biện pháp bảo vệ theo Chương XXXIV BLTTHS khi cần |
-| **Y tế, tâm lý** | Bảo đảm việc chăm sóc y tế, hỗ trợ tâm lý; phối hợp với cơ quan bảo vệ trẻ em |
+| Người đại diện | Bắt buộc có mặt khi lấy lời khai |
+| Hạn chế số lần lấy lời khai | Lấy lời khai một lần với nội dung đầy đủ; không lấy lời khai nhiều lần về cùng một nội dung gây tổn thương lặp lại |
+| Địa điểm | Phòng thân thiện; có thể lấy lời khai tại nơi ở, nơi học tập nếu phù hợp |
+| Người lấy lời khai | Người cùng giới trong vụ án xâm hại tình dục nếu có thể |
+| Hỗ trợ chuyên môn | Có thể mời chuyên gia tâm lý, nhân viên công tác xã hội tham gia hỗ trợ |
+| Ghi hình | Ghi hình có âm thanh để hạn chế việc phải lấy lời khai lại và phục vụ việc xét xử |
+| Đối chất, nhận dạng | Hạn chế tối đa việc để người chưa thành niên là bị hại đối chất, nhận dạng trực tiếp với bị can; sử dụng biện pháp ngăn cách nếu buộc phải tiến hành |
+| Bảo vệ | Áp dụng biện pháp bảo vệ theo Chương XXXIV BLTTHS khi cần |
+| Y tế, tâm lý | Bảo đảm việc chăm sóc y tế, hỗ trợ tâm lý; phối hợp với cơ quan bảo vệ trẻ em |
 
 ### 3. Vụ án xâm hại tình dục người chưa thành niên
 
 Đây là loại vụ án đòi hỏi kỹ năng đặc thù cao nhất:
 
-- **Lấy lời khai một lần, đầy đủ, có ghi hình**, theo phương pháp phỏng vấn điều tra thân thiện.
-- **Không đặt câu hỏi gợi ý**, vì người chưa thành niên dễ bị dẫn dắt.
-- **Trưng cầu giám định pháp y ngay**, không để mất dấu vết sinh học.
-- **Thu dấu vết trên quần áo, vật dụng** trước khi bị giặt, tiêu hủy.
-- **Trưng cầu giám định pháp y tâm thần** khi cần xác định khả năng nhận thức, khai báo.
-- **Bảo vệ tuyệt đối bí mật thông tin**; xử lý nghiêm việc tiết lộ.
-- **Phối hợp với cơ quan bảo vệ trẻ em** để bảo đảm người chưa thành niên được chăm sóc, không tiếp tục bị xâm hại.
+- Lấy lời khai một lần, đầy đủ, có ghi hình, theo phương pháp phỏng vấn điều tra thân thiện.
+- Không đặt câu hỏi gợi ý, vì người chưa thành niên dễ bị dẫn dắt.
+- Trưng cầu giám định pháp y ngay, không để mất dấu vết sinh học.
+- Thu dấu vết trên quần áo, vật dụng trước khi bị giặt, tiêu hủy.
+- Trưng cầu giám định pháp y tâm thần khi cần xác định khả năng nhận thức, khai báo.
+- Bảo đảm bí mật thông tin về người chưa thành niên; xử lý nghiêm hành vi tiết lộ.
+- Phối hợp với cơ quan bảo vệ trẻ em để bảo đảm người chưa thành niên được chăm sóc, không tiếp tục bị xâm hại.
 
 ---
 
@@ -277,8 +277,8 @@ Luật Tư pháp người chưa thành niên không chỉ áp dụng đối vớ
 |---|---|
 | Bản sao hợp pháp giấy khai sinh hoặc tài liệu hộ tịch xác định ngày, tháng, năm sinh | |
 | Trường hợp không xác định được tuổi: quyết định trưng cầu giám định và kết luận giám định | |
-| Đã xác định tuổi của **toàn bộ** bị can trong vụ án | |
-| Nếu có bị can chưa thành niên và bị can đã thành niên: **quyết định tách vụ án** | |
+| Đã xác định tuổi của toàn bộ bị can trong vụ án | |
+| Nếu có bị can chưa thành niên và bị can đã thành niên: quyết định tách vụ án | |
 | Tài liệu chứng minh Điều tra viên được phân công đáp ứng điều kiện về đào tạo, kinh nghiệm | |
 | Tài liệu xác định người đại diện và giấy tờ chứng minh quan hệ đại diện | |
 | Văn bản chỉ định người bào chữa hoặc thông báo người bào chữa | |
@@ -323,7 +323,7 @@ Luật Tư pháp người chưa thành niên không chỉ áp dụng đối vớ
 
 ## X. BIỂU MẪU LIÊN QUAN
 
-Thông tư số 119/2021/TT-BCA và văn bản sửa đổi, bổ sung đã bổ sung hệ thống biểu mẫu phục vụ việc áp dụng **biện pháp xử lý chuyển hướng** đối với người chưa thành niên. [MỚI 2025]
+Thông tư số 119/2021/TT-BCA và văn bản sửa đổi, bổ sung đã bổ sung hệ thống biểu mẫu phục vụ việc áp dụng biện pháp xử lý chuyển hướng đối với người chưa thành niên. [MỚI 2025]
 
 - Quyết định tách vụ án hình sự.
 - Giấy triệu tập người đại diện của người chưa thành niên.

@@ -92,15 +92,15 @@ for idx, (lvl, text) in enumerate(entries):
     tab.set(qn("w:val"), "right"); tab.set(qn("w:leader"), "dot")
     tab.set(qn("w:pos"), "9070")
     tabs.append(tab); ppr.append(tabs)
-    add_text(p, text, bold=(lvl == 1), size=13)
+    add_text(p, text, bold=(lvl == 1), size=14)
     add_tab(p)
-    add_text(p, str(pages[idx]) if pages else "", bold=(lvl == 1), size=13)
+    add_text(p, str(pages[idx]) if pages else "", bold=(lvl == 1), size=14)
     sdt.addprevious(p)
 
 body.remove(sdt)
 
 # ---- 3. So trang giua le tren, khong hien o trang bia ----
-def page_field(par, size=13):
+def page_field(par, size=14):
     par.alignment = WD_ALIGN_PARAGRAPH.CENTER
     par.paragraph_format.first_line_indent = Pt(0)
     par.paragraph_format.space_after = Pt(0)
@@ -166,7 +166,7 @@ def style_table(tb):
                     ind = OxmlElement("w:ind"); ppr.append(ind)
                 ind.set(qn("w:firstLine"), "0"); ind.set(qn("w:left"), "0")
                 for r in par.runs:
-                    r.font.size = Pt(11)
+                    r.font.size = Pt(14)
                 if ri == 0:
                     for r in par.runs:
                         r.font.bold = True

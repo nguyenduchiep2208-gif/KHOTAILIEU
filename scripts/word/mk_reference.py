@@ -95,7 +95,7 @@ if "Table Text" not in ST:
     tt = doc.styles.add_style("Table Text", WD_STYLE_TYPE.PARAGRAPH)
     tt.element.set(qn("w:styleId"), "TableText")
     ST["Table Text"] = tt
-font(ST["Table Text"], SERIF, 11)
+font(ST["Table Text"], SERIF, 14)
 para(ST["Table Text"], 2, 2, 1.0, first=0, left=0, align=L)
 
 for n in ("TOC Heading",):
@@ -105,4 +105,4 @@ for n in ("TOC Heading",):
 
 doc.save("reference.docx")
 print("reference.docx: A4 | lề T3 P2 Tr2 D2 cm | Times New Roman 14 | giãn 1,15 | lùi đầu dòng 1cm")
-print("                bảng 11pt | sơ đồ Courier New 9pt | tiêu đề in đậm, màu đen")
+print("                bảng 14pt | sơ đồ Courier New 9pt | tiêu đề in đậm, màu đen")
