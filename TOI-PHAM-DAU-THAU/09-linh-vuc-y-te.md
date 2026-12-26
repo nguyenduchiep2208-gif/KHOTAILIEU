@@ -131,7 +131,19 @@ Bài học cho người điều tra:
 
 Vụ này còn một chi tiết cần nhớ: tờ trình giá dựa trên **bản dự thảo** chứng thư thẩm định giá. Khi mở hồ sơ giá, hãy kiểm tra chứng thư có số, có dấu, có ngày phát hành và có nằm trong sổ của công ty thẩm định giá không.
 
-### 4. Hỏi cái máy năm câu
+### 4. Chứng thư có dấu, có chữ ký, nhưng người đứng tên không hề ký
+
+> **[VỤ ÁN]** Ngày 15/12/2026, Thanh tra Chính phủ công bố kết luận về quản lý, kinh doanh thiết bị y tế giai đoạn 2023 đến 2025. Tám gói thầu (tháng 12/2023 đến tháng 8/2025) đều chỉ có **một** nhà thầu là Công ty Việt Mỹ dự và trúng. Giá của tám gói dựa trên 12 tài liệu thẩm định giá, ghi giá trị 13 thiết bị hơn 828 tỷ đồng, dùng cho ba chủ đầu tư. Theo kết luận, giám đốc công ty thẩm định giá chỉ đạo **miệng** cho một nhân viên kinh doanh không có thẻ thẩm định viên soạn toàn bộ, ghi tên một thẩm định viên khác, rồi **tự tay ký thay**. Người được ghi tên không làm, không ký. Thanh tra Chính phủ nêu dấu hiệu của tội làm giả tài liệu (Điều 341) và của hành vi gian lận trong đấu thầu (điểm c khoản 1 Điều 222), kiến nghị Bộ Công an tiếp nhận. Phần đấu thầu của sự việc này **chưa có kết luận của cơ quan tố tụng**.
+
+Năm điều dùng được ngay cho mọi gói thiết bị:
+
+- **Gặp người đứng tên trên chứng thư.** Hỏi: khảo sát ngày nào, hỏi giá những ai, ký ở đâu. Một cuộc gặp ngắn có thể lật cả bộ hồ sơ giá.
+- **Xem tài sản so sánh lấy từ đâu.** Trong hồ sơ này, hầu hết lấy từ báo giá, hợp đồng, kết quả trúng thầu **của chính nhà thầu**, bỏ qua giá trúng thấp hơn đã công khai. Đó là lấy giá của người bán để chứng minh giá của người bán.
+- **Giữ kỹ văn bản góp ý của nhà thầu khác.** Đã có nhà thầu gửi văn bản chỉ ra rằng chỉ thiết bị của ba hãng đáp ứng thông số, nhưng hồ sơ mời thầu vẫn giữ nguyên. Từ ngày nhận văn bản ấy, chủ đầu tư khó nói là mình không biết.
+- **Phân biệt hai phép so giá.** Thiệt hại tạm tính hơn 11,4 tỷ đồng ở 4 trong 8 gói có được bằng cách so các hợp đồng **cùng model, cùng cấu hình** với nhau. Còn khoảng 96,2 tỷ đồng chênh so với giá nhập khẩu sau thuế chỉ để tham khảo, vì chưa trừ chi phí hợp lý. Đừng lấy con số thứ hai làm thiệt hại.
+- **Nhìn cả dòng thuế.** Một gói áp thuế giá trị gia tăng 10% thay vì 5%, giá đội thêm khoảng 5,77 tỷ đồng mà không cần nâng một thông số nào.
+
+### 5. Hỏi cái máy năm câu
 
 Người có thể khai khác nhau, máy thì chỉ có một nhật ký. Nên làm cùng kỹ sư độc lập, lập biên bản, sao chép dữ liệu, không thu máy đang phục vụ người bệnh.
 
@@ -462,9 +474,9 @@ Nếu bước đầu tiên là công văn đề nghị bệnh viện "cung cấp
 
 ---
 
-## XIV. TÁM VỤ ÁN, TÁM BÀI HỌC
+## XIV. CHÍN SỰ VIỆC, CHÍN BÀI HỌC
 
-| Vụ án | Học điều gì |
+| Sự việc | Học điều gì |
 |---|---|
 | Robot phẫu thuật, Bệnh viện Bạch Mai | Hai cái ngày (chứng thư và tờ khai) đủ lật cả vụ; không có gói thầu vẫn có tội phạm |
 | Bệnh viện Tim Hà Nội | Dùng trước, hợp thức sau; hoàn cảnh khách quan làm giảm nhẹ nhưng không xóa tội |
@@ -474,6 +486,7 @@ Nếu bước đầu tiên là công văn đề nghị bệnh viện "cung cấp
 | Bệnh viện Thành phố Thủ Đức | Sân sau của người đứng đầu là tham ô, rửa tiền |
 | Công ty VN Pharma | Sau chữ "giá" là chữ "thật" |
 | Công ty Việt Mỹ (đang điều tra) | Giá có thể bị nâng từ trước cửa khẩu |
+| Tám gói thiết bị y tế 2023-2025 (kết luận thanh tra ngày 15/12/2026) | Gặp người đứng tên chứng thư; so cùng model, đừng so với giá nhập khẩu chưa trừ chi phí |
 
 Diễn biến, mức án và nguồn của từng vụ ở Phụ lục F. Người bị khởi tố chưa có bản án có hiệu lực thì chưa phải là người phạm tội.
 
@@ -506,6 +519,7 @@ Diễn biến, mức án và nguồn của từng vụ ở Phụ lục F. Ngư�
 | 10 | Đã xem tiền của nhân viên kinh doanh hãng và người thân của người chọn | |
 | 11 | Đã tách thiệt hại: phần khống, phần giá cao; ai bị thiệt hại | |
 | 12 | Đã kiểm tra quan hệ của chuyên gia, tổ chức giám định trước khi mời | |
+| 13 | Đã hỏi thẩm định viên đứng tên chứng thư; đã xem tài sản so sánh lấy từ nguồn nào | |
 
 ---
 

@@ -50,7 +50,7 @@ Cột thứ hai cho biết tiền hối lộ sẽ đi về đâu. Khi quyền ch
 - **Trường công lập không đấu thầu suất ăn bán trú.** Từ ngày 04/8/2025, suất ăn và thực phẩm cho học sinh bán trú, nội trú ở trường công lập là **trường hợp đặc biệt**: chủ đầu tư lập kế hoạch, thương thảo với nhà thầu được xác định có đủ năng lực, kinh nghiệm, phê duyệt và công khai kết quả, rồi ký hợp đồng (điểm n khoản 4 Điều 84, khoản 1 Điều 85 Nghị định số 214/2025/NĐ-CP). Ở nơi đặc biệt khó khăn, biên giới, hải đảo, thủ trưởng đơn vị tự quyết trên cơ sở hóa đơn, chứng từ.
 - **Không chọn đơn vị nấu ăn rẻ nhất.** Công điện số 64/CĐ-TTg ngày 13/9/2026 của Thủ tướng Chính phủ yêu cầu không chọn chỉ dựa trên tiêu chí giá thấp.
 - **Mua lại theo kết quả đấu thầu của nơi khác** (mua sắm trực tiếp), nếu đủ điều kiện của thời kỳ đó (mục III).
-- **Chỉ định thầu một gói sửa trường ba, bốn tỷ đồng.** Từ ngày 09/9/2026 hạn mức chỉ định thầu với hàng hóa, xây lắp, dịch vụ phi tư vấn là đến 05 tỷ đồng (khoản 4 Điều 78 Nghị định số 214/2025/NĐ-CP, sửa bởi Nghị định số 349/2026/NĐ-CP).
+- **Chỉ định thầu một gói sửa trường ba, bốn tỷ đồng, nếu gói đó thuộc một dự án.** Từ ngày 09/9/2026 hạn mức với hàng hóa, xây lắp, dịch vụ phi tư vấn thuộc dự án là đến 05 tỷ đồng. Mua sắm thường xuyên, không hình thành dự án thì chỉ đến 01 tỷ đồng (khoản 4 Điều 78 Nghị định số 214/2025/NĐ-CP, sửa bởi Nghị định số 349/2026/NĐ-CP).
 - **Hiệu trưởng tự quyết khoản mua đến 100 triệu đồng** từ cùng thời điểm (khoản 4 Điều 80 Nghị định số 214/2025/NĐ-CP), miễn là tiết kiệm, hiệu quả và có hóa đơn, chứng từ.
 - **Thu tiền ăn, tiền dịch vụ theo thỏa thuận với cha mẹ học sinh.** Việc thu tự nó không sai nếu có đồng thuận, thu đủ chi đủ, không vượt mức trần của địa phương. Sai phạm nằm ở khoản chi không có thật hoặc ở tiền nhận riêng.
 
@@ -360,7 +360,7 @@ Số liệu để tính nằm sẵn trong quy định: trước ngày 15/6 hằn
 
 Kết luận thanh tra tại Đắk Nông cũ (tháng 10/2023) nêu 29 gói dù che nắng, cột bóng rổ có dấu hiệu thông thầu với giá gấp 04 đến 07 lần, và 10 gói ở một huyện bị chia nhỏ để chỉ định thầu; hồ sơ được chuyển cơ quan điều tra. Đồ vật càng đơn giản, tỷ lệ thổi giá càng cao, vì không ai nghĩ một cái cột bóng rổ đáng để kiểm tra.
 
-Từ ngày 09/9/2026, hạn mức chỉ định thầu lên 05 tỷ đồng. Nhiều gói sửa trường nằm dưới mức này nên **không còn cần chia nhỏ**. Dấu hiệu chia gói vì vậy sẽ ít đi; hãy chuyển sang nhìn giá và khối lượng **[GỢI Ý]**:
+Từ ngày 09/9/2026, hạn mức chỉ định thầu lên 05 tỷ đồng với gói xây lắp thuộc dự án, 01 tỷ đồng với gói không hình thành dự án. Nhiều gói sửa trường nằm dưới mức này nên **không còn cần chia nhỏ**. Dấu hiệu chia gói vì vậy sẽ ít đi; hãy chuyển sang nhìn giá và khối lượng **[GỢI Ý]**:
 
 - Đo lại thứ đo được: mét vuông mái, mét vuông sơn, số bộ cửa, số bồn rửa.
 - Xin ảnh trước khi sửa. Trường nào cũng có ảnh lễ tổng kết tháng 5 và khai giảng tháng 9, chụp cùng một góc sân.
