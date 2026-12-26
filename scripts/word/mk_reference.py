@@ -1,11 +1,19 @@
 #!/usr/bin/env python3
 """Tao reference.docx theo the thuc Nghi dinh 30/2020/ND-CP."""
+import sys
+from pathlib import Path
+
 from docx import Document
 from docx.enum.style import WD_STYLE_TYPE
 from docx.enum.text import WD_ALIGN_PARAGRAPH, WD_LINE_SPACING
 from docx.oxml.ns import qn
 from docx.shared import Cm, Pt, RGBColor
 
+sys.dont_write_bytecode = True
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+import bo_tai_lieu  # noqa: E402
+
+IN = bo_tai_lieu.lay().get("in", {})
 SERIF, MONO = "Times New Roman", "Courier New"
 doc = Document("ref-base.docx")
 ST = {s.name: s for s in doc.styles}
@@ -78,6 +86,27 @@ for n, (sz, bf, af, al, it) in HEAD.items():
         para(ST[n], bf, af, 1.15, first=0, align=al, keep=True)
         if n == "Heading 1":
             ST[n].paragraph_format.page_break_before = True
+
+if IN.get("tieu_de_phan_cap"):
+    # Phan cap tieu de ro hon de de doc: H1, H2 mau do tham, H2 co duong ke mong phia duoi
+    DO = (0x7A, 0x1B, 0x1B)
+    font(ST["Heading 1"], SERIF, 17, bold=True, color=DO)
+    para(ST["Heading 1"], 6, 16, 1.15, first=0, align=C, keep=True)
+    ST["Heading 1"].paragraph_format.page_break_before = True
+    font(ST["Heading 2"], SERIF, 15, bold=True, color=DO)
+    para(ST["Heading 2"], 20, 8, 1.15, first=0, align=L, keep=True)
+    _ppr = ST["Heading 2"].element.get_or_add_pPr()
+    _bd = _ppr.makeelement(qn("w:pBdr"), {})
+    _b = _ppr.makeelement(qn("w:bottom"), {qn("w:val"): "single", qn("w:sz"): "6",
+                                           qn("w:space"): "3", qn("w:color"): "C9A9A9"})
+    _bd.append(_b)
+    _sau = next((e for e in _ppr if e.tag in (qn("w:shd"), qn("w:tabs"), qn("w:spacing"), qn("w:ind"),
+                                              qn("w:jc"), qn("w:outlineLvl"))), None)
+    if _sau is not None:
+        _sau.addprevious(_bd)
+    else:
+        _ppr.append(_bd)
+    para(ST["Heading 3"], 13, 5, 1.15, first=0, align=L, keep=True)
 
 if "Title" in ST:
     font(ST["Title"], SERIF, 18, bold=True, color=(0, 0, 0))

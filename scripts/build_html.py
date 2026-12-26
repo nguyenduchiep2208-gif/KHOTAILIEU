@@ -18,6 +18,7 @@ import bo_tai_lieu  # noqa: E402
 ROOT = bo_tai_lieu.thu_muc()
 OUT = ROOT / "html"
 TPL = OUT / "assets" / "template.html"
+RIENG = bo_tai_lieu.lay().get("in", {})     # tuy chon trinh bay rieng cua bo tai lieu
 
 MAIN = sorted(p.name for p in ROOT.glob("[0-9][0-9]-*.md"))
 PL = sorted(p.name for p in (ROOT / "phu-luc").glob("PL-*.md"))
@@ -36,6 +37,9 @@ TAGS = {
     "MỚI 2026": "tag-new",
     "TP.HCM": "tag-hcm",
     "KINH NGHIỆM": "tag-tip",
+    "GỢI Ý": "tag-hint",
+    "VÍ DỤ": "tag-ex",
+    "VỤ ÁN": "tag-case",
 }
 
 
@@ -77,12 +81,21 @@ def build_page(src: Path, dst: Path, prefix: str, prev, nxt) -> str:
     out = out.replace('href="../README.html"', 'href="../index.html"')
     out = out.replace('href="README.html"', 'href="index.html"')
 
+    # Hinh ve nam o thu muc hinh/ cua bo tai lieu, ngang hang voi html/
+    out = re.sub(r'src="((?:\.\./)?)hinh/', r'src="../\1hinh/', out)
+    out = re.sub(r"<p>(<img [^>]*?)\s*/?></p>\s*<p><em>(Hình \d+\..*?)</em></p>",
+                 r'<figure>\1 loading="lazy"><figcaption>\2</figcaption></figure>', out, flags=re.S)
+
     # Nhan canh bao thanh the co dinh dang
     for label, cls in TAGS.items():
         esc = htmlmod.escape(label)
         out = out.replace(
             f"<strong>[{esc}]</strong>", f'<span class="tag {cls}">{esc}</span>'
         )
+
+    # Khung chu thich mang mau cua nhan dung dau khung
+    if RIENG.get("khung_chu_thich"):
+        out = re.sub(r'<blockquote>(\s*<p>\s*<span class="tag )(tag-[a-z]+)"', r'<blockquote class="k-\2">\1\2"', out)
 
     dst.parent.mkdir(parents=True, exist_ok=True)
     dst.write_text(out, encoding="utf-8")

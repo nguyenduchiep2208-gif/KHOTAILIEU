@@ -1,0 +1,17 @@
+/* Khung chung cho cac hinh ve: rong 760 px, in ra rong 16 cm thi chu 16 px = 9,5 pt */
+*{box-sizing:border-box}
+html,body{margin:0;background:#fff}
+body{width:760px;padding:14px 12px 12px;font-family:"Liberation Sans",Arial,sans-serif;font-size:16px;line-height:1.36;color:#191919}
+.tt{font-weight:700;font-size:19px;margin:0 0 10px;color:#7a1b1b}
+.nho{font-size:15px;color:#4a4a4a}
+b,strong{font-weight:700}
+.o{border:1.5px solid #8b8f98;border-radius:8px;background:#fff;padding:9px 11px}
+.do{border-color:#a32a2a;background:#fdf1f1}
+.xanh{border-color:#1757ac;background:#eef4fc}
+.vang{border-color:#b7791f;background:#fdf6e7}
+.la{border-color:#2f7d4f;background:#eef7f1}
+.xam{border-color:#8b8f98;background:#f3f4f6}
+.h{font-weight:700;font-size:17px;margin-bottom:3px}
+.mui{color:#5a5f6b}
+ul{margin:4px 0 0;padding-left:16px}
+li{margin:2px 0}

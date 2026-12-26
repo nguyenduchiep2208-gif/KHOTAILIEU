@@ -12,11 +12,14 @@ from docx.oxml.ns import qn
 from docx.shared import Cm, Pt
 
 sys.dont_write_bytecode = True
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 import bo_tai_lieu  # noqa: E402
 
 PAGEMAP = Path("pagemap.json")
-OUTNAME = bo_tai_lieu.lay()["ten_tep"] + ".docx"
+CFG = bo_tai_lieu.lay()
+IN = CFG.get("in", {})          # tuy chon trinh bay rieng cua tung bo tai lieu
+OUTNAME = CFG["ten_tep"] + ".docx"
 
 # ---- Danh muc tieu de tu combined.md ----
 entries = []
@@ -180,6 +183,10 @@ def style_table(tb):
 
 for tb in doc.tables:
     style_table(tb)
+
+if IN:
+    import trinh_bay_rieng
+    trinh_bay_rieng.ap_dung(doc, IN)
 
 doc.save(OUTNAME)
 print(f"{OUTNAME}: {len(entries)} dòng mục lục"

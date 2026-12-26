@@ -24,6 +24,7 @@ echo "1. Tep mau dinh dang";  python3 -I mk_reference.py
 echo "2. Ghep ban thao";      python3 -I assemble.py
 echo "3. Chuyen sang Word";   LC_ALL=C.UTF-8 pandoc --from=gfm+raw_attribute --to=docx \
   --reference-doc=reference.docx --toc --toc-depth=2 --metadata-file="$META" \
+  --resource-path="../../$BO" \
   -o raw.docx combined.md 2>/dev/null
 echo "4. Luot 1: muc luc voi so trang tam"; rm -f pagemap.json; python3 -I postprocess.py
 topdf

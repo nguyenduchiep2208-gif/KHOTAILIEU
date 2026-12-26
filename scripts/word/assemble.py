@@ -13,13 +13,14 @@ sys.path.insert(0, str(HERE.parent))
 import bo_tai_lieu  # noqa: E402
 
 CFG = bo_tai_lieu.lay()
+IN = CFG.get("in", {})          # tuy chon rieng cua ban in (xem bo_tai_lieu.py)
 SRC = bo_tai_lieu.thu_muc()
 OUT = HERE / "combined.md"
 
 PAGEBREAK = '\n```{=openxml}\n<w:p><w:r><w:br w:type="page"/></w:r></w:p>\n```\n'
 
 LINK = re.compile(r"\[([^\]]+)\]\((?!https?://)[^)]*\)")
-LINK_ANY = re.compile(r"\[([^\]]+)\]\([^)]*\)")
+LINK_ANY = re.compile(r"(?<!!)\[([^\]]+)\]\([^)]*\)")      # khong dung toi anh ![...](...)
 NAV = re.compile(r"^\s*\[[^\]]+\]\([^)]*\)(\s*\|\s*\[[^\]]+\]\([^)]*\))*\s*$")
 
 
@@ -41,8 +42,19 @@ def flatten_links(text: str) -> str:
     return LINK_ANY.sub(r"\1", text)
 
 
+def rieng_ban_in(text: str) -> str:
+    """Chinh rieng cho ban in: duong dan anh, xuong dong trong o bang, duong ke ngang."""
+    if not IN:
+        return text
+    text = text.replace("](../hinh/", "](hinh/")
+    text = text.replace("<br>", "`<w:r><w:br/></w:r>`{=openxml}")
+    if IN.get("bo_duong_ke"):
+        text = re.sub(r"\n-{3,}[ \t]*(?=\n)", "\n", text)
+    return re.sub(r"\n{3,}", "\n\n", text)
+
+
 def load(p: Path) -> str:
-    return flatten_links(strip_nav(p.read_text(encoding="utf-8")))
+    return rieng_ban_in(flatten_links(strip_nav(p.read_text(encoding="utf-8"))))
 
 
 # ---- Phan mo dau lay tu README cua So tay ----
@@ -62,7 +74,7 @@ for head, title in WANT:
     chunk = chunk.split("\n---\n")[0].rstrip()   # bo duong ke cuoi muc
     intro_parts.append("## " + title + chunk[len(head):])
 intro = "# LỜI NÓI ĐẦU, QUY ƯỚC VÀ TRA CỨU NHANH\n\n" + "\n\n".join(intro_parts)
-intro = flatten_links(strip_nav(intro))
+intro = rieng_ban_in(flatten_links(strip_nav(intro)))
 
 files = sorted(SRC.glob("[0-9][0-9]-*.md")) + sorted((SRC / "phu-luc").glob("PL-*.md"))
 

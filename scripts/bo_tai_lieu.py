@@ -77,74 +77,100 @@ CAU_HINH = {
     "TOI-PHAM-DAU-THAU": {
         "ten_tep": "TOI PHAM DAU THAU",
         "meta": "meta-toi-pham-dau-thau.yaml",
+        # Tuy chon trinh bay rieng cua ban in, xem scripts/word/trinh_bay_rieng.py
+        "in": {
+            "khung_chu_thich": True,
+            "cot_theo_noi_dung": True,
+            "gach_dau_dong": True,
+            "bo_duong_ke": True,
+            "tieu_de_phan_cap": True,
+            "hinh": True,
+            "bia": {
+                "tren": "TÀI LIỆU CHUYÊN SÂU PHỤC VỤ CÔNG TÁC TRINH SÁT, ĐIỀU TRA",
+                "phan": [
+                    "Phần thứ nhất. Hiểu đấu thầu để nhìn ra tội phạm",
+                    "Phần thứ hai. Từ dấu hiệu đến chứng cứ: trinh sát và điều tra",
+                    "Phần thứ ba. Lĩnh vực trọng tâm: y tế, giáo dục, văn hóa, thể thao, du lịch",
+                    "Phần thứ tư. Các lĩnh vực khác: bảo hiểm, xây dựng, công nghệ thông tin, "
+                    "công ích, lựa chọn nhà đầu tư",
+                    "Phần thứ năm. Phòng ngừa và kiến nghị",
+                    "Phụ lục A đến H. Công cụ tra cứu và tác nghiệp",
+                ],
+            },
+        },
         "ngan_cach": [
-            ("01", "PHẦN THỨ NHẤT. NHẬN THỨC CHUNG VỀ ĐẤU THẦU VÀ TỘI PHẠM TRONG LĨNH VỰC ĐẤU THẦU",
-             "Gồm Chương 1 đến Chương 7: tổng quan về đấu thầu; hệ thống pháp luật; quy trình lựa chọn "
-             "nhà thầu và các điểm rủi ro; hành vi bị cấm và chế tài; tội phạm theo Bộ luật Hình sự; "
-             "phương thức, thủ đoạn và lỗ hổng sai phạm; thực trạng ở Việt Nam và Thành phố Hồ Chí Minh."),
-            ("08", "PHẦN THỨ HAI. NHỮNG VẤN ĐỀ CẦN CHÚ Ý TRONG ĐẤU TRANH THEO TỪNG LĨNH VỰC",
-             "Gồm Chương 8 đến Chương 16: phương pháp chung phát hiện, xác minh, điều tra; các lĩnh vực "
-             "y tế; giáo dục và đào tạo; du lịch, thể dục, thể thao; bảo hiểm; đầu tư xây dựng, giao "
-             "thông; công nghệ thông tin; dịch vụ công ích đô thị, môi trường; lựa chọn nhà đầu tư, "
-             "dự án PPP, dự án có sử dụng đất."),
-            ("17", "PHẦN THỨ BA. PHÒNG NGỪA VÀ KIẾN NGHỊ",
-             "Gồm Chương 17: phòng ngừa tội phạm trong lĩnh vực đấu thầu và kiến nghị hoàn thiện "
-             "pháp luật, cơ chế quản lý, nhất là trên địa bàn Thành phố Hồ Chí Minh."),
+            ("01", "PHẦN THỨ NHẤT. HIỂU ĐẤU THẦU ĐỂ NHÌN RA TỘI PHẠM",
+             "Gồm Chương 1 đến Chương 6. Đọc xong phần này, bạn hiểu một gói thầu vận hành ra sao, "
+             "tiền rời khỏi ngân sách ở khâu nào, luật nào áp dụng cho thời điểm nào, hành vi nào là "
+             "tội phạm và người phạm tội thường làm cách gì."),
+            ("07", "PHẦN THỨ HAI. TỪ DẤU HIỆU ĐẾN CHỨNG CỨ",
+             "Gồm Chương 7 và Chương 8. Phần này đi theo trình tự công việc: nắm tình hình, sàng lọc, "
+             "xác minh, củng cố thành chứng cứ, xác định thiệt hại, chứng minh vai trò từng người và "
+             "thu hồi tài sản."),
+            ("09", "PHẦN THỨ BA. LĨNH VỰC TRỌNG TÂM",
+             "Gồm Chương 9 đến Chương 13: y tế, giáo dục, văn hóa, thể thao, du lịch. Mỗi chương có "
+             "cùng một bố cục: ngành đó mua sắm thế nào, kịch bản phạm tội, dữ liệu chìa khóa, cách "
+             "tính thiệt hại, lập luận bào chữa thường gặp và một tình huống giải trọn vẹn."),
+            ("14", "PHẦN THỨ TƯ. CÁC LĨNH VỰC KHÁC",
+             "Gồm Chương 14 đến Chương 18: bảo hiểm; xây dựng, giao thông; công nghệ thông tin; dịch vụ "
+             "công ích, môi trường; lựa chọn nhà đầu tư, dự án PPP, đất đai."),
+            ("19", "PHẦN THỨ NĂM. PHÒNG NGỪA VÀ KIẾN NGHỊ",
+             "Gồm Chương 19: biến kết quả điều tra thành kiến nghị khắc phục sơ hở, thiếu sót."),
         ],
         "html": {
             "title": "Tội phạm trong lĩnh vực đấu thầu",
             "description": "Tài liệu chuyên sâu về tội phạm trong lĩnh vực đấu thầu: {n_pages} chương và "
-                           "phụ lục, {n_sec} mục tra cứu, cập nhật pháp luật đến ngày 31/10/2026.",
+                           "phụ lục, {n_sec} mục tra cứu, cập nhật pháp luật đến ngày 26/12/2026.",
             "h1": "Tội phạm trong lĩnh vực đấu thầu",
-            "sub": "Tài liệu chuyên sâu: nhận thức, pháp luật, lỗ hổng sai phạm và những vấn đề "
-                   "cần chú ý trong đấu tranh theo từng lĩnh vực",
-            "badges": ["Phiên bản 1.0", "Biên soạn 31/10/2026", "Cập nhật pháp luật đến 31/10/2026",
-                       "18 chương và 7 phụ lục", "{n_sec} mục tra cứu"],
+            "sub": "Đọc để hiểu cách một gói thầu bị thao túng, và để làm được: trinh sát, xác minh, "
+                   "điều tra, chứng minh. Trọng tâm: y tế, giáo dục, văn hóa, thể thao, du lịch",
+            "badges": ["Phiên bản 2.0", "Biên soạn 26/12/2026", "Cập nhật pháp luật đến 26/12/2026",
+                       "20 chương và 8 phụ lục", "{n_sec} mục tra cứu"],
             "warn": (
                 "    <b>Cảnh báo sử dụng.</b> Đây là tài liệu tham khảo nghiệp vụ, không phải văn bản\n"
-                "    quy phạm pháp luật và không thay thế văn bản quy phạm pháp luật. Pháp luật về đấu thầu\n"
-                "    thay đổi rất nhanh trong giai đoạn 2025 đến 2026; trước khi ban hành bất kỳ quyết định\n"
-                "    tố tụng nào phải đối chiếu văn bản gốc và xác định đúng văn bản có hiệu lực tại thời điểm\n"
-                "    xảy ra hành vi. Các nội dung đánh dấu <span class=\"tag tag-check\">CẦN ĐỐI CHIẾU</span>\n"
-                "    là nội dung bắt buộc phải kiểm tra lại văn bản gốc trước khi áp dụng."
+                "    quy phạm pháp luật. Pháp luật đang chuyển giao: Luật Đấu thầu, Bộ luật Hình sự và\n"
+                "    Bộ luật Tố tụng hình sự năm 2026 cùng có hiệu lực từ ngày 01/3/2027. Trước khi ban\n"
+                "    hành quyết định tố tụng phải đối chiếu văn bản gốc và xác định đúng văn bản áp dụng\n"
+                "    tại thời điểm xảy ra hành vi. Nội dung đánh dấu <span class=\"tag tag-check\">CẦN ĐỐI CHIẾU</span>\n"
+                "    bắt buộc phải kiểm tra lại văn bản gốc trước khi áp dụng."
             ),
-            "placeholder": "Tra cứu theo mục, ví dụ: thông thầu, quân xanh, giá gói thầu, thiết bị y tế, "
-                           "chỉ định thầu, thiệt hại, Điều 222",
+            "placeholder": "Tra cứu theo mục, ví dụ: thông thầu, máy đặt, suất ăn bán trú, sự kiện, "
+                           "tu bổ di tích, thiệt hại, Điều 222, Điều 207",
             "footer": (
                 "    Tài liệu được biên soạn và lưu trữ phục vụ công tác nghiên cứu, tra cứu nghiệp vụ cá nhân.\n"
                 "    Bản Markdown gốc nằm cùng thư mục để đọc trực tiếp trên GitHub."
             ),
             "groups": [
-                ("Chương mở đầu", ["00"]),
-                ("Phần thứ nhất. Nhận thức chung về đấu thầu và tội phạm trong lĩnh vực đấu thầu",
-                 ["01", "02", "03", "04", "05", "06", "07"]),
-                ("Phần thứ hai. Những vấn đề cần chú ý trong đấu tranh theo từng lĩnh vực",
-                 ["08", "09", "10", "11", "12", "13", "14", "15", "16"]),
-                ("Phần thứ ba. Phòng ngừa và kiến nghị", ["17"]),
-                ("Phụ lục tra cứu", ["PL"]),
+                ("Bắt đầu từ đây", ["00"]),
+                ("Phần thứ nhất. Hiểu đấu thầu để nhìn ra tội phạm", ["01", "02", "03", "04", "05", "06"]),
+                ("Phần thứ hai. Từ dấu hiệu đến chứng cứ", ["07", "08"]),
+                ("Phần thứ ba. Lĩnh vực trọng tâm", ["09", "10", "11", "12", "13"]),
+                ("Phần thứ tư. Các lĩnh vực khác", ["14", "15", "16", "17", "18"]),
+                ("Phần thứ năm. Phòng ngừa và kiến nghị", ["19"]),
+                ("Phụ lục: công cụ tra cứu và tác nghiệp", ["PL"]),
             ],
             "quick": [
-                ("Mới tiếp cận lĩnh vực đấu thầu, cần hiểu từ gốc", "01-tong-quan-ve-dau-thau.html"),
-                ("Không rõ văn bản nào áp dụng cho hành vi đã xảy ra", "02-he-thong-phap-luat-ve-dau-thau.html"),
-                ("Cần biết khâu nào trong quy trình dễ bị lợi dụng", "03-quy-trinh-lua-chon-nha-thau-va-diem-rui-ro.html"),
-                ("Phân định vi phạm hành chính với tội phạm", "04-hanh-vi-bi-cam-va-che-tai.html"),
-                ("Định tội danh: Điều 222 hay tham ô, nhận hối lộ", "05-toi-pham-trong-linh-vuc-dau-thau.html"),
-                ("Nhận diện quân xanh, quân đỏ, nhóm lợi ích", "06-phuong-thuc-thu-doan-va-lo-hong.html"),
-                ("Vì sao nhiều vụ việc chưa làm rõ được", "07-thuc-trang-viet-nam-va-tphcm.html"),
-                ("Có đơn tố giác thông thầu, cần hướng xác minh", "08-phuong-phap-chung-phat-hien-dieu-tra.html"),
-                ("Gói thầu thiết bị y tế, vật tư, thuốc", "09-linh-vuc-y-te.html"),
-                ("Thiết bị dạy học, sách giáo khoa, sửa chữa trường", "10-linh-vuc-giao-duc-dao-tao.html"),
-                ("Sự kiện, lễ hội, xúc tiến du lịch, thể thao", "11-linh-vuc-du-lich-the-duc-the-thao.html"),
-                ("Quỹ bảo hiểm y tế, mua sắm ngành bảo hiểm", "12-linh-vuc-bao-hiem.html"),
-                ("Công trình xây dựng, giao thông, khối lượng khống", "13-linh-vuc-dau-tu-xay-dung-giao-thong.html"),
-                ("Phần mềm, thiết bị công nghệ thông tin", "14-linh-vuc-cong-nghe-thong-tin.html"),
-                ("Thu gom rác, chiếu sáng, cây xanh, chống ngập", "15-linh-vuc-dich-vu-cong-ich-moi-truong.html"),
-                ("Dự án có sử dụng đất, PPP, BT", "16-lua-chon-nha-dau-tu-ppp-dat-dai.html"),
-                ("Cần xác định thiệt hại, trưng cầu giám định", "08-phuong-phap-chung-phat-hien-dieu-tra.html"),
-                ("Tra nhanh dấu hiệu nghi vấn theo từng khâu", "phu-luc/PL-B-bo-chi-bao-nghi-van.html"),
+                ("Chỉ có 15 phút, cần nắm điều cốt lõi", "00-cach-doc-va-dieu-cot-loi.html"),
+                ("Chưa từng làm về đấu thầu, cần hiểu từ gốc", "01-dau-thau-van-hanh-the-nao.html"),
+                ("Muốn thấy một gói thầu bị thao túng ra sao, từng bước", "02-di-theo-mot-goi-thau.html"),
+                ("Không rõ luật cũ hay luật mới áp dụng cho hành vi", "03-phap-luat-dau-thau-dung-thoi-diem.html"),
+                ("Định tội danh: Điều 222 hay tham ô, nhận hối lộ", "04-dinh-toi-trong-dau-thau.html"),
+                ("Nhận diện quân xanh, quân đỏ, nhóm thông thầu", "05-phuong-thuc-thu-doan-va-lo-hong.html"),
+                ("Có đơn tố giác, cần kế hoạch xác minh", "07-trinh-sat-phat-hien.html"),
+                ("Tìm mục tiêu từ dữ liệu đấu thầu công khai", "07-trinh-sat-phat-hien.html"),
+                ("Cần xác định thiệt hại, giám định, định giá", "08-dieu-tra-chung-minh.html"),
+                ("Đối tượng khai \"làm đúng quy trình\", \"không hưởng lợi\"", "08-dieu-tra-chung-minh.html"),
+                ("Thiết bị y tế, vật tư, hóa chất, thuốc, máy đặt", "09-linh-vuc-y-te.html"),
+                ("Thiết bị dạy học, suất ăn bán trú, sách, sửa trường", "10-linh-vuc-giao-duc.html"),
+                ("Lễ hội, sự kiện, tu bổ di tích, tượng đài, bảo tàng", "11-linh-vuc-van-hoa.html"),
+                ("Giải đấu, dinh dưỡng vận động viên, sân bãi, thiết bị", "12-linh-vuc-the-thao.html"),
+                ("Xúc tiến du lịch, hội chợ, truyền thông, khảo sát", "13-linh-vuc-du-lich.html"),
+                ("Quỹ bảo hiểm y tế, mua sắm ngành bảo hiểm", "14-linh-vuc-bao-hiem.html"),
+                ("Công trình xây dựng, khối lượng khống", "15-linh-vuc-xay-dung-giao-thong.html"),
+                ("Tra dấu hiệu nghi vấn theo từng khâu", "phu-luc/PL-B-bo-chi-bao-nghi-van.html"),
                 ("Lập danh mục tài liệu cần thu thập", "phu-luc/PL-C-danh-muc-tai-lieu-can-thu-thap.html"),
                 ("Chuẩn bị câu hỏi lấy lời khai", "phu-luc/PL-E-cau-hoi-lay-loi-khai.html"),
-                ("Xem vụ án điển hình và bài học", "phu-luc/PL-F-vu-an-dien-hinh.html"),
+                ("Tra ngưỡng định lượng, hạn mức, thời hạn", "phu-luc/PL-H-bang-tra-hai-thoi-ky.html"),
             ],
         },
     },
